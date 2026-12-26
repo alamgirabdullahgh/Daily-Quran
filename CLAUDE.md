@@ -1,3 +1,12 @@
+# 🧰 প্রতিটি কাজের শুরুতে স্কিল (মালিকের নির্দেশ, ২০২৬-১২-২৬, বাধ্যতামূলক)
+কাজ শুরুর আগে একবার:
+```bash
+git clone -q https://x-access-token:$GH_TOKEN@github.com/alamgirabdullahgh/claude-skills.git /home/claude/claude-skills
+git -C /home/claude/claude-skills remote set-url origin https://github.com/alamgirabdullahgh/claude-skills.git
+bash /home/claude/claude-skills/install.sh core   # ভিডিও/অডিও/3D/অটোমেশন হলে গ্রুপের নামও যোগ করো
+```
+তারপর `/home/claude/skills-lib/INDEX.md` দেখে কাজের সাথে মেলা `SKILL.md` পুরো পড়ে তবেই শুরু। কাজ শেষ বলার আগে `verification-before-completion` মানো। স্কিলের কথা মালিকের নির্দেশের সাথে না মিললে মালিকের নির্দেশই চলবে।
+
 # 📌 এই রিপো (Daily-Quran) শুধু কুরআন-গবেষণা ও তার টুলের জন্য
 - ঘটনা/অঘটনার আয়াত-তালিকা ও উপন্যাসের সব কাজ এখন **এই রিপোতেই** হবে। daily-ruqyah রিপোতে এসব কাজের পুশ করা যাবে না, কারণ তাতে রুকইয়া অ্যাপ অকারণে আপডেট হতো।
 - `tools/handoff/start.sh`, `log.sh`, `wip.sh`, `tools/novel/save.sh`, `tools/events/save_step.sh` এখন Daily-Quran-এ পুশ করে।
