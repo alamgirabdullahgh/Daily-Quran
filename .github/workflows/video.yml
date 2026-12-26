@@ -1,0 +1,29 @@
+name: উপন্যাসের ভিডিও
+on:
+  schedule: [{cron: '0 3 */3 * *'}]
+  workflow_dispatch: {inputs: {chapter: {description: 'অধ্যায় (খালি = পরেরটি)', required: false}}}
+permissions: {contents: write}
+concurrency: video
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      CHAPTER: ${{ inputs.chapter }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: চাবি আছে কি না
+        id: k
+        run: |
+          if [ -n "$ELEVENLABS_API_KEY" ] && [ -n "$YOUTUBE_REFRESH_TOKEN" ]; then echo ok=1 >> "$GITHUB_OUTPUT"; else echo "::warning::চাবি (secrets) বসানো হয়নি"; fi
+      - if: steps.k.outputs.ok
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core >/dev/null
+          python3 tools/video/make.py --upload ${CHAPTER:+--chapter "$CHAPTER"}
+          git config user.name video-bot; git config user.email noreply@github.com
+          if [ -f video/done.txt ]; then git add video/done.txt; git diff --cached --quiet || { git commit -qm "ভিডিও তোলা হলো [skip ci]"; git pull -q --rebase; git push -q; }; fi
