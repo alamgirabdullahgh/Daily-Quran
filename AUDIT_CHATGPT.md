@@ -49,3 +49,10 @@
 - ঘটনা ১৩২, ১৩৫-এর কিছু রেফারেন্সে একাধিক পৃথক প্রসঙ্গ একত্র; ঘটনা ১৬৩ ও ১৮৩ বিষয়ভিত্তিক সংকলন, একক সময়-নির্দিষ্ট ঘটনা নয়—এগুলোর জন্য ইনডেক্সে পৃথক শ্রেণি প্রয়োজন।
 - ঘটনা ১৫৭-এর ৩:১০৩ আয়াতে আউস-খাজরাজের নাম সরাসরি নেই; ঐতিহাসিক পরিচয়টি ব্যাখ্যামূলক সূত্র হিসেবে চিহ্নিত করা উচিত।
 - সূরা ৩-এর নোটও প্রথম পাঠ-পর্যালোচনা; মূল ইনডেক্সে পরিবর্তন এখনো প্রয়োগ করা হয়নি। সূরা ৩-এর বাইরে থাকা প্রতিটি আয়াতের পূর্ণ সিদ্ধান্ত, সব ২০০ আয়াতের চূড়ান্ত event/non-event বিভাজন এবং কালক্রম যাচাই এখনো বাকি।
+
+
+## Batch progress update — 2026-12-27
+- Batch 01 (Surahs 1–10): first semantic pass written to `AUDIT_BATCH_01.md` (commit `33441813867916a44c7c1764fdd9f61b06b600ab`). It records per-surah findings, cross-surah inconsistencies, and high-confidence mismatches. This is explicitly **not yet final certification**.
+- Existing detailed first-pass notes remain in `AUDIT_SURAH_2.md` and `AUDIT_SURAH_3.md`.
+- Immediate high-confidence correction candidates in Batch 01: 1:1 should not be counted as a historical supplication event; 9:129 is misplaced under the Arsh/Kursi/Lawh event; 8:55 does not substantiate Banu Nadir/Qurayza; 2:210 is not angel creation; 2:83–86 are not the raised-mountain scene.
+- Remaining work for Batch 01: a second pass against all 1,169 verses and a final verse-by-verse partition check. Do not mark Batch 01 complete until that pass is recorded.
