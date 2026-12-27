@@ -1,0 +1,122 @@
+# Batch 01 — Surahs 1–10: Independent semantic audit
+
+Status: **first-pass review recorded; not yet certified final**  
+Scope: Surahs 1–10 (1,169 verses). Source text checked against the repository's Bengali verse data and the current event index. This is a semantic classification review, not merely a coverage check.
+
+## Classification rules applied
+- Event: a bounded narrated occurrence, dialogue, action, or identifiable episode (including eschatological scenes when the text actually depicts a scene).
+- Non-event: general doctrine, command, moral principle, descriptive attribute, supplication, or thematic statement without a bounded occurrence.
+- A verse may be an event narrative in context without every verse in a broad surrounding passage being part of the same episode. Mark contextual verses separately.
+- A named historical attribution not stated in the Qur'anic text must be labelled as an external identification/inference, not presented as explicit Qur'anic wording.
+- Thematic collections (e.g. recurring statements of disbelievers, People of the Book, hypocrites) are not single chronological events. They may remain as a separately labelled thematic index, but should not inflate the count of event episodes.
+
+## Surah 1
+- 1:1 is currently assigned to event 183 (“believers' supplications and statements”). This is basmala/praise formula in the opening; it is not a narrated event and is not, by itself, a supplication spoken by a believer within a historical episode. Reclassify as non-event unless the project explicitly defines a separate liturgical-text category.
+- The rest of Al-Fatiha is prayer/praise/guidance request, not a chronological episode. The whole surah belongs in non-event under the stated event/non-event binary.
+
+## Surah 2 — carry forward first-pass findings
+See `AUDIT_SURAH_2.md`. Confirmed high-priority corrections remain:
+- Event 4 (“angels created”) must not include 2:210; the verse concerns the coming of angels in a judgment scene, not their creation.
+- Event 85 (“Mount raised over them”) must not include 2:83–86; those verses concern the covenant and violations by the Children of Israel. The raised-mountain passages are 2:63 and 2:93 (with related context in 4:154).
+- 2:21–22 and 2:29 need consistent treatment: the former are universal address/creation signs; 2:29 is a creation statement, not necessarily a bounded event.
+- 2:17–20 is an extended parable; 2:26 is also a parable/comparison. A consistent rule is needed before assigning parables to chronological events.
+- 2:62, 2:185, 2:212, and broad supplication collections should not be treated as specific historical episodes without contextual evidence.
+
+## Surah 3 — carry forward first-pass findings
+See `AUDIT_SURAH_3.md`. High-priority corrections remain:
+- 3:59 is an analogy about Jesus and Adam, not a report of Adam's creation.
+- 3:37 concerns Mary's care/provision in the mihrab, not simply a “Zakariya's mihrab” episode.
+- 3:38–41 records Zakariya's prayer, glad tidings and sign; it does not narrate Yahya's actual birth.
+- 3:33–34 are selection/lineage statements; the mother's vow and Mary's birth are 3:35–36.
+- 3:46 predicts Jesus' speech in the cradle; it is not the actual cradle speech.
+- 3:50–53 mix Jesus' message and the disciples' response with the miracles in 3:49; separate episode/topic boundaries.
+- 3:56–58 are not part of the ascension event itself.
+- Aus/Khazraj identification for 3:103 is a historical inference, not named in the verse.
+
+## Surah 4 — first-pass findings
+- 4:1 (“created you from a single soul...”) is a general creation statement, not a bounded narrated event. It should not be treated as an episode merely because it refers to primordial creation.
+- 4:18 is currently grouped with “taking of souls”; its subject is repentance delayed until death and is not itself a narrated angelic extraction scene. Remove from that event.
+- 4:41 is a clear future judgment/witness scene and can be indexed as an eschatological scene, but it is not a past historical event.
+- 4:97 describes angels questioning people at death/after migration context; the verse is a specific dialogue scene and can be event-classified if the project includes death/angel scenes. Keep distinct from the general doctrine of death.
+- 4:105–112 (including 4:105 and 4:112) concern a specific dispute/attempt to defend a wrongdoer, but the heading must identify the incident carefully and avoid implying every verse in the range narrates the same action.
+- 4:127, 4:176 and related question-answer verses are legal responses to questions, not automatically one event; distinguish occasion-of-revelation evidence from the Qur'anic wording.
+- 4:154 is relevant to the raised-mountain covenant scene. Do not conflate it with all Israelite covenant violations in 4:153–156.
+
+## Surah 5 — first-pass findings
+- 5:3 (“today I have perfected your religion...”) is a historical proclamation associated with the Farewell Pilgrimage context, but the verse is a mixed legal passage. If retained as an event, isolate the clause and label the occasion as historical context rather than treating the whole verse as one narrative.
+- 5:7 is a covenant reminder/general address, not a new bounded event.
+- 5:11 is a reminder of a past attempted attack against the believers and divine protection. It can be event-linked, but the incident is not named in the verse; the historical identification needs a tafsir/sirah source and a confidence note.
+- 5:12 is the covenant with the Children of Israel and appointment of twelve leaders; this is an identifiable covenant episode, but the surrounding legal conditions should not all be treated as separate events.
+- 5:27–31 is a coherent narrated episode (Adam's two sons: offering, threat, murder, crow lesson). Current division into four separate events may be too granular; retain sub-events only if the index deliberately allows episode phases.
+- 5:103 is a general correction of pagan custom, not a single event.
+- 5:106 is a legal rule about witnesses to a will while travelling; the text itself is not a report of a particular incident. Its asbab attribution requires independent evidence.
+- 5:110 is a future divine address to Jesus recounting past signs; classify by the actual scene (eschatological dialogue) or as a retrospective summary, not as the original performance of every miracle.
+- 5:111–115 is a connected disciples/table episode. 5:111 is the disciples' response, 5:112 their request, 5:113–115 the request and divine answer. Keep the sequence together, with verse-level roles distinguished.
+- 5:116–118 is a future judgment dialogue between Allah and Jesus, not a past earthly conversation. It is a valid eschatological scene if the index includes future scenes.
+
+## Surah 6 — first-pass findings
+- 6:2 and 6:6 are general creation / prior-nations reminders, not bounded events.
+- 6:74–83 is a connected Abraham episode (his challenge to his father/people and reasoning about celestial bodies). Do not split the general introduction (6:74–75), the observation sequence (6:76–79), and the people's dispute (6:80–83) into unrelated events; retain sub-scenes only with clear boundaries.
+- 6:84–90 is a list of prophets and divine guidance, not a single historical event.
+- 6:91 is a polemical response about revelation of the Torah; it is not itself a narrated revelation event.
+- Recurring objections and signs in 6:7, 25, 109, 136, 148, 156 are thematic/discourse material, not one historical event. Keep under a thematic index if desired, separate from event count.
+- 6:161 is the Prophet's declaration of exclusive devotion, not a narrated event.
+
+## Surah 7 — first-pass findings
+- 7:4–5 and 7:94–102 are retrospective/general warnings about destroyed communities; they are not one bounded episode. A separate “historical summaries” theme may be useful.
+- 7:11–25 is a connected Adam/Iblis narrative. The existing sequence (prostration refusal, expulsion, respite, vow, temptation, eating, repentance, descent) is defensible as episode phases, but verse 7:18 is a continuation of expulsion/judgment rather than a wholly separate episode.
+- 7:54 is a creation statement; it is not necessarily a narrated creation event. The broader cosmic creation description should be consistently classified with 10:3 and 2:29.
+- 7:59–64 (Noah), 7:65–72 (Ad), 7:73–79 (Thamud), 7:80–84 (Lot), and 7:85–93 (Madyan) are coherent prophetic narrative units. Do not label every speech verse as a distinct event.
+- 7:103 onward (Moses/Pharaoh) is a connected narrative. 7:113–126 is the contest and magicians' conversion; 7:127–129 is subsequent threat/response, not proof of actual execution.
+- 7:130–136 contains the signs and Pharaoh's rejection/destruction; 7:136–137 are the drowning and aftermath. Avoid claiming 7:137 describes the sea crossing itself.
+- 7:142–147 (Moses' appointed meeting and tablets) is distinct from the calf episode in 7:148–154.
+- 7:155–156 concerns Moses' choice of seventy and supplication; resurrection of the seventy is not stated in 7:155 itself. This needs careful cross-reference and should not be titled “70 leaders resurrected” on that verse alone.
+- 7:160 (springs from the rock) is a bounded miracle; 7:161–162 is the entry/city command and its violation; 7:163–166 is the Sabbath community narrative; 7:171 is the mountain raised over them. Keep these separate.
+- 7:167–168 is a general prediction/dispersion of Israelites, not necessarily the same event as the two destructions in 17:4–8.
+- 7:172–174 is the primordial covenant scene in Qur'anic presentation; 7:175–177 is a parable about one given signs who casts them off. The named identification “Bal'am ibn Ba'ura” is not in the Qur'anic text and must be marked as tafsir tradition, not a Qur'anic fact.
+- 7:184–188, 7:203 are discourse/arguments, not a single chronological incident.
+- 7:189–190 concerns a human pair and offspring followed by shirk; exact identity and historical setting should not be overclaimed.
+
+## Surah 8 — first-pass findings
+- 8:1, 8:5, 8:9–10, 8:17, 8:42, 8:47, 8:49, 8:59, 8:67 are associated with Badr or its immediate context. They should be grouped under Badr with verse functions distinguished (battle scene, divine aid, dispute over spoils, warning), not treated as unrelated events.
+- 8:30 is a specific Meccan plot to detain, kill, or expel the Prophet; it is a valid bounded event. Its precise historical details should be sourced from sirah.
+- 8:35 is a description of pagan worship at the Ka'bah (whistling/clapping); not necessarily one time-specific event.
+- 8:55 is a general description of disbelievers, not the Banu Nadir/Qurayza episode. The current event 162 reference is not supported by this verse alone.
+- 8:61 is a general instruction to incline to peace if the other side inclines; not by itself a specific “Aus-Khazraj reconciliation” event.
+- Event 162 “Banu Nadir/Qurayza” with 8:55 is a clear mismatch; remove 8:55. Banu Qurayza is not established by 8:55.
+
+## Surah 9 — first-pass findings
+- 9:1–6 is the proclamation of disavowal/treaty notice to polytheist groups; a bounded public declaration with a defined context. 9:28 is a subsequent legal instruction, not simply part of the proclamation itself.
+- 9:7, 9:12, 9:16, 9:19, 9:23, 9:30–34, 9:37, 9:58–59, 9:61–64, 9:67, 9:73–79, 9:97, 9:101, 9:124 are mostly general or recurring discourse about groups and conduct. These belong in thematic categories, not one chronology.
+- 9:25–27 is the Hunayn episode; 9:25–26 are core battle context, 9:27 is aftermath/forgiveness. Existing reference 9:27 is plausible context.
+- 9:38–49, 9:50–57, 9:81–96, 9:90–96, 9:120–122 are Tabuk-related exhortation, excuses, journey hardships and aftermath. Not every verse is a report of an action during the expedition; separate pre-expedition address, events on expedition, and post-expedition response.
+- 9:40 is the cave of Thawr during Hijrah and a valid episode; its link to 9:40 should not be confused with the broader “divine throne” event 2.
+- 9:107–110 is the mosque of harm (Masjid al-Dirar) and its demolition/condemnation; valid event.
+- 9:114 is Abraham's seeking forgiveness for his father, a retrospective statement explaining his disavowal; not an independent new episode.
+- 9:117–118 is the hardship of Tabuk and the acceptance of repentance of the three who stayed behind; valid event sequence, but distinct phases.
+- 9:129 is a general trust/declaration, not “Arsh/Kursi/Lawh Mahfuz”; remove from event 2.
+- 9:30–34 is recurring doctrinal polemic, not one historical episode.
+
+## Surah 10 — first-pass findings
+- 10:3 is a general creation/sovereignty statement; classify consistently with 2:29 and 7:54, not as a narrated scene unless the project's definition explicitly includes doctrinal descriptions.
+- 10:13 and 10:74 are general reminders of destroyed communities and messengers; not bounded historical episodes.
+- 10:24 is an extended parable of worldly life, not a chronological event. It should be in a parable category, separate from historical event counts.
+- 10:28 and 10:45 are future judgment scenes; 10:28 includes dialogue with alleged partners, while 10:45 describes gathering and recognition. They may be separate eschatological scenes if future scenes are in scope.
+- 10:53 is a question about the truth of the promise, not a scene of judgment itself.
+- 10:71–73 is Noah's address and the people's rejection/rescue; valid narrative episode.
+- 10:75–82 is Moses and Aaron before Pharaoh, including the contest with magicians; connect to the larger Exodus narrative, but keep the contest distinct from the sea crossing.
+- 10:83–86 describes the small group who believed and Moses' instructions/prayer; 10:87 is a divine instruction to Moses and Aaron; 10:88–89 is Moses' prayer and its acceptance. These are connected but not identical to the drowning.
+- 10:90–92 is the drowning of Pharaoh and his last-minute profession; valid event.
+- 10:93 is a broad retrospective statement about Israel's settlement and provision, not a new bounded event.
+- 10:98 is the people of Yunus believing and the punishment being lifted; valid event.
+- 10:108 is general guidance/discourse, not an event.
+
+## Cross-surah structural issues identified in this batch
+1. **Creation category inconsistency:** 2:29, 4:1, 6:2, 7:54, 10:3 are broad creation statements. If they are event entries, the index needs a clear rule for non-narrative primordial descriptions; otherwise move them to non-event.
+2. **Thematic collections counted as events:** event headings 151 (recurring objections), 163 (People of the Book), 187 (hypocrites), and 183 (supplications/statements) combine material across contexts. These should be separate thematic indexes, not chronology events.
+3. **Retrospective summaries:** event 53 (prior nations), 6:84–90, 10:13, 10:74 and similar passages should not be treated as one narrated event.
+4. **Eschatological future scenes:** distinguish explicitly from historical past events. The index may keep a separate future-scene class, but should not silently merge it with chronological earthly history.
+5. **Verse-to-heading mismatches:** confirmed candidates include 9:129 under event 2 and 8:55 under Banu Nadir/Qurayza. Existing earlier audits also identify 2:210 under angel creation and 2:83–86 under raised mountain.
+
+## Completion note
+This file records the first semantic pass and high-confidence corrections/candidates for Surahs 1–10. It is not a final verse-by-verse certification. The next pass must verify every verse's final binary placement, inspect all disputed cross-references and record exact additions/removals before generating final ChatGPT-authored event and non-event lists.
