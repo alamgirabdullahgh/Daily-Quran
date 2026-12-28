@@ -66,3 +66,5 @@
 - দ্বিতীয় পাঠে নির্দিষ্ট সংশোধন-খতিয়ান তৈরি: ১:১–৭, ৪:১, ২:২১০, ২:৮৩–৮৬, ৮:৫৫, ৯:১২৯, ১০:২৪ এবং ৪:১৫৪-এর পুনরাবৃত্তি। প্রতিটির সিদ্ধান্ত ও অনিশ্চিত অংশ Batch 01 নথিতে লেখা আছে।
 - ২:২১০-কে ঘটনা ৪ থেকে বাদ দিতে হবে, তবে এটি অঘটন নয়—সম্ভাব্য পরকালীন দৃশ্য হিসেবে আলাদাভাবে যাচাই হবে। ২:৮৩–৮৬-কে পাহাড় উত্তোলনের ঘটনা থেকে বাদ দিতে হবে; চূড়ান্ত শ্রেণি আলাদা করে স্থির হবে।
 - Batch 01 এখনো চূড়ান্ত নয়; সব ১০ সূরার প্রতিটি event assignment-এর semantic adjudication এবং সংশোধিত দুই ফাইল তৈরি বাকি। মূল `main` শাখা অপরিবর্তিত।
+
+- Batch 01-এর দ্বিতীয় semantic pass আরও বিস্তৃত: creation/primordial, Moses cycle, Mary–Zakariya–Jesus, early Madinah, parable ও eschatological scene—এই শিরোনামগুলোর ২২টি নির্দিষ্ট adjudication `AUDIT_BATCH_01.md`-এ যোগ হয়েছে। বিশেষত event 53, 117, 151, 163 ও 187-কে chronological event নয়, thematic/parable collection হিসেবে পৃথক রাখার সিদ্ধান্ত নথিভুক্ত। Batch 01 এখনো final নয়; প্রতিটি verse assignment-এর পূর্ণ sweep বাকি।
