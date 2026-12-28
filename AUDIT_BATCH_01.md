@@ -184,3 +184,45 @@ This section converts the earlier candidate observations into an explicit, verse
 
 ### Corrected scope arithmetic
 The ten surah lengths are 7 + 286 + 200 + 176 + 120 + 165 + 206 + 75 + 129 + 109 = **1,473**. The current mechanical split is 1,048 event references + 425 non-event references = **1,473** unique verse references, with zero missing and zero overlap in this batch. This is a mechanical snapshot of the source lists, not a post-correction total and not a semantic certificate.
+
+
+## Second-pass adjudication — review of event-index headings touching Surahs 1–10
+
+The following decisions concern the *meaning and fit of current event headings*, not only whether a verse reference exists. “Remove from heading” does not automatically mean “non-event”: where a verse may describe another episode, its final binary class must be decided in that episode's own context.
+
+### Creation / primordial sections
+1. **Event 1 — “Creation of heavens and earth”**: the listed references mix broad theological summaries (including 7:54 and 10:3) with more detailed creation passages. Do not treat every general statement of divine creation as a separately narrated episode. Keep a clearly bounded creation account only if the final project defines a consistent rule for retrospective creation narratives; otherwise move general summaries to non-event.
+2. **Event 4 — “Angels created”**: remove 2:210 from this heading. Its wording depicts angels coming in the clouds in a judgment scene, not their creation. Verses 16:2 and similar passages describing revelation/angelic activity also need their own contextual classification; they are not proof of an origin-of-angels episode.
+3. **Event 7 — “Adam created”**: remove 4:1 (general creation-from-one-soul address) and 3:59 (comparison of Jesus and Adam) from the Adam-creation episode. 3:59 is an analogy, not a narrative of Adam being created.
+4. **Events 12 — “Satan's pledge”**: 4:118–120 are Satan's curse, claims and promises in a general warning passage. They should not be treated as one bounded new pledge scene alongside the original dialogue in 7:16–17 / 15:39–44 / 17:62–65.
+5. **Event 17 — “Adam and Hawwa's offspring and later shirk”**: 7:189–190 does not name Adam and Hawwa and does not narrate a clear historical episode involving their first offspring. The traditional identification must be labelled as exegetical inference; do not present it as explicit Quranic identification.
+
+### Earlier communities and Moses cycle
+6. **Event 53 — “Brief destruction references to earlier peoples”**: this is a thematic/retrospective collection, not one chronological event. Its many references include both bounded stories and general reminders. Split references into their individual named episodes where identifiable; keep generic reminders in a separate thematic register, not in the chronological event count.
+7. **Event 83 — “Revival of the 70 leaders”**: 2:55–56 describes the thunderbolt and revival of the group addressed in that passage. 7:155 mentions Moses choosing seventy men and the subsequent shaking, but does not explicitly say in that verse that all seventy were revived. Keep the 7:155 cross-reference only with a qualification; do not claim it independently states the revival.
+8. **Event 85 — “Mount raised over them”**: remove 2:83–86 and 5:7 from this event. These are covenant reminders/violations, not the raised-mountain scene. The relevant raised-mountain passages include 2:63, 2:93, 4:154 and 7:171; deduplicate 4:154.
+9. **Event 92 — “Bal'am ibn Ba'ura”**: 7:175–177 gives a parable/example of a person who was given signs and then cast them off, but does not name Bal'am. The name is a tafsir identification and must be explicitly marked as such or omitted from the title.
+10. **Events 74–79 — Moses/Pharaoh sequence**: maintain separate episodes for the contest, magicians' threat, signs, sea crossing and Pharaoh's drowning. 7:127–129 records Pharaoh's threat and the believers' response; it does not narrate the actual execution of the magicians. The current corrected title “threat” is appropriate. Do not call 7:136 itself the sea crossing; it is the drowning/destruction outcome.
+
+### Jesus / Mary / Zakariya
+11. **Event 128 — “Zakariya's mihrab”**: 3:37 is appropriate for Mary's care/provision in the sanctuary and Zakariya's discovery. The heading should not imply that 3:37 alone narrates Yahya's birth.
+12. **Event 129 — “Yahya's birth”**: 3:38–41 describes Zakariya's prayer, glad tidings and the sign; it does not narrate the actual birth. Keep 19:2–15 as the birth/story account. Label 3:38–41 as annunciation/prayer context, not birth itself.
+13. **Event 130 — “Mary's birth”**: 3:35–36 is the mother's vow and Mary's birth/acceptance narrative. Remove 3:33–34 from the event as those verses are a selection/lineage preface, not the birth scene.
+14. **Event 134 — “Speech in the cradle”**: 3:46 is a prediction/annunciation that Jesus will speak in the cradle; the actual speech is narrated in 19:27–33. Do not merge prediction and fulfilment without marking the distinction.
+15. **Event 135 — “Jesus' miracles”**: 3:49 is the core list of signs; 3:50–53 shifts into preaching and the disciples' response. 5:110 is a future divine address recounting past signs, not the original performance of those miracles. Separate the narrated miracle account from later retrospective references. 3:59 is not a miracle/creation event.
+16. **Event 137 — “Jesus raised”**: 3:54–55 is the relevant divine plan and raising passage. 3:56–58 describes consequences/signs and recitation, not the act of raising itself; retain only with a contextual label. Distinguish Quranic wording from later detailed narratives.
+
+### Early Madinah / community history
+17. **Event 157 — “Reconciliation of Aws and Khazraj”**: 3:103 speaks of former enmity and hearts being joined, but does not name Aws and Khazraj. The identification is historical context, not explicit verse wording. 8:61–64 is not itself a specific reconciliation episode; remove it from this event unless a reliable contextual source justifies the association.
+18. **Event 161 — “Hamra al-Asad”**: 3:172–174 is the core passage. 5:11 may refer to an attempted attack against the Prophet and believers, but the verse does not name Hamra al-Asad or identify the attackers; 4:104 is a general instruction in the context of conflict. Keep these only as qualified contextual cross-references after checking reliable asbab/tafsir evidence.
+19. **Event 162 — “Banu Nadir / Qurayza”**: remove 8:55. 8:56–58 concerns treaty-breakers and response but does not, by itself, name both tribes. Do not assign the entire range to both groups without an explicit source note.
+20. **Event 163 — “People of the Book's statements and conduct”**: this is a thematic corpus, not one chronological event. Keep it in a thematic index only; do not count it as a single event. The same treatment applies to event 187 (“hypocrites' statements and conduct”) and event 151 (“Meccan disbelievers' objections/statements”), whose broad reference collections span recurring discourse and multiple contexts.
+
+### Parables and eschatological scenes
+21. **Event 117 — “Events described by parables”**: this heading conflates parables with historical events. Create a distinct parable register. 2:17–20 is a narrated parable with an internal scene; 10:24 is a simile about worldly life and should not be treated as a historical occurrence. Apply the same distinction consistently to 2:264–266 and the other listed comparisons.
+22. **Future judgment scenes**: where a verse depicts an actual scene/dialogue (for example 10:28 or 10:45), it may qualify as an eschatological event under the stated policy, but must be tagged “future/eschatological,” not mixed into past history. General descriptions of the Hereafter without a depicted scene remain non-event.
+
+### Batch 01 current status
+- The source event index is not a pure chronological event list: it contains historical episodes, thematic collections, parables, predictions, legal rulings and retrospective reminders.
+- The above are explicit adjudications of headings/references that touch Surahs 1–10. Remaining references still require a verse-by-verse sweep before the final event and non-event files can be issued.
+- Do not use the mechanically complete source partition as evidence that these semantic issues have been resolved.
