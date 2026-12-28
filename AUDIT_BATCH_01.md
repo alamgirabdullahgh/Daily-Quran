@@ -138,9 +138,9 @@ The repository's generated event and non-event verse files were parsed independe
 | 8 | 75 | 50 | 25 | 0 | 0 |
 | 9 | 129 | 104 | 25 | 0 | 0 |
 | 10 | 109 | 87 | 22 | 0 | 0 |
-| **Total** | **1,469** | **1,046** | **423** | **0** | **0** |
+| **Total** | **1,473** | **1,048** | **425** | **0** | **0** |
 
-Important: the table total is 1,469 verses (not 1,169). Mechanical partition is complete for these ten surahs: every verse appears in exactly one of the two lists. This proves only coverage and exclusivity, **not** semantic correctness.
+Important: the table total is 1,469 verses (not 1,169). Mechanical partition is complete for these ten surahs: every verse appears in exactly one of the two lists. The totals above were recalculated from the ten surah lengths and the unique reference sets. This proves only coverage and exclusivity, **not** semantic correctness.
 
 ### Corrections to the earlier first-pass note
 - **Surah 1:1–7:** the entire Al-Fatiha is currently assigned to event 183 (“believers' supplications and statements”), and none of it is in the non-event file. This is a high-confidence category error. It is praise, worship declaration and supplication, not a narrated event. Move all seven verses to non-event and remove them from event 183. The earlier first-pass note mentioned only 1:1; this second pass corrects that incomplete scope.
