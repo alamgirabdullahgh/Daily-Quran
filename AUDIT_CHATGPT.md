@@ -56,3 +56,7 @@
 - Existing detailed first-pass notes remain in `AUDIT_SURAH_2.md` and `AUDIT_SURAH_3.md`.
 - Immediate high-confidence correction candidates in Batch 01: 1:1 should not be counted as a historical supplication event; 9:129 is misplaced under the Arsh/Kursi/Lawh event; 8:55 does not substantiate Banu Nadir/Qurayza; 2:210 is not angel creation; 2:83–86 are not the raised-mountain scene.
 - Remaining work for Batch 01: a second pass against all 1,169 verses and a final verse-by-verse partition check. Do not mark Batch 01 complete until that pass is recorded.
+
+- Batch 01 second pass: compared generated event/non-event references for Surahs 1–10 against all canonical verse counts. Correct scope total is **1,473 verses** (correction: an earlier note mistakenly said 1,169). All 1,473 are mechanically covered exactly once: 1,048 unique event refs + 425 non-event refs; no gaps or event/non-event overlaps. This is coverage only, not semantic certification.
+- Additional confirmed semantic correction candidates: all 1:1–7 are prayer/praise, not a narrated event; 4:1 is a general creation statement; 9:129 is misplaced in event 2; 8:55 is not evidence for Banu Nadir/Qurayza; 10:24 is a parable, not a historical episode. The event source also repeats 4:154 twice.
+- Batch 01 remains open pending final semantic adjudication and corrected reconstructed lists. See the second-pass section in `AUDIT_BATCH_01.md`.
