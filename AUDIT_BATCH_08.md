@@ -65,3 +65,26 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 3. **Night prayer:** 73:1–10 and 73:20 are instructions and general practice, not a named incident.
 
 **Surah 73 status:** all 20 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 74–80 are reviewed.
+
+
+## Surah 74 — complete verse-by-verse disposition (56/56 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 74:1–7 | Non-event / prophetic commission and conduct instruction | The Prophet is commanded to rise, warn, magnify Allah, purify clothing, avoid impurity, avoid seeking more in return, and be patient; this is a commission/instruction, not a narrated event. |
+| 74:8–10 | Eschatological scene — trumpet is blown and a difficult Day arrives | Future judgment day, especially difficult for disbelievers. |
+| 74:11–25 | Event — a wealthy opponent considers the Qur'an, then calls it magic and human speech | A specific person's deliberation, facial reaction, turning away, and public rejection are narrated. The person is unnamed in the Qur'an; “al-Walid ibn al-Mughirah” is external asbab identification and must be labelled as such. |
+| 74:26–31 | Eschatological scene — the denier is cast into Saqar and its keepers are described | Future Hell punishment and the number/role of its keepers. |
+| 74:32–37 | Eschatological warning/reference — moon, night, and dawn oaths and the warning of Saqar | General warning about the coming punishment and human choices; not a past event. |
+| 74:38–48 | Eschatological scene — people in Paradise question the criminals in Hell about why they entered it | Future dialogue: criminals admit neglecting prayer, failing to feed the poor, joining mockers, and denying the Day of Recompense. |
+| 74:49–53 | Non-event | General criticism of those who turn away from the reminder and demand an open scripture. |
+| 74:54–56 | Non-event | Qur'an is a reminder; human willing remains under Allah's will. |
+
+### Surah 74 main/supporting verse decisions
+
+1. **Unnamed denier:** 74:11–25 is one deliberation/rejection episode; al-Walid's name is external asbab material, not Qur'anic wording.
+2. **Saqar:** 74:26–31 is the future Hell scene; 74:32–37 is its warning/oath context.
+3. **Paradise/Hell dialogue:** 74:38–48 is one future questioning scene.
+4. **Prophetic commission:** 74:1–7 is instruction, not a dated revelation event.
+
+**Surah 74 status:** all 56 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 75–80 are reviewed.
