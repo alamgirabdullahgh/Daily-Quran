@@ -85,3 +85,21 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 3. **Judgment:** 95:7–8 is doctrine, not a developed eschatological scene.
 
 **Surah 95 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 96–100 are reviewed.
+
+
+## Surah 96 — complete verse-by-verse disposition (19/19 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 96:1–5 | Event — first revelation begins with the command to recite in the name of the Lord | Direct first-revelation passage, including creation, the clot, the pen, and divine teaching. The exact cave/setting and chronological details require external sirah/hadith sources; the Qur'anic text itself gives the command and content. |
+| 96:6–8 | Non-event | General warning that humans transgress when they consider themselves self-sufficient and will return to Allah. |
+| 96:9–14 | Event — an opponent forbids a servant from praying and is challenged about whether the servant is rightly guided | A specific confrontation concerning a worshipper's prayer and an opponent's prohibition. The opponent is unnamed in the Qur'an; “Abu Jahl” is external asbab/sirah identification. |
+| 96:15–19 | Non-event / warning and worship instruction | Threat of seizure by the forelock if the opponent persists, mention of his assembly and the guards of Hell, and instruction to the Prophet not to obey him but to prostrate. The threat is conditional, not a completed punishment scene. |
+
+### Surah 96 main/supporting verse decisions
+
+1. **First revelation:** 96:1–5 is the direct Qur'anic opening-revelation passage; external sources are needed for the cave and precise chronology.
+2. **Prayer confrontation:** 96:9–14 is the bounded incident; Abu Jahl is a traditional external identification.
+3. **Conditional threat:** 96:15–19 is warning/instruction, not an enacted punishment.
+
+**Surah 96 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 97–100 are reviewed.
