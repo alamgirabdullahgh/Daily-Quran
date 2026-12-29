@@ -1206,18 +1206,18 @@ Created three standalone files on the independent-review branch:
 | 7 | 206 | 117 | 89 | 206 |
 | 8 | 75 | 33 | 42 | 75 |
 | 9 | 129 | 39 | 90 | 129 |
-| 10 | 109 | 28 | 81 | 109 |
-| **Total** | **1,473** | **407** | **1,066** | **1,473** |
+| 10 | 109 | 27 | 82 | 109 |
+| **Total** | **1,473** | **406** | **1,067** | **1,473** |
 
 ### Validation results
 
-- Event references: 407 lines / 407 unique references; no duplicate event references.
-- Non-event references: 1,066 lines / 1,066 unique references.
+- Event references: 406 lines / 406 unique references; no duplicate event references.
+- Non-event references: 1,067 lines / 1,067 unique references.
 - Event/non-event overlap: 0.
 - Missing references from Surahs 1–10: 0.
 - Out-of-range references: 0.
 - Parable-register references: 20; all 20 are also correctly present in the non-event complement.
-- Coverage equation: 407 + 1,066 = 1,473.
+- Coverage equation: 406 + 1,067 = 1,473.
 
 **Batch 01 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 11–114 have been audited. The exact source-index correction ledger above remains the guide for a later global integration pass; all later batches must use the same rules and keep their own validated partition.
 
@@ -1771,3 +1771,42 @@ All 109 verses were checked against the Bengali source text. The surah includes 
 13. Keep 10:99–109 as general doctrine/instruction, not a named event.
 
 **Status after this sweep:** all 109 verses of Surah 10 have an explicit provisional semantic disposition above. Exact source-list edits, main/সমপর্যায়ের separation, cross-reference deduplication and final coverage validation remain pending for Batch 01.
+
+
+## Batch 01 — post-sweep list refinement and revalidation
+
+After the complete Surah 4–10 verse sweeps, the saved batch-specific lists were rechecked at the reference and main/supporting level. Four placement refinements were applied:
+1. **5:82** moved from মূল আয়াত to সমপর্যায়ের/প্রসঙ্গ-আয়াত in the Christian response episode. 5:82 is a broad comparison; the actual hearing/response is narrated in 5:83–84, with reward in 5:85.
+2. **7:156** moved to সমপর্যায়ের/continuation. 7:155 is the direct selection/earthquake scene; 7:156 continues Moses' supplication and the divine response.
+3. **10:50** moved to contextual/supporting position. It is the warning/question before punishment, while 10:51–52 and 10:54 contain the future occurrence, address and regret.
+4. **10:53** removed from the future punishment scene and added to non-event. It is a question about the truth of the promise, not a staged judgment action.
+
+The parable/illustration register was expanded by four references: 6:71 (lost-person comparison), 6:122 (spiritual life/death metaphor), and 7:57–58 (rain/dead-land resurrection sign). They remain in the binary non-event complement.
+
+### Revalidated Batch 01 partition
+
+| Surah | Total | Event | Non-event |
+|---:|---:|---:|---:|
+| 1 | 7 | 0 | 7 |
+| 2 | 286 | 69 | 217 |
+| 3 | 200 | 45 | 155 |
+| 4 | 176 | 24 | 152 |
+| 5 | 120 | 30 | 90 |
+| 6 | 165 | 22 | 143 |
+| 7 | 206 | 117 | 89 |
+| 8 | 75 | 33 | 42 |
+| 9 | 129 | 39 | 90 |
+| 10 | 109 | 27 | 82 |
+| **Total** | **1,473** | **406** | **1,067** |
+
+Validation performed directly on the updated files:
+- Event refs: 406 lines, 406 unique.
+- Non-event refs: 1,067 lines, 1,067 unique.
+- Event/non-event overlap: 0.
+- Missing verses across Surahs 1–10: 0.
+- Out-of-range refs: 0.
+- Coverage equation: 406 + 1,067 = 1,473.
+- 10:53 is now non-event; no longer appears in event refs.
+- Parable register: 24 distinct refs, all included in non-event complement.
+
+This revalidation certifies only the Batch 01 binary partition and the recorded main/supporting placement. It does not certify every traditional historical identification, and it does not modify the original 231-heading global source index.
