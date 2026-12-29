@@ -774,3 +774,66 @@ The complete Bengali text of Surah 5 has been reviewed. The decisions below dist
 7. **Future scenes:** 5:109, 5:110, and 5:116–119 are eschatological, not historical episodes. Keep the messengers' gathering and the Jesus dialogue distinguishable; 5:110 is a separate retrospective address to Jesus, not a report of the original miracles.
 
 **Surah 5 completion status:** all 120 verses have received a provisional semantic disposition. The source event-list edits and final binary partition are still pending until the full Batch 01 review is complete.
+
+
+## Surah 6 — complete verse-by-verse disposition (165/165 checked)
+
+The Bengali text of all 165 verses has been reviewed. This surah contains a long doctrinal discourse and one clearly bounded prophetic narrative (Abraham), alongside several future judgment scenes. Retrospective summaries of earlier peoples are not treated as individual events unless the text identifies a bounded episode.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 6:1–3 | Non-event | Praise and general creation/sovereignty statements; 6:2 is not a narrated creation scene. |
+| 6:4–5 | Non-event | General rejection of signs and truth. |
+| 6:6 | Non-event / retrospective summary | Refers collectively to earlier destroyed communities without identifying one episode. |
+| 6:7–10 | Non-event | Hypothetical revelation/sign discussion and general warning. |
+| 6:11 | Non-event | General instruction to travel and observe the fate of deniers. |
+| 6:12–18 | Non-event | Divine sovereignty, mercy, and general doctrine. |
+| 6:19–21 | Non-event | Prophetic testimony and general warning. |
+| 6:22–24 | Eschatological scene — alleged partners questioned | A future gathering and questioning of those who committed shirk, followed by their denial. Keep in a future-judgment register, not historical chronology. |
+| 6:25–26 | Non-event | Recurring response and obstruction by deniers; not a single bounded incident. |
+| 6:27–30 | Eschatological scene — wish to return and judgment dialogue | Future presentation at the Fire and before the Lord, with dialogue and punishment. Keep separate from past events. |
+| 6:31–32 | Non-event | General warning about the Hour and worldly life. |
+| 6:33–37 | Non-event | General prophetic rejection, patience, and signs discourse. |
+| 6:38 | Non-event | General statement about created communities being gathered; not a described episode. |
+| 6:39–41 | Non-event | General signs, distress, and invocation discourse. |
+| 6:42–45 | Non-event / retrospective summary | Collective account of messengers sent to earlier communities, hardship, failure to respond, and sudden punishment; no specific community or bounded incident is named. |
+| 6:46–50 | Non-event | General signs, warning, and the Prophet's role. |
+| 6:51–55 | Non-event | General warning and community address. |
+| 6:56–58 | Non-event | Prophetic declaration and response to demands for punishment; no event narrated. |
+| 6:59 | Non-event | General statement of divine knowledge. |
+| 6:60–62 | Non-event / general death doctrine | Sleep, return to waking, and angelic taking of souls are stated generally; no named death or specific angel-interrogation scene. |
+| 6:63–65 | Non-event | Rhetorical questions and general warning about deliverance, punishment, and social division; not one named rescue or battle. |
+| 6:66–72 | Non-event | General rejection and guidance discourse; 6:71 is an analogy of a person led astray in the wilderness, not a historical episode. |
+| 6:73 | Eschatological reference, not a bounded scene | The trumpet and future sovereignty are mentioned, but no developed action/dialogue sequence is narrated. Keep as doctrinal context rather than a separate event. |
+| 6:74–83 | Event — Abraham's challenge to his father and people | A connected episode: Abraham challenges his father (6:74), is shown the signs of the heavens and earth (6:75), reasons through the star, moon, and sun (6:76–79), disputes with his people (6:80–81), and receives the argument against them (6:82–83). Keep as one event with distinct scene phases; do not split each celestial observation into a separate historical event. |
+| 6:84–90 | Non-event / prophetic list | A list of prophets and divine guidance, not one episode. |
+| 6:91–92 | Non-event | Polemical question about Torah and general description of Qur'an; not the historical revelation of Torah. |
+| 6:93 | Eschatological scene candidate — angels at death | Depicts wrongdoers in death agony while angels extend their hands and command them to yield their souls. This is a depicted death scene, but the people are generic and unnamed; place in a death/eschatological scene register, not a named historical event. |
+| 6:94 | Eschatological scene — solitary return before God | A future address to people who arrive alone and have lost their alleged intercessors. Keep distinct from 6:93's death scene. |
+| 6:95–103 | Non-event | General signs of creation, natural cycles, divine attributes, and theological discourse. |
+| 6:104–117 | Non-event | Guidance, revelation, and general response to deniers. |
+| 6:118–121 | Non-event | Dietary and slaughter rules, not a specific sacrifice or dispute. |
+| 6:122 | Non-event / metaphor | “Dead then given life” is a guidance metaphor in context, not a report of a particular resurrection. |
+| 6:123–127 | Non-event | General account of influential wrongdoers, rejection, guidance, and reward; no bounded named event. |
+| 6:128–130 | Eschatological scene — jinn and human followers addressed | Future gathering and dialogue between jinn, their human followers, and Allah. Keep as a future judgment scene, not earthly history. |
+| 6:131–135 | Non-event | General principle of warning, divine independence, and consequences. |
+| 6:136–140 | Non-event / thematic | Pagan allocation customs, invented prohibitions, and child-killing practices are described as recurring customs; not one particular sacrifice or killing. |
+| 6:141–145 | Non-event | Creation of crops/animals and dietary rules. |
+| 6:146–147 | Non-event / retrospective legal summary | Dietary restrictions imposed on Jews due to wrongdoing are summarized; not a bounded event. |
+| 6:148–153 | Non-event | Theological debate and general commandments. |
+| 6:154–157 | Non-event / revelation context | Torah and Qur'an revelation are referred to retrospectively and as present guidance; no narrated revelation scene. |
+| 6:158 | Eschatological expectation, not a bounded scene | Mentions the arrival of angels, the Lord's command, or signs of the Hour in a conditional warning. No completed scene is narrated; keep as doctrinal warning. |
+| 6:159–160 | Non-event | General warning about religious division and recompense. |
+| 6:161–165 | Non-event | Prophetic declaration, worship, accountability, and stewardship; no bounded episode. |
+
+### Surah 6 main/supporting verse decisions
+
+1. **Abraham's episode:** retain 6:74–83 as one connected event. 6:74 introduces the challenge to his father; 6:75–79 are the celestial-sign reasoning; 6:80–83 are the dispute and concluding argument. Do not treat 6:84–90 as supporting verses for this event; they are a separate prophetic list.
+2. **Earlier destroyed peoples:** 6:6 and 6:42–45 are retrospective generalizations. Do not assign them to a named nation or merge them into one specific destruction event without external evidence.
+3. **Death and judgment scenes:** 6:22–24, 6:27–30, 6:93–94, and 6:128–130 are future scenes. Keep their individual scenes distinct and outside the past-historical event chronology.
+4. **Creation statements:** 6:1–2 and 6:95–101 are doctrinal/creation signs, not narrated creation episodes.
+5. **Metaphorical wording:** 6:122 and 6:71 must not be counted as historical resurrection or wilderness events; their context is analogy/guidance.
+
+**Surah 6 completion status:** all 165 verses have received a provisional semantic disposition. Final source-index edits and the exact event/non-event partition remain pending until the full first batch has been audited.
