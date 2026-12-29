@@ -328,3 +328,39 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 8. **Future scenes:** 28:61–67 are eschatological and must not be merged into historical chronology.
 
 **Surah 28 status:** all 88 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 29–30 are reviewed.
+
+
+## Surah 29 — complete verse-by-verse disposition (69/69 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 29:1–13 | Non-event | General testing, faith, hypocrisy, and moral accountability. |
+| 29:14–15 | Event — Noah's long preaching, Flood, and rescue in the Ark | Concise historical summary: Noah remains among his people for 950 years, the Flood overtakes them, and Noah/Ark occupants are saved. |
+| 29:16–23 | Event — Abraham calls his people to worship Allah and challenges idols | Abraham's call and argument about creation, provision, death, and resurrection; keep as a connected preaching episode. |
+| 29:24–25 | Event — Abraham's people decide to burn him; Allah rescues him | The people respond with “kill him or burn him”; Allah saves him from the Fire. 29:25 continues Abraham's explanation of idolatry and future disavowal. |
+| 29:26–27 | Event — Lot believes in Abraham and Abraham emigrates; Isaac and Jacob are granted | Abraham's migration and the gift of descendants/prophethood. Keep as a distinct aftermath/continuation of the dispute. |
+| 29:28–35 | Event — Lot warns his people, angels visit, and the town is destroyed | Connected narrative: Lot's warning (29:28–29), the prayer for help and angelic arrival (29:30–32), and rescue/destruction (29:33–35). |
+| 29:36–37 | Event — Shu'ayb and Madyan; earthquake punishment | Shu'ayb calls his people to worship and avoid corruption; they reject him and are seized by the earthquake. |
+| 29:38–40 | Non-event / retrospective summary | 'Ad, Thamud, Qarun, Pharaoh, and Haman are listed with general punishment examples; this is a retrospective collection, not one new event. |
+| 29:41–43 | Parable — spider's house | Explicit comparison of false protectors to a spider's fragile house; keep in a separate parable register. |
+| 29:44–52 | Non-event | Creation, prayer, scripture, and Qur'anic challenge; no bounded episode. |
+| 29:53–55 | Eschatological scene — punishment suddenly surrounds deniers | Future punishment arriving suddenly and enveloping them from above/below. Keep in the future register. |
+| 29:56–60 | Non-event | General instruction to worship, migrate, trust Allah, and rely on divine provision. |
+| 29:61–64 | Non-event | General creation and worldly-life discourse. |
+| 29:65–66 | Illustrative sea-danger scene, not a named historical event | Generic people aboard a ship invoke Allah in danger, are rescued, then return to shirk. It is a recurring example of human inconsistency, not a named sea-rescue episode. |
+| 29:67 | Non-event / historical-context statement | Refers to the Sacred Sanctuary as a place of security while people around it are attacked; no single named attack is narrated. |
+| 29:68–69 | Non-event | General warning about fabricating lies against Allah and promise to guide those who strive. |
+
+### Surah 29 main/supporting verse decisions
+
+1. **Noah:** 29:14–15 is a concise parallel summary; keep it as supporting reference to the full Noah narrative elsewhere.
+2. **Abraham:** 29:16–25 is the call, idol challenge, and rescue from the Fire; 29:26–27 is migration and the gift of descendants.
+3. **Lot:** 29:28–35 is the warning, angelic visit, rescue, and destruction.
+4. **Shu'ayb/Madyan:** 29:36–37 is a bounded call/rejection/punishment episode.
+5. **Retrospective destroyed peoples:** 29:38–40 should not be indexed as one event; cross-reference the separately narrated 'Ad, Thamud, and Qarun/Pharaoh episodes where relevant.
+6. **Parable:** 29:41–43 is the spider's-house analogy, not a historical event.
+7. **Sea danger:** 29:65–66 is a generic example, not a named rescue.
+
+**Surah 29 status:** all 69 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 30 is reviewed.
