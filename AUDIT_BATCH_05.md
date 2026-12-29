@@ -273,3 +273,58 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 5. **Final gathering:** 50:41–44 is the call, resurrection, and assembly scene.
 
 **Surah 50 status:** all 45 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 05 (Surahs 41–50; 416 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 05 — source-index reconciliation ledger (Surahs 41–50)
+
+Apply these corrections only to references from Surahs 41–50; preserve references outside this batch for their own audits.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 41:9–12 and 50:38 as general creation statements, not a bounded event. |
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 43:82; it is a general glorification/monotheism statement. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 50:17–18 and 42:5; these describe recording/angels generally, not creation of angels. |
+| 31 | আদ জাতি | Retain 46:21–26 as the direct Hud/'Ad narrative; 46:27–28 is a general retrospective warning. |
+| 32 | আদ ধ্বংস | Retain 41:13–16 and 46:24–26 as parallel destruction references; remove 46:27–28 as a general summary. |
+| 33 | সামুদ উটনি | Retain 41:17–18 as a concise Thamud guidance/rejection/punishment reference; it does not narrate the she-camel itself. |
+| 37 | আযরের সাথে বিতর্ক | Retain 43:26–28 as Abraham's disavowal/monotheistic statement; the father's name “Azar” is from other passages/tradition and must be sourced. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ | Remove all Batch 05 references from the event chronology; this is a thematic/retrospective collection. |
+| 71 | ফেরাউনের দরবারে | Retain 43:46–56 and 44:17–24 for Moses' mission, signs, Pharaoh's public speech, and the Exodus command; keep phases separate. |
+| 78 | লোহিত সাগর দ্বিখণ্ডিত | Retain 44:23–24 as the sea-crossing instruction; 44:30–33 are rescue/Israelite aftermath, not the sea itself. |
+| 79 | ফেরাউনের ডুবে মরা | Retain 43:55 and 44:25–29 as drowning/aftermath; 44:30–33 are the Israelites' rescue/favour. |
+| 82 | তূরে 40 দিন | Remove 41:45 and 45:16–17; these are general Moses/Israelite references, not the forty-night appointment. |
+| 119 | কওমে তুব্বা | Retain 44:37 only as a concise destruction reference; remove 50:14, a collective list. |
+| 122 | আসহাবুর রাস | Remove 50:12–13; these are collective references, not a detailed al-Rass narrative. |
+| 145 | প্রথম ওহী | Remove 42:51–53 and 44:1–8; these are general revelation modes/contexts, not the first-revelation episode. |
+| 148 | মিরাজ ইসরা | Remove 43:45; it is a general instruction to ask earlier messengers, not Isra/Mi'raj. |
+| 151 | মক্কার কাফেরদের আপত্তি | Remove all Batch 05 references; the heading is thematic, not one bounded event. |
+| 155 | মক্কা ছাড়ার দোয়া | Retain 47:13 only as a contextual reference to the town that expelled the Prophet; rename neutrally and note “Mecca” as contextual identification. |
+| 159 | বদর যুদ্ধ | Remove 47:4–6; these are general combat/prisoner rules, not Badr. |
+| 175 | হুদাইবিয়া | Retain 48:10, 48:18, and 48:24–27 as the pledge/obstruction/vision sequence; do not include all 48:1–13 as if each verse narrated the treaty. |
+| 176 | বাইয়াতে রিদওয়ান | Merge 48:18 into the Hudaybiyyah event (175) or retain only as a cross-reference, not a second binary event entry. |
+| 177 | খাইবার | Retain 48:15–21 only with a historical-context note; the campaign name is not in the Qur'anic text. |
+| 182 | সাহাবীদের প্রশ্নোত্তর | Remove 47:20 and 49:2–3,6–7,9–10,14–17 as general community instructions; add 49:4–5 to a new “call from behind the chambers” event. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ | Remove 47:16,29–31; these are general descriptions/testing, not one named incident. |
+| 195 | জিনদের কুরআন শ্রবণ | Retain 46:29–32 as the principal event. |
+| 198 | দুখান | Retain 44:10–16 as an explicitly disputed smoke-punishment episode; do not state the historical Meccan famine or future eschatological smoke as certain. |
+| 199 | রূহ ছিনিয়ে নেওয়া | Retain 50:19 only as death agony; move 50:20–23 to the future trumpet/judgment register, not soul extraction by angels. |
+| 210 | অঙ্গপ্রত্যঙ্গের সাক্ষ্য | Retain 41:19–24 as principal; it includes the body parts' testimony. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য | Retain 43:66–67 and 50:41–44; remove 50:39–40 and 50:45, which are prayer instructions/general warning. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 41:47–48, 44:41–42, 45:27–35, and future scenes from 50:20–35 and 50:41–44. Remove 43:78–80, which are general rejection/secrecy statements. |
+| 220 | যাক্কুম-হামিম | Retain 44:43–50. |
+| 222 | মালেকের কাছে প্রার্থনা | Retain 43:77. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তি | Retain 43:74–77, 46:20 and 46:34, and 50:23–30; remove generic warnings 41:24–25, 41:40–44, 42:44–46, and 50:24–29 only if already represented in a distinct future-scene entry (avoid duplicate refs). |
+| 230 | জান্নাতবাসীদের সংলাপ | Retain 41:30–32, 43:68–73, 44:51–57, and 50:31–35; remove 47:15, a general description, not an entry scene. |
+
+### Additional Batch 05 entries required
+
+- **44:17–33 — Moses/Pharaoh, Exodus command, sea, and aftermath:** separate mission, night departure, drowning, and Israelite rescue phases.
+- **44:10–16 — smoke-punishment episode:** retain with an explicit tafsir disagreement note.
+- **46:29–32 — jinn listen to Qur'an and return to warn their people.**
+- **47:13 — town that expelled the Prophet:** contextual reference; Mecca identification is external.
+- **48:10,18,24–27 — pledge, Hudaybiyyah restraint, and safe-entry vision:** one connected context; avoid duplicate entries.
+- **48:15–21 — future invitation to campaign/spoils:** Khaybar is external historical identification and must be labelled.
+- **49:4–5 — people call the Prophet from behind the chambers:** add as a specific scene, while keeping the callers unnamed in Qur'anic text.
+- **50:19–44 — death agony, trumpet, judgment, Hell, and Paradise:** split into separate future scenes rather than one “soul extraction” event.
+
+**Reconciliation status:** this is the Batch 05 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 416-verse partition remain to be generated and validated.
