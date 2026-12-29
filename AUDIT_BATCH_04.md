@@ -121,3 +121,28 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 4. **Future scenes:** 34:22–23, 34:31–33, 34:40–42, and 34:51–54 are eschatological dialogues/scenes.
 
 **Surah 34 status:** all 54 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 35–40 are reviewed.
+
+
+## Surah 35 — complete verse-by-verse disposition (45/45 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 35:1–8 | Non-event | Creation, provision, Satan's enmity, and general human response; no bounded episode. |
+| 35:9 | Non-event | Wind/rain reviving dead land is a recurring sign, not a specific weather event. |
+| 35:10–18 | Non-event | Honour, good words, divine power, creation, and individual accountability. |
+| 35:19–26 | Non-event / retrospective generalization | Blind/seeing and light/darkness analogies; previous messengers were rejected and deniers seized, but no specific community/episode is named. |
+| 35:27–32 | Non-event | Rain, mountains, people, animals, Qur'an, and categories of scripture recipients as general signs/descriptions. |
+| 35:33–35 | Eschatological scene — believers enter Gardens and praise Allah | Future Paradise entry, adornment, and speech of gratitude. Keep in the future register. |
+| 35:36–37 | Eschatological scene — disbelievers in Hell cry for release | Future punishment and dialogue asking to return to worldly life; the response reminds them of the warning. |
+| 35:38–41 | Non-event | Divine knowledge, human dependence, and preservation of heavens/earth. |
+| 35:42–44 | Non-event / retrospective warning | People swore they would follow guidance if a warner came, but rejected him; earlier communities' fate is invoked collectively. No named warning episode. |
+| 35:45 | Non-event | General principle of delayed punishment and appointed term. |
+
+### Surah 35 main/supporting verse decisions
+
+1. **Paradise scene:** 35:33–35 is a future entry and gratitude scene; keep separate from general descriptions of Paradise elsewhere.
+2. **Hell dialogue:** 35:36–37 is a future scene of the disbelievers' plea and the reminder that a warner had come.
+3. **Earlier messengers:** 35:25–26 and 35:42–44 are retrospective summaries, not one specific historical event.
+4. **Natural signs:** 35:9 and 35:27 are recurring signs, not one rainfall or revival event.
+
+**Surah 35 status:** all 45 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 36–40 are reviewed.
