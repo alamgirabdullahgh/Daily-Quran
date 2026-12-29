@@ -190,3 +190,23 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 4. **Creation signs:** 79:27–33 are general signs, not a specific creation episode.
 
 **Surah 79 status:** all 46 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 80 is reviewed.
+
+
+## Surah 80 — complete verse-by-verse disposition (42/42 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 80:1–10 | Event — the Prophet turns away while a blind man approaches seeking purification/guidance | A specific encounter: the Prophet is engaged with a prominent opponent, a blind man comes seeking instruction, and the Prophet's response is corrected. The man's name is not given in the Qur'an; “Abdullah ibn Umm Maktum” is external asbab/sirah identification. |
+| 80:11–16 | Non-event | Qur'an as a reminder preserved in honoured, purified sheets and written by noble scribes; general revelation description. |
+| 80:17–23 | Non-event | Human creation, life, death, burial, and failure to fulfil divine command as general doctrine. |
+| 80:24–32 | Non-event | Food, rain, crops, fruits, and pasture as recurring provision signs; not one particular rainfall/harvest event. |
+| 80:33–42 | Eschatological scene — the deafening blast arrives, relatives flee from one another, and faces are divided into radiant and dust-covered groups | Future judgment scene and division of humanity. |
+
+### Surah 80 main/supporting verse decisions
+
+1. **Blind man encounter:** 80:1–10 is one bounded scene; the man's name is external historical identification.
+2. **Revelation:** 80:11–16 is a general description of scripture, not a new revelation occasion.
+3. **Provision:** 80:24–32 is recurring natural signs, not a named rain/harvest event.
+4. **Future gathering:** 80:33–42 is a single eschatological scene.
+
+**Surah 80 status:** all 42 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 08 (Surahs 71–80; 347 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
