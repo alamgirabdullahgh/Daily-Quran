@@ -40,3 +40,20 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Death challenge:** 62:6–8 is general doctrine, not an individual death event.
 
 **Surah 62 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 63–70 are reviewed.
+
+
+## Surah 63 — complete verse-by-verse disposition (11/11 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 63:1–6 | Non-event / general hypocrite profile | Describes hypocrites' false testimony, oaths, appearance, fear, and refusal to seek the Prophet's forgiveness; no single named gathering or encounter is narrated. |
+| 63:7–8 | Event-linked historical utterance — hypocrites say not to spend on the Prophet's companions and threaten to expel the weaker group from Medina | A specific political statement about withholding support and expelling believers; the speaker is unnamed in the Qur'an. “Abdullah ibn Ubayy” is external asbab/sirah identification and must be labelled as such. |
+| 63:9–11 | Non-event | General warning not to let wealth/children distract from remembrance and reminder that death's appointed time cannot be delayed. |
+
+### Surah 63 main/supporting verse decisions
+
+1. **Hypocrites' expulsion threat:** 63:7–8 is the direct utterance; keep the speaker unnamed in Qur'anic wording and label traditional identification separately.
+2. **General hypocrite description:** 63:1–6 is thematic, not one bounded incident.
+3. **Death and charity:** 63:9–11 is general exhortation, not an individual's deathbed scene.
+
+**Surah 63 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 64–70 are reviewed.
