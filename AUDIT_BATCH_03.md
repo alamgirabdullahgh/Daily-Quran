@@ -95,3 +95,41 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 4. **Future scenes:** 22:1–2, 22:14, 22:19–24, and 22:56–57 belong in the eschatological register.
 
 **Surah 22 status:** all 78 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 23–30 are reviewed.
+
+
+## Surah 23 — complete verse-by-verse disposition (118/118 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 23:1–11 | Non-event / general believer qualities and reward | Describes qualities of successful believers and their inheritance of Firdaus; no bounded scene. |
+| 23:12–16 | Non-event | Human creation stages and resurrection are general signs/doctrine, not a specific person's creation or resurrection. |
+| 23:17–22 | Non-event | General signs of the heavens, rain, plants, animals, and transport. |
+| 23:23–30 | Event — Noah's call, rejection, Ark, and rescue | A connected narrative: Noah calls his people (23:23–25), prays for help (23:26), receives the Ark instruction (23:27), boards with believers and animals, and is rescued (23:28–30). |
+| 23:31–41 | Event — an unnamed later community and its messenger are rejected and destroyed | A bounded but unnamed prophetic episode: a later generation is raised (23:31), a messenger calls them (23:32), leaders reject him (23:33–38), the messenger prays (23:39), punishment comes (23:40–41). Do not assign a nation or prophet's name without external evidence. |
+| 23:42–44 | Non-event / retrospective summary | Later generations and successive messengers are summarized collectively; no single episode. |
+| 23:45–49 | Event — Moses and Aaron sent to Pharaoh and his chiefs | They are sent with signs and authority, Pharaoh's chiefs reject them, and Moses receives the Book. This is a concise historical summary; it does not provide the full Exodus chronology. |
+| 23:50 | Event-linked summary — Maryam and Jesus placed in a secure elevated place with water | A concise reference to Maryam and Jesus being made a sign and settled in a secure place with flowing water. Keep as a summary reference; the exact location is not named. |
+| 23:51–56 | Non-event | General instruction to messengers and correction of those who assume wealth/children are immediate good. |
+| 23:57–62 | Non-event | General qualities of believers, good deeds, and divine justice. |
+| 23:63–77 | Non-event / general warning | Describes people whose hearts are heedless, their reaction to punishment, and the Prophet's warning; no named community or bounded incident. |
+| 23:78–90 | Non-event | General hearing, sight, life/death, creation, and monotheism questions. |
+| 23:91–92 | Non-event | Theological declaration that Allah has no child or partner. |
+| 23:93–95 | Non-event / future conditional prayer | The Prophet is instructed to pray for protection if the promised punishment is shown; no completed scene. |
+| 23:96–98 | Non-event | General instruction to repel evil with good and seek refuge from devils. |
+| 23:99–100 | Eschatological scene — a dying person asks to return, but a barrier is placed until resurrection | A future/after-death scene of regret and denied return. Keep in the eschatological register. |
+| 23:101–108 | Eschatological scene — trumpet, weighing, and Hell dialogue | Future trumpet blast, broken family ties, scales, the losers' faces, and their plea for relief from the Fire. Keep as a future judgment sequence. |
+| 23:109–111 | Eschatological scene — believers who were mocked receive reward | Future divine response to those who prayed and were mocked by deniers; keep in the future register. |
+| 23:112–114 | Eschatological scene — people asked how long they remained on earth | Future dialogue about the short duration of worldly life. |
+| 23:115–118 | Non-event / concluding doctrine and supplication | Purpose of creation, divine sovereignty, and final prayer for mercy; not a narrated episode. |
+
+### Surah 23 main/supporting verse decisions
+
+1. **Noah:** 23:23–30 is one connected event; 23:27 is the Ark instruction, 23:28–30 boarding/rescue and aftermath.
+2. **Unnamed later community:** 23:31–41 is a distinct prophetic episode, but the people and messenger are not named. Keep the heading neutral.
+3. **Moses and Aaron:** 23:45–49 is a concise parallel summary of their mission to Pharaoh; do not use it as a detailed plague or sea-crossing account.
+4. **Maryam and Jesus:** 23:50 is a short contextual summary; do not invent a place name for the elevated refuge.
+5. **Future scenes:** 23:99–114 are eschatological and must be kept separate from past historical events.
+
+**Surah 23 status:** all 118 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 24–30 are reviewed.
