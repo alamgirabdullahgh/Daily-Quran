@@ -1003,3 +1003,55 @@ All 129 verses have been reviewed. The surah contains several identifiable histo
 7. **Unspecified individuals:** 9:74–78 and 9:102–106 must not be assigned names from weak or disputed reports without explicit source and confidence notes.
 
 **Surah 9 completion status:** all 129 verses have received a provisional semantic disposition. The remaining first-batch surah is Surah 10; afterward the source index and exact event/non-event partition must be reconciled.
+
+
+## Surah 10 — complete verse-by-verse disposition (109/109 checked)
+
+All 109 verses have been reviewed. The surah contains three clear historical prophetic narratives (Noah, Moses/Pharaoh, and the people of Yunus) and several future judgment scenes. General creation statements, rhetorical examples, and retrospective summaries are not counted as bounded historical events.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 10:1–2 | Non-event | Opening and general revelation/prophetic mission statement; not a bounded revelation scene. |
+| 10:3 | Non-event | General creation and sovereignty statement, not a narrated six-day creation episode. |
+| 10:4 | Eschatological doctrine, not a bounded scene | General promise of resurrection and recompense. |
+| 10:5–6 | Non-event | Sun, moon, night/day, and creation signs; not a narrated creation event. |
+| 10:7–10 | Eschatological scene — Paradise inhabitants' prayers and greeting | 10:10 depicts the inhabitants' prayer, greeting, and final praise in Paradise. Keep in the future-scene register; 10:7–9 are general contrast/context, not equal main verses. |
+| 10:11–12 | Non-event | General human response to hardship and divine forbearance. |
+| 10:13–14 | Non-event / retrospective summary | Collective destruction of earlier communities and later succession; no specific people or episode identified. |
+| 10:15–18 | Non-event | Revelation objections and general shirk discourse. |
+| 10:19–21 | Non-event | General human unity/division and response to mercy; not a bounded episode. |
+| 10:22–23 | Illustrative sea-danger scene, not a named historical event | A generic scenario of people aboard ships encountering a storm, invoking Allah, and then transgressing after rescue. Treat as an illustrative example of human behavior, not a dated or named sea-rescue event. |
+| 10:24 | Parable — worldly life compared with vegetation | Explicit simile/parable; keep in a separate parable register, not historical-event totals. |
+| 10:25–27 | Eschatological doctrine and general recompense | Invitation to the abode of peace and general reward/punishment; no developed scene. |
+| 10:28–30 | Eschatological scene — alleged partners disavow worshippers | Future gathering, separation, dialogue, and return to Allah. Keep as a future judgment scene, not past history. |
+| 10:31–44 | Non-event | Theological questions, Qur'anic challenge, and general discourse. |
+| 10:45 | Eschatological scene — gathering and mutual recognition | Future gathering and recognition of the brief worldly stay. Keep distinct from the 10:28–30 dialogue scene, although both belong to the wider judgment. |
+| 10:46–49 | Non-event | General warning, messengers' role, and appointed terms. |
+| 10:50–54 | Eschatological scene — punishment arrives and regret | A future warning/scene in which wrongdoers ask about the punishment, are told to taste it, and regret their deeds. Keep in the future-scene register; do not confuse with a past historical punishment. |
+| 10:55–70 | Non-event | General sovereignty, guidance, revelation, and theological correction. |
+| 10:71–73 | Event — Noah and his people | A connected narrative: Noah's public challenge (10:71–72), rejection, rescue of Noah and those with him in the Ark, and drowning of deniers (10:73). Keep as one episode. |
+| 10:74 | Non-event / retrospective summary | Other messengers after Noah are mentioned collectively; not one event. |
+| 10:75–82 | Event — Moses and Aaron before Pharaoh; contest with magicians | A connected confrontation: mission, rejection, challenge, magicians' devices, and defeat of their magic. Keep as one contest episode; distinguish it from the later drowning. |
+| 10:83–86 | Event-context — small group believes and seeks protection | Describes the believers among Moses' people and their prayer for deliverance. Keep as supporting context to the Moses/Pharaoh confrontation, not as the sea crossing. |
+| 10:87 | Event-context — instruction to establish houses and prayer | Divine instruction to Moses and Aaron concerning the believers' homes and prayer. It is a connected instruction phase, not a separate miracle. |
+| 10:88–89 | Event-context — Moses' prayer and its acceptance | Moses' supplication against Pharaoh's power and Allah's response. Keep as a distinct prayer/response phase before the drowning; do not merge with the actual death scene. |
+| 10:90–92 | Event — Pharaoh's drowning and body made a sign | 10:90 is the drowning and last-minute profession; 10:91 is the response; 10:92 is the body preserved as a sign for later people. Keep as one event and aftermath. |
+| 10:93 | Non-event / retrospective summary | Israel's settlement and provision are summarized; not a new bounded event. |
+| 10:94–97 | Non-event | General guidance, doubt warning, and recurring rejection. |
+| 10:98 | Event — people of Yunus believe and punishment is lifted | A specific community believes and the humiliating punishment is removed for a period. Keep as one event; the town's exact identity is not stated in the verse. |
+| 10:99–102 | Non-event | General doctrine of belief, signs, and warning. |
+| 10:103 | Non-event / general promise | General statement that messengers and believers are saved; not a new named rescue episode. |
+| 10:104–109 | Non-event | Prophetic declaration, monotheism, guidance, and patience. |
+
+### Surah 10 main/supporting verse decisions
+
+1. **Noah:** 10:71–73 is one narrative; 10:73 is the direct rescue/drowning outcome. Keep separate from the Noah account in 7:59–64 while allowing cross-reference.
+2. **Moses/Pharaoh:** 10:75–82 is the contest with the magicians; 10:83–89 are the believers' response, divine instruction, and Moses' prayer; 10:90–92 are the drowning and body-as-sign. These are linked phases, not one undifferentiated event.
+3. **People of Yunus:** 10:98 is the direct verse. Do not invent the town's name or detailed chronology from the Qur'anic wording.
+4. **Future judgment:** 10:10, 10:28–30, 10:45, and 10:50–54 are future-oriented scenes/doctrine. Keep the distinct scenes separate and do not merge them into past history.
+5. **Parable and illustration:** 10:22–23 is a generic sea-danger scenario; 10:24 is an explicit parable. Neither is a named historical event.
+6. **Creation:** 10:3 and 10:5–6 are general creation signs, consistent with 2:29, 4:1, 6:2, and 7:54; they should not be counted as bounded creation narratives.
+
+**Surah 10 completion status:** all 109 verses have received a provisional semantic disposition. This completes the verse-by-verse first pass for Surahs 1–10 (1,473 verses). The batch is not yet final: next steps are source-index reconciliation, exact main/parenthetical verse placement, generation of the final two lists, and mechanical validation of the 1,473-verse partition.
