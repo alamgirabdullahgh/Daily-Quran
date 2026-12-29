@@ -131,3 +131,11 @@
 - Completed the first-pass review of existing Surah 3 event headings, including main/supporting distinctions for Maryam/Zakariya/Yahya/Jesus, Mubahala, Badr, Uhud, and the post-Uhud expedition.
 - Recorded that 3:81–82 is the prophets' covenant, not the primordial covenant of all human souls; 3:93 is not Jacob's testament; 3:59 is an analogy, not Adam's creation; and 3:46 predicts cradle speech rather than narrating the actual speech.
 - **Surah 3 first pass complete, not certified final.** Source-list edits, exact parenthetical reconciliation, and coverage recount remain. Batch 01 remains OPEN.
+
+
+### 2026-12-29 continuation — Surah 4 first-pass event-heading review
+- Compared all current event-index headings containing Surah 4 references against the Bengali verse text.
+- Flagged 4:1 as a general creation statement rather than the Adam-creation narrative; 4:125 as Abrahamic doctrine rather than Abraham's test; 4:153–156 as distinct Sinai retrospective material; and 4:157–158 as the direct Jesus-raising passage.
+- Recorded main/supporting placement for the Tu'ma-related legal dispute (4:105–113), with the name treated as external sabab identification rather than Qur'anic wording.
+- Distinguished the death/angel scene (4:97–99) from general death rulings, and removed legal/thematic descriptions from named battle or staged-dialogue headings.
+- Surah 4 first pass is in progress; all 176 verses and full event-list reconciliation remain to be completed. Batch 01 remains OPEN.
