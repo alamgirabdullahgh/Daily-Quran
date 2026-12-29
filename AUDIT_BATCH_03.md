@@ -53,3 +53,45 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 8. **Future scenes:** 21:39–40, 21:47, and 21:95–104 are eschatological and must not be merged into past historical chronology.
 
 **Surah 21 status:** all 112 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 22–30 are reviewed.
+
+
+## Surah 22 — complete verse-by-verse disposition (78/78 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 22:1–2 | Eschatological scene — earthquake/terror of the Hour | Future scene of the Hour's shock and human terror. Keep in the future register. |
+| 22:3–4 | Non-event | General argument about those who dispute and follow rebellious devils. |
+| 22:5–7 | Non-event / resurrection proof | Human creation stages, barren land revived, and certainty of resurrection are general signs/doctrine, not a particular birth or resurrection episode. |
+| 22:8–13 | Non-event | General polemic and description of wavering belief. |
+| 22:14 | Eschatological scene — believers enter Gardens | Future reward scene; keep separate from historical events. |
+| 22:15–16 | Non-event | General warning and revelation statement. |
+| 22:17–18 | Eschatological judgment reference / general doctrine | 22:17 says Allah will judge between religious communities on the Day of Resurrection; 22:18 describes the universal prostration of creation. These are future/doctrinal statements, not a bounded historical scene. |
+| 22:19–22 | Eschatological scene — two disputing parties and punishment in Hell | A future dispute between opposing parties, with garments of fire, boiling water, melting, and iron maces. Keep in the future-judgment register. |
+| 22:23–24 | Eschatological scene — believers enter Paradise and are adorned | Future Paradise entry and reward; keep as a separate scene. |
+| 22:25 | Non-event / historical-context candidate | Describes those who disbelieve and obstruct the Sacred Mosque, but the wording is general and does not narrate one named incident. Do not title as a specific Treaty of Hudaybiyyah or conquest episode without external context. |
+| 22:26–29 | Event — Abraham is shown the site of the House and the Hajj proclamation is made | A connected sacred-house episode: Abraham is directed to the House and its purification (22:26), commanded to proclaim Hajj (22:27), and the pilgrims arrive and perform rites (22:28–29). Keep 22:26 as principal for the House/site instruction and 22:27–29 as the proclamation/ritual response. |
+| 22:30–37 | Non-event / ritual and ethical instruction | General respect for sacred rites, avoidance of idols/false speech, sacrificial animals, and the principle that piety—not flesh/blood—reaches Allah. These are laws/principles, not one particular sacrifice. |
+| 22:38 | Non-event | General promise of divine defence of believers. |
+| 22:39–40 | Event-linked historical context — permission to fight for the wronged and expelled | The verses explicitly refer to people who are fought because they were wronged and expelled from their homes for saying “our Lord is Allah.” This is a historical-context statement about the early persecuted believers, but no named battle or individual is narrated. Keep only as a contextual event entry with the unnamed-group caveat, not as a battle scene. |
+| 22:41 | Non-event | General description of believers empowered in the land and their duties. |
+| 22:42–44 | Non-event / retrospective summary | Earlier communities and messengers are listed collectively; no new bounded episode. |
+| 22:45–48 | Non-event / retrospective warning | Destroyed towns, abandoned wells/palaces, and the appointed term are general reminders; no specific town is named. |
+| 22:49–54 | Non-event | General warning, prophetic mission, and revelation discourse. |
+| 22:55 | Eschatological expectation, not a bounded scene | Deniers remain in doubt until the Hour or punishment comes suddenly; no developed scene. |
+| 22:56–57 | Eschatological scene — judgment and division of believers/disbelievers | Future sovereignty and judgment, with believers in Gardens and disbelievers in humiliating punishment. Keep in the future register. |
+| 22:58–60 | Non-event / general promise | General promise to emigrants, those killed/die in Allah's cause, and the wronged person who responds proportionately. No named individual or campaign. |
+| 22:61–66 | Non-event | General creation, night/day, rain, sea, life/death, and divine sovereignty. |
+| 22:67–70 | Non-event | General ritual rules, dispute, and divine knowledge/judgment; 22:69 is a future verdict principle, not a narrated courtroom scene. |
+| 22:71–76 | Non-event | General idol polemic, human weakness, messenger selection, and divine knowledge. |
+| 22:77–78 | Non-event | General worship, striving, and Abrahamic religious identity. |
+
+### Surah 22 main/supporting verse decisions
+
+1. **Abraham and the Sacred House/Hajj:** 22:26 is principal for the House's site and purification; 22:27 is the Hajj proclamation; 22:28–29 describe the pilgrims' response/rites. Do not treat every subsequent Hajj law (22:30–37) as part of the historical construction event.
+2. **Permission to fight:** 22:39–40 is a historical-context statement about wronged and expelled believers, not a named battle. Keep the identity and chronology cautious.
+3. **Earlier towns:** 22:42–48 are retrospective generalizations; do not assign them to one destruction event.
+4. **Future scenes:** 22:1–2, 22:14, 22:19–24, and 22:56–57 belong in the eschatological register.
+
+**Surah 22 status:** all 78 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 23–30 are reviewed.
