@@ -203,3 +203,41 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **City oath:** 90:1–4 is an oath/context statement, not a narrated event in the city.
 
 **Surah 90 status:** all 20 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 09 (Surahs 81–90; 304 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 09 — source-index reconciliation ledger (Surahs 81–90)
+
+Apply these corrections only to references from Surahs 81–90; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 85:15 and 85:22; these are general divine attributes and Qur'an preservation, not a narrated Throne/Lawh event. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 82:10–12; these describe recording angels and their ongoing function, not angel creation. |
+| 31 | আদ জাতি (ইরাম) | Retain 89:6–8 as the direct concise reference to Iram/'Ad. |
+| 45 | মক্কার নিরাপত্তা দোয়া | Remove 90:1–2; these are an oath by the city and the Prophet's presence, not a supplication for city security. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয় | Remove 85:17–20 and 89:9–14 as one combined event; these are collective retrospective warnings. Reassign 89:6–8 to 'Ad, and keep other collective references out of event chronology. |
+| 82 | তূরে 40 দিন | Remove 87:18–19; they are a reference to earlier scriptures, not the Mount appointment. |
+| 118 | আসহাবুল উখদুদ | Retain 85:4–8 as the direct persecution narrative; remove 85:10–11, which are general future reward/punishment promises. |
+| 145 | প্রথম ওহী | Rename to “Prophet's revelatory vision at the horizon” and retain 81:23 as a parallel reference to 53:5–18; remove 81:19–22 and 81:24–25 as general revelation/defence statements. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 09 references; thematic collection, not one bounded event. |
+| 201 | সূর্য-চন্দ্র আলোহীন | Move 81:1–5 and 82:1–2 to the future cosmic judgment register; these are eschatological signs, not historical events. |
+| 202 | সমুদ্র আগুন | Move 81:6 and 82:3 to the future cosmic judgment register; not a historical sea event. |
+| 204 | পৃথিবীর সাক্ষ্য | Remove 84:1–5 from a “earth testimony” heading; these verses describe cosmic obedience and the earth expelling contents, not the earth testifying. |
+| 205 | কবর উন্মোচন | Retain 82:4–5 as the future graves-opening/accountability scene. |
+| 209 | আমলনামা বণ্টন | Retain 84:7–12 as the right-hand/behind-the-back record and outcomes. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 81:7–14, 82:13–19, 83:4–17, 86:9–10, and 89:21–26 as future judgment/record/punishment scenes; keep scene phases distinct. |
+| 224 | উপহাসকারীদের পরিণতি | Remove 83:29–33 as a general description of past mockery; 83:34–36 is a future reversal and belongs in the eschatological register. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain 83:14–17 and 88:1–7 as future Hell scenes; remove 87:12–13 and 90:19–20 from a dialogue heading because they are general punishment statements. |
+| 228 | তাসনীম রাহীক | Retain 83:22–28 as the future Paradise drink/reward scene. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Retain 83:18–21, 88:8–16, and 89:27–30 as future Paradise scenes; distinguish the records, Garden description, and tranquil-soul entry. |
+
+### Additional Batch 09 event entries required
+
+- **85:4–8 — People of the Trench burn believers for their faith:** keep historical identities/location unspecified unless externally sourced.
+- **81:23 — the Prophet sees the messenger at the clear horizon:** a revelatory vision reference, not a complete first-revelation account.
+- **89:6–8 — Iram/'Ad:** concise historical summary; cross-reference the fuller 'Ad narrative.
+- **82:4–5 and 84:7–15 — graves opened and records distributed:** future scenes, not historical events.
+- **83:29–33 — mockery of believers:** recurring social behaviour, not one named event.
+- **90:1–2 — city oath:** not a Meccan security prayer or historical event.
+
+**Reconciliation status:** this is the Batch 09 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 243-verse partition remain to be generated and validated.
