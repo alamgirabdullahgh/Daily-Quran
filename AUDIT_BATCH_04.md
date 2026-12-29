@@ -216,3 +216,39 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 8. **Future scenes:** 37:11–39, 37:40–60, and 37:62–68 are eschatological and must not be mixed with past events.
 
 **Surah 37 status:** all 182 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 38–40 are reviewed.
+
+
+## Surah 38 — complete verse-by-verse disposition (88/88 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 38:1–16 | Non-event / retrospective warning | Revelation, opponents' objections, and a collective list of earlier communities (Noah, 'Ad, Pharaoh, Thamud, Lot, al-Aykah); no new specific episode. |
+| 38:17–20 | Event-linked summary — David's worship and authority | David's patience, glorification by mountains/birds, and strengthened kingdom are recalled; 38:18–20 is a concise historical summary. |
+| 38:21–25 | Event — two disputants enter David's chamber and present the ewe dispute | A specific judicial test: two disputants enter unexpectedly, one describes the 99 ewes/one ewe dispute, David judges, recognizes the test, seeks forgiveness, and prostrates. |
+| 38:26 | Event-linked divine instruction to David as ruler | Direct command to judge with truth and not follow desire; keep as the moral/legal conclusion to the David judgment scene, not a separate episode. |
+| 38:27–29 | Non-event | General creation purpose and Qur'anic reflection. |
+| 38:30 | Event-linked summary — Solomon is granted to David | A concise statement that Solomon is granted to David; not a separate birth scene. |
+| 38:31–33 | Event — Solomon is distracted by fine horses and orders them brought back | The horses are presented, Solomon realizes his distraction from remembrance, and he orders them returned and handles them. The exact meaning of the final action has interpretive disagreement; do not overstate the details. |
+| 38:34–40 | Event — Solomon is tested, prays for a unique kingdom, and receives wind/jinn authority | A body is placed on Solomon's throne, he turns back to Allah, asks forgiveness and a unique kingdom, and Allah subjects the wind and devils to him. The “body” detail is not explained by the Qur'an; avoid asserting a specific identity/story. |
+| 38:41–44 | Event — Ayyub's affliction, recovery, family restored, and oath resolved | Ayyub calls upon Allah, is instructed to strike the ground, receives a spring for washing/drinking, is given family and mercy, and is instructed how to fulfil his oath without breaking it. |
+| 38:45–48 | Non-event / prophetic character list | Abraham, Isaac, Jacob, Ismail, al-Yasa', and Dhul-Kifl are praised for remembrance and goodness; no action sequence. |
+| 38:49–50 | Non-event / Paradise promise | General description of the good destination and open gates; no bounded entry scene. |
+| 38:51–54 | Eschatological scene — Paradise dwellers recline and receive provision | Future Paradise scene with fruit, drink, and companions. |
+| 38:55–64 | Eschatological scene — Hell's inhabitants dispute and accuse one another | Future Hell setting and dialogue, including the mutual blame of later and earlier followers. Keep in the future register. |
+| 38:65–70 | Non-event | General monotheism and statement about revelation/knowledge of the highest assembly; not a narrated event. |
+| 38:71–74 | Event — Adam created and angels commanded to prostrate; Iblis refuses | Direct creation/command/refusal scene. |
+| 38:75–78 | Event — Allah questions Iblis and expels/curses him | Iblis argues from fire/clay; Allah expels and curses him until the Day of Judgment. |
+| 38:79–83 | Event — Iblis asks for respite and vows to mislead humanity | Direct request, respite, and pledge, with exception for sincere servants. |
+| 38:84–85 | Eschatological warning / future consequence | Allah declares the truth and the future filling of Hell with Iblis and followers; future consequence, not a separate historical action. |
+| 38:86–88 | Non-event | General statement of the Prophet's role and warning. |
+
+### Surah 38 main/supporting verse decisions
+
+1. **David's judicial test:** 38:21–25 is the direct scene; 38:26 is the ruling principle given to David.
+2. **Solomon's horses:** 38:31–33 is distinct from the throne/body test and later wind/jinn authority (38:34–40).
+3. **Solomon's test:** 38:34–40 is one connected account; do not invent the identity of the “body” on the throne.
+4. **Ayyub:** 38:41–44 is the affliction, healing, restoration, and oath-resolution sequence.
+5. **Adam/Iblis:** 38:71–83 is the creation, refusal, expulsion, respite, and pledge sequence; keep phases distinct.
+6. **Future scenes:** 38:51–64 is Paradise/Hell dialogue and must be separated from past history.
+
+**Surah 38 status:** all 88 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 39–40 are reviewed.
