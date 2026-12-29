@@ -155,3 +155,48 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 4. **Parables:** 14:24–26 and the ashes comparison in 14:18 should be registered as illustrative material, not historical events.
 
 **Surah 14 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 15–20 are reviewed.
+
+
+## Surah 15 — complete verse-by-verse disposition (99/99 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 15:1–3 | Non-event | Revelation and general warning. |
+| 15:4–5 | Non-event | General principle of appointed terms for communities. |
+| 15:6–15 | Non-event | Recurring denial, demand for angels, and hypothetical ascent through a heavenly gate; no actual ascent scene is narrated. |
+| 15:16–18 | Non-event | General description of constellations and protection of the sky from devils; not a specific shooting-star incident. |
+| 15:19–25 | Non-event | General creation, provision, life/death, and gathering statements. |
+| 15:26–29 | Event — Adam's creation and the command to the angels | Direct account of human creation and the command to prostrate. 15:26 and 15:28–29 are principal creation/command verses; 15:27 is a separate jinn-creation statement and should not be merged into Adam's creation. |
+| 15:30–33 | Event — angels prostrate and Iblis refuses | One connected dialogue and refusal scene. |
+| 15:34–35 | Event — Iblis expelled and cursed | Direct expulsion and curse. |
+| 15:36–38 | Event — Iblis asks for respite and receives it | Direct request and divine response. |
+| 15:39–42 | Event — Iblis pledges to mislead humanity; divine exception | Connected pledge/dialogue. 15:40–42 specify the exception for sincere servants. |
+| 15:43–44 | Eschatological scene/reference — Hell and its seven gates | Future punishment setting; keep in a separate future register, not as an earthly historical event. |
+| 15:45–48 | Eschatological scene — the God-fearing enter Gardens and are welcomed | Future Paradise scene with greeting, removal of resentment, and security. |
+| 15:49–50 | Non-event | General declaration of mercy and punishment. |
+| 15:51–60 | Event — Abraham's angelic guests and the glad tidings of a son; mission to Lot's people | Abraham receives the guests, fears their refusal to eat, receives the glad tidings, and asks their mission; they explain that they are sent to a guilty people, while Abraham's family is to be saved except his wife. Keep 15:51–60 as one connected episode, but distinguish the annunciation from the mission to Lot. |
+| 15:61–66 | Event — angels arrive at Lot's house and warn him to leave | Lot receives the angels, learns the truth of their mission, and is told to leave with his family before morning. |
+| 15:67–71 | Event — townspeople confront Lot and he tries to protect his guests | Connected confrontation at Lot's house. |
+| 15:72–74 | Event — Lot's people are seized and the town overturned | The punishment at sunrise, town overturned, and stones cast. |
+| 15:75–77 | Non-event / retrospective sign | General reminder that the ruins are visible and a sign for observers; not a separate event. |
+| 15:78–79 | Event — people of the thicket punished | A brief but explicit reference to the people of the thicket as wrongdoers and divine retribution. Do not automatically equate them with Madyan without external tafsir evidence. |
+| 15:80–84 | Event — people of al-Hijr reject the messengers and are punished | They receive signs, carve secure homes in mountains, then are seized by a blast. Keep as one episode; the Qur'anic text explicitly names al-Hijr, while “Thamud” is an interpretive identification supported elsewhere but should be labelled as contextual. |
+| 15:85–86 | Non-event | General creation, truth, and the certainty of the Hour. |
+| 15:87–89 | Non-event | Revelation, worldly temptation, and the Prophet's warning role. |
+| 15:90–93 | Non-event / general warning | Describes those who divide the revelation and the coming questioning of their deeds; not one bounded historical episode. |
+| 15:94–96 | Non-event | General command to proclaim and the Prophet's protection from mockers. |
+| 15:97–99 | Non-event | General consolation, glorification, prostration, and worship. |
+
+### Surah 15 main/supporting verse decisions
+
+1. **Adam/Iblis:** 15:26–29 creation/command; 15:30–33 refusal; 15:34–35 expulsion; 15:36–38 respite; 15:39–42 pledge. These are linked phases, not unrelated events.
+2. **Jinn creation:** 15:27 concerns jinn created before Adam; do not place it under Adam's creation.
+3. **Abraham's guests:** 15:51–60 is distinct from the Lot-house visit in 15:61–74; the annunciation and the mission to Lot are connected but distinguishable phases.
+4. **Lot:** 15:61–74 is the angelic visit, confrontation, escape warning, and destruction sequence.
+5. **People of the thicket:** 15:78–79 is a short event reference; do not automatically merge it with 7:85–93 without a source-based identification.
+6. **People of al-Hijr:** 15:80–84 is a bounded punishment episode; label the identification with Thamud as cross-textual/contextual.
+7. **Future scenes:** 15:43–48 are eschatological and must not be counted as past historical events.
+
+**Surah 15 status:** all 99 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 16–20 are reviewed.
