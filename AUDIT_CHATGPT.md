@@ -516,3 +516,12 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Safeguards: 12:7 and 12:111 are meta-narrative; 12:102 describes the unseen source of the account; unnamed witness in 12:26–28 not identified as explicit Qur'anic wording.
 - Mechanical validation and exact reconciliation with the original event index remain pending; Batch 02 is not yet certified complete.
 - Next sequential work: Surah 13.
+
+
+### 2026-12-29 — Whole-Qur'an source-index comparison (supersedes older pending notes)
+
+- Rechecked the integrated event/non-event files directly, including Bengali, Arabic and Persian numerals in verse references.
+- Verified the integrated binary partition against all 6,236 canonical verses: event 2,609 unique; non-event 3,627 unique; overlap 0; missing 0; out-of-range 0; duplicates in either list 0.
+- Compared the original `quran_event_verses.md` with the independent event list: original 4,583 reference lines / 4,576 unique; 7 repeated lines; 2,012 original references not retained as events; 45 independent event references newly added.
+- Saved the comparison and the 45 additions / 7 original duplicate references in `GLOBAL_SOURCE_INDEX_RECONCILIATION.md`.
+- **Clarification:** older entries below/above this note that say integrated lists or global validation are still pending are superseded by the dated global-consolidation record and the current verification certificate. The original 231-heading source index remains intentionally unchanged. Heading-by-heading integration of the 2,012 removals and 45 additions is still a separate pending phase.
