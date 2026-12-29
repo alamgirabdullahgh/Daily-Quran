@@ -364,3 +364,39 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 7. **Sea danger:** 29:65–66 is a generic example, not a named rescue.
 
 **Surah 29 status:** all 69 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 30 is reviewed.
+
+
+## Surah 30 — complete verse-by-verse disposition (60/60 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 30:1–5 | Event — Roman defeat and predicted victory within a few years | A specific historical prophecy concerning the Romans' defeat and subsequent victory, with believers rejoicing in Allah's help. The verse does not give a precise battle/date; the identification with the Byzantine/Sasanian conflict is historical context and should be sourced separately. |
+| 30:6–7 | Non-event | General promise and criticism of those who know only the outward life of the world. |
+| 30:8–10 | Non-event / retrospective summary | Creation reflection and collective warning about the fate of earlier wrongdoers; no single named episode. |
+| 30:11–16 | Eschatological scene — resurrection and division of people | Allah begins creation again; criminals despair; alleged partners fail; people are divided into believers and disbelievers. Keep in the future register. |
+| 30:17–18 | Non-event | Prescribed glorification at times of day. |
+| 30:19–27 | Non-event | Life/death, human creation, spouses, languages, sleep, lightning, rain, heavens/earth, and resurrection are general signs/doctrine, not specific episodes. |
+| 30:28 | Parable — servants and masters as an analogy for shirk | Explicit example drawn from people's own social relationships; keep in a separate parable register. |
+| 30:29–32 | Non-event | General polemic against following desires and dividing religion. |
+| 30:33–36 | Non-event | General human response to hardship and mercy. |
+| 30:37–40 | Non-event | Provision, charity, riba, and divine creation/death/resurrection statements. |
+| 30:41–42 | Non-event / retrospective warning | Corruption on land and sea due to human deeds and instruction to observe earlier peoples; no specific environmental disaster or named destroyed community. |
+| 30:43–45 | Eschatological expectation, not a bounded scene | Command to prepare for the Day that cannot be averted and general division/recompense. Keep as future context, not a separate narrated event. |
+| 30:46–50 | Non-event | Winds, ships, rain, and revival of dead land as recurring natural signs; not one particular storm/rainfall. |
+| 30:51–53 | Non-event | Hypothetical wind damage and the inability to make the spiritually dead/hearing-deniers listen. |
+| 30:54 | Non-event | General human life stages and weakness/strength/old age. |
+| 30:55–57 | Eschatological scene — criminals swear they remained only briefly and the knowledgeable respond | Future resurrection dialogue and denial of the true duration; keep in the judgment register. |
+| 30:58–60 | Non-event | General Qur'anic examples, rejection, and instruction to remain patient. |
+
+### Surah 30 main/supporting verse decisions
+
+1. **Roman victory prophecy:** 30:2–5 is a specific historical prophecy and may be retained as an event reference; do not invent the exact date/battle from the Qur'anic wording. “Romans/Byzantines” and the opposing empire identification require historical sourcing.
+2. **Future division:** 30:11–16 is an eschatological sequence, not a past historical event.
+3. **Parable:** 30:28 is an analogy, not a historical social arrangement.
+4. **Corruption on land/sea:** 30:41–42 is a general principle and retrospective warning, not one named environmental event.
+5. **Rain and winds:** 30:46–50 are recurring natural signs, not one particular weather episode.
+6. **Future dialogue:** 30:55–57 is a distinct judgment scene.
+
+**Surah 30 status:** all 60 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 03 (Surahs 21–30; 1,010 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
