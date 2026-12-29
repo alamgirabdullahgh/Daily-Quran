@@ -615,6 +615,6 @@ Source checked: `data/quran-chunks/b/11.json` (123 Bengali verse entries). Revie
 
 ### Disposition totals
 
-- Event-related: 80 references (11:7; 11:18–23 excluded from event disposition as warning/doctrine; 11:25–99; 11:103–108). Note: event count in this line reflects the selected clusters: 1 + 25 + 11 + 8 + 15 + 12 + 4 + 6 = 82? **Recount required before certifying.**
-- Non-event: all remaining verses.
-- This semantic review is saved as a working disposition; the numerical partition must be mechanically checked against the 123 canonical verse numbers before the batch is marked complete.
+- Event-related: **82 references** — 11:7, 11:25–99, and 11:103–108 (1 + 75 + 6 = 82).
+- Non-event: **41 references** — all remaining verses (123 − 82 = 41).
+- These totals are a semantic working partition. A machine-level uniqueness/coverage check against the 123 canonical verse numbers is still required before certifying the batch.
