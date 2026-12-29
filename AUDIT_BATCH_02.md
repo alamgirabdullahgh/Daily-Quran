@@ -618,3 +618,48 @@ Source checked: `data/quran-chunks/b/11.json` (123 Bengali verse entries). Revie
 - Event-related: **82 references** — 11:7, 11:25–99, and 11:103–108 (1 + 75 + 6 = 82).
 - Non-event: **41 references** — all remaining verses (123 − 82 = 41).
 - These totals are a semantic working partition. A machine-level uniqueness/coverage check against the 123 canonical verse numbers is still required before certifying the batch.
+
+
+## Surah 12 — full verse-by-verse semantic disposition (111 verses)
+
+Source checked: `data/quran-chunks/b/12.json` (111 Bengali verse entries). The complete surah was read in canonical order.
+
+### Event-related sequence — Yusuf's life story
+
+- **Dream and its interpretation:** 12:4–6. Yusuf's dream, Ya'qub's warning, and the promise of divine selection/interpretive knowledge.
+- **Brothers' plot, well and false report:** 12:8–18. The brothers' plan (8–10), their request and Ya'qub's concern (11–14), Yusuf cast into the well (15), their return with the false account and bloodied shirt (16–18).
+- **Caravan and sale in Egypt:** 12:19–22. Discovery by the water-drawer, concealment/sale, purchase by the Egyptian official, and Yusuf's maturation.
+- **The official's wife and the shirt evidence:** 12:23–29. Attempted seduction, flight to the door, torn shirt, testimony/evidence and the official's response.
+- **Women of the city and prison:** 12:30–35. The banquet and hand-cutting scene (30–32), Yusuf's prayer (33–34), and the decision to imprison him (35).
+- **Two prisoners' dreams and their outcomes:** 12:36–42. The dreams, Yusuf's interpretation and call to monotheism, fulfilment of the interpretations, and continued imprisonment.
+- **The king's dream and Yusuf's release/appointment:** 12:43–57. The king's dream and failed interpretation (43–45), Yusuf's interpretation and agricultural plan (46–49), inquiry and vindication (50–53), appointment and responsibility over resources (54–57).
+- **Brothers' first and second visits; Benjamin retained:** 12:58–82. First arrival and recognition (58–62), return to Ya'qub and pledge (63–68), second arrival, cup planted/announced missing and search (69–76), brothers' reaction and eldest brother's decision (77–82).
+- **Ya'qub's grief and family reconciliation:** 12:83–98. His grief and loss of sight (83–86), search instruction (87), brothers' return and Yusuf's disclosure/forgiveness (88–92), shirt sent and sight restored (93–98).
+- **Family reunion and dream fulfilment:** 12:99–101. Arrival in Egypt, parents seated, prostration in fulfilment of the earlier dream, and Yusuf's prayer.
+
+### Non-event verses
+
+- **12:1–3:** Revelation and the Qur'an's narration of the best story; framing, not a narrated episode.
+- **12:7:** Explicitly comments on the story as a sign/lesson; it is a meta-narrative statement, not a separate event.
+- **12:102:** States that the account is unseen revelation and that the Prophet was not present at the brothers' plotting; it comments on the source of the account, not a new event.
+- **12:103–106:** General audience response, signs in creation and shirk; no discrete narrative.
+- **12:107:** General warning about punishment or sudden Hour; future possibility, not a developed event scene.
+- **12:108:** The Prophet's call and method; doctrinal instruction.
+- **12:109–110:** General statements about earlier messengers, travel/observation, divine help and punishment. These summarize a recurring prophetic pattern; they do not identify or narrate a particular named event in this surah.
+- **12:111:** Concluding lesson about the stories; meta-narrative statement, not an event.
+
+### Main/supporting placement and safeguards
+
+- Keep the narrative as one connected Yusuf story with internal episode headings; do not split every dialogue or reaction into a separate independent event.
+- Main anchors include 12:4–6, 12:8–18, 12:19–22, 12:23–29, 12:30–35, 12:36–42, 12:43–57, 12:58–82, 12:83–98 and 12:99–101. Supporting verses should remain attached to their episode according to the repository's “মূল আয়াত / সমপর্যায়ের আয়াত” convention.
+- 12:24 should not be expanded into speculative psychological detail beyond the wording; preserve the verse's stated exception/protection.
+- 12:26–28 contains the shirt-direction evidence; do not attribute the unnamed witness's identity as explicit Qur'anic wording.
+- 12:50–53 includes the king's inquiry and the woman's admission/clarification; do not overstate the precise identity of every speaker where the Bengali translation leaves it implicit.
+- 12:100 is the fulfilment of the dream in 12:4; preserve that explicit internal connection.
+- 12:109–110 is a general prophetic-pattern passage, not a substitute for the detailed earlier narratives.
+
+### Working disposition totals
+
+- Event-related: **97** (12:4–6 and 12:8–101).
+- Non-event: **14** (12:1–3, 12:7, and 12:102–111).
+- Total: **111**; no overlap by construction. Mechanical extraction/uniqueness validation and reconciliation with the current event index are still required before batch certification.
