@@ -483,3 +483,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Removed the unsupported Banu Nadir/Qurayza identification from 8:55–58 and the Aws–Khazraj reconciliation association from 8:61–64.
 - Separated Badr action from legal instructions, treaty policy, and the Pharaoh comparison in 8:52–54.
 - Current-reference review saved; complete 75-verse sweep and exact output-list edits remain.
+
+
+### 2026-12-29 continuation — Surah 9 first-pass reconciliation saved
+- Reconciled current Surah 9 event references for the cave, Hunayn, Tabuk context, Masjid al-Dirar, and the three whose repentance was deferred.
+- Corrected 9:129: it is a doctrinal statement about Allah as Lord of the Throne, not an Arsh event.
+- Corrected 9:114: it concerns Abraham's seeking forgiveness for his father, not a previous-nations destruction episode.
+- Clarified that the Barā'ah verses are a treaty/proclamation passage, not a narration of the full Farewell Hajj; Tabuk passages do not narrate a battle at Tabuk.
+- Current-reference review saved; full 129-verse sweep and exact output-list edits remain.
