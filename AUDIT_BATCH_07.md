@@ -78,3 +78,21 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Earlier deniers:** 64:5–6 is retrospective summary, not a specific event.
 
 **Surah 64 status:** all 18 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 65–70 are reviewed.
+
+
+## Surah 65 — complete verse-by-verse disposition (12/12 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 65:1–7 | Non-event / legal rulings | Divorce, waiting periods, housing, maintenance, pregnancy, breastfeeding, and spending rules; no named couple or individual case is narrated. |
+| 65:8–10 | Non-event / retrospective generalization | Many towns disobeyed their Lord and messengers and were punished, but no towns or episodes are named. |
+| 65:11 | Non-event / general prophetic mission and Paradise promise | A messenger recites clear verses and believers are promised Gardens; no specific revelation gathering or Paradise entry scene. |
+| 65:12 | Non-event | Creation of seven heavens and earth as general doctrine/sign. |
+
+### Surah 65 main/supporting verse decisions
+
+1. **Divorce rulings:** 65:1–7 is legislation, not a specific divorce case.
+2. **Destroyed towns:** 65:8–10 is a collective summary, not one named historical event.
+3. **Paradise:** 65:11 is a general promise, not a developed future scene.
+
+**Surah 65 status:** all 12 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 66–70 are reviewed.
