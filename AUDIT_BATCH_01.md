@@ -950,3 +950,56 @@ All 75 verses have been reviewed. Surah 8 is closely tied to Badr, but not every
 6. **General laws:** 8:60–66 and 8:72–75 are not historical event passages merely because they occur in a surah revealed in a battle context.
 
 **Surah 8 completion status:** all 75 verses have received a provisional semantic disposition. Final source-index edits and the exact partition remain pending until Surahs 9 and 10 are complete.
+
+
+## Surah 9 — complete verse-by-verse disposition (129/129 checked)
+
+All 129 verses have been reviewed. The surah contains several identifiable historical contexts: the public treaty proclamation, Hunayn, the cave during the Hijrah, Tabuk-related passages, the mosque of harm, and the repentance of three who remained behind. These are separated from broad hypocrite/Bedouin descriptions and general rulings.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 9:1–6 | Event — public declaration of treaty disavowal and safe-conduct | A bounded public proclamation to polytheist groups, including the notice of four months and protection for anyone seeking safety. Keep as one declaration episode; 9:4 distinguishes protected treaty partners and 9:6 the safe-conduct provision. |
+| 9:7–16 | Non-event / treaty and conflict context | General treaty conditions, repeated covenant-breaking, and exhortation to fight; not a single narrated battle. A specific opponent group or campaign must not be inferred from these verses alone. |
+| 9:17–24 | Non-event | General mosque, faith, migration, and loyalty principles. |
+| 9:25–27 | Event — Battle of Hunayn | 9:25 describes the initial confidence and retreat; 9:26 divine reassurance and aid; 9:27 the aftermath/acceptance of repentance. Keep as one battle event with 9:25–26 principal and 9:27 aftermath. |
+| 9:28–37 | Non-event | Sacred Mosque access, jizya, doctrinal polemic, and calendar rules. |
+| 9:38–39 | Non-event / Tabuk mobilization exhortation | A call to mobilize and warning against staying behind; not itself a report of the expedition's actions. |
+| 9:40 | Event — cave during the Prophet's Hijrah | Direct reference to the Prophet and his companion in the cave when the disbelievers expelled him. Keep as a distinct Hijrah scene; the cave's identification as Thawr is external historical context, not named in the verse. |
+| 9:41 | Non-event / mobilization command | General command to go forth with available resources; not an action report. |
+| 9:42–49 | Non-event / Tabuk pre-expedition context | Describes excuses, reluctance, and hypocritical motives before departure. Retain as contextual material for Tabuk only if the event entry clearly distinguishes exhortation/excuses from the expedition itself. |
+| 9:50–57 | Non-event / thematic | Recurrent hypocrite reactions, wealth, oaths, and charity disputes; not one bounded episode. |
+| 9:58–64 | Non-event / thematic | Complaints, mockery, and recurring conduct; no single named incident. |
+| 9:65–69 | Non-event / thematic warning | General account of mockery and comparison with earlier communities. |
+| 9:70 | Non-event / retrospective summary | Lists earlier peoples and their destruction; not one bounded event. |
+| 9:71–73 | Non-event | General community qualities and instruction to the Prophet. |
+| 9:74 | Non-event / possible historical context | Refers to statements of disbelief and an unfulfilled intention, but the participants and episode are not identified in the verse. Do not assign a named incident without reliable external evidence. |
+| 9:75–78 | Non-event / unnamed moral case | A person/group's pledge to give charity after receiving wealth and subsequent failure is described, but no identity or bounded historical setting is given. Traditional identifications require source and confidence note; do not present them as Qur'anic fact. |
+| 9:79–80 | Non-event / recurring conduct | Mockery of charitable giving and the rule concerning forgiveness; not a single named episode. |
+| 9:81–89 | Event-context — Tabuk non-participation and response | 9:81–83 directly describe those who stayed behind and the Prophet's response; 9:86–89 repeat the mobilization and refusal. This is contextual material around Tabuk, but not a report of battlefield action. Keep under a clearly labelled “Tabuk: those who stayed behind” context entry if the index includes pre/post-expedition episodes. |
+| 9:90–96 | Event-context — excuses and return from Tabuk | Describes those who sought exemption and the excuses made on the Prophet's return. It is a connected Tabuk response sequence, not an independent battle. Separate the genuine excuses (9:91–92) from those who had no valid excuse (9:93–96). |
+| 9:97–101 | Non-event / thematic | General descriptions of Bedouin groups and hypocrites; not a single event. |
+| 9:102–106 | Non-event / repentance and delayed judgment | Some people acknowledge mixed good and bad deeds and await Allah's decision; the passage does not name the individuals or explicitly identify them with the three in 9:118. 9:103–105 give general instructions about charity, prayer, and accountability. Do not merge with the three who stayed behind without evidence. |
+| 9:107–110 | Event — mosque of harm (Masjid al-Dirar) | A bounded episode concerning construction of a mosque intended for harm/division and the Prophet's prohibition against standing there. Keep 9:107–110 as one event; 9:109–110 explain the contrast and consequences. |
+| 9:111–112 | Non-event | General covenant and qualities of believers. |
+| 9:113–114 | Event-linked retrospective reference — Abraham and his father | 9:114 explicitly recalls Abraham's promise to seek forgiveness for his father and his later disavowal when the enmity became clear. This is retrospective context, not a new full scene. Use only as supporting verse(s) for the Abraham/father episode, not as an independent destruction event. |
+| 9:115–116 | Non-event | General guidance and divine sovereignty. |
+| 9:117–118 | Event — hardship of Tabuk and repentance of three who remained behind | 9:117 describes the difficult expedition context and divine acceptance of the believers; 9:118 specifically narrates the three whose case was deferred and whose distress ended with acceptance of repentance. Keep as one connected post-Tabuk episode, with 9:118 principal for the three. Their names are not in the Qur'anic wording and should be externally sourced if included. |
+| 9:119 | Non-event | General command to be with the truthful. |
+| 9:120–121 | Event-context — Tabuk hardship and recorded effort | The verses explicitly describe thirst, fatigue, hunger, steps taken, and expenditure in the Prophet's cause. They are direct contextual references to the expedition, but not a standalone battle action. Keep as supporting context to Tabuk. |
+| 9:122–123 | Non-event / general instruction | Knowledge, delegation, and fighting rules; not one event. |
+| 9:124–127 | Non-event / thematic | Reactions of believers and hypocrites to revelation; recurring pattern, not a single incident. |
+| 9:128–129 | Non-event | General description of the Prophet's concern and declaration of reliance on Allah. |
+
+### Surah 9 main/supporting verse decisions
+
+1. **Treaty proclamation:** 9:1–6 is one public declaration/safe-conduct episode. 9:4 and 9:6 are important qualifications within the same proclamation, not separate battles.
+2. **Hunayn:** 9:25–26 are the battle's main verses; 9:27 is aftermath/repentance context.
+3. **Hijrah cave:** 9:40 is the direct verse. “Cave of Thawr” and the companion's identity are external sirah identifications and must be labelled accordingly.
+4. **Tabuk:** distinguish the call and excuses (9:38–49, 9:81–96), the hardship/effort (9:117, 9:120–121), and the three delayed cases (9:118). Do not label every exhortation or hypocrite description as a separate Tabuk event.
+5. **Mosque of harm:** 9:107–110 is a bounded episode and should remain distinct from the general hypocrite descriptions elsewhere in the surah.
+6. **Abraham and his father:** 9:114 is a retrospective supporting reference only; it is not a new episode of destroyed nations.
+7. **Unspecified individuals:** 9:74–78 and 9:102–106 must not be assigned names from weak or disputed reports without explicit source and confidence notes.
+
+**Surah 9 completion status:** all 129 verses have received a provisional semantic disposition. The remaining first-batch surah is Surah 10; afterward the source index and exact event/non-event partition must be reconciled.
