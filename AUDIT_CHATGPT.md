@@ -93,3 +93,12 @@
 - ২:১৩৫–১৪১, ১৫৯–১৬২, ১৬৫, ১৭০–১৭১, ১৮৫, ১৮৭, ১৮৯, ২০০–২০১, ২০৪–২০৬, ২৫২–২৫৫, ২৬৪–২৬৬, ২৭৫, ২৮১ ও ২৮৪–২৮৬-এর মধ্যে মোট ৩৪টি বর্তমান event-reference-কে সাধারণ বক্তব্য/বিধান/দোয়া/উপমা হিসেবে অঘটনে সরানোর প্রস্তাব নথিভুক্ত হয়েছে। ২:১৬৬–১৬৭ ভবিষ্যৎ বিচার-দৃশ্য হিসেবে আলাদা পর্যালোচনার জন্য স্থগিত।
 - এই সংশোধন যোগ করে Batch 01-এর provisional count: event ৯৭১ / non-event ৫০২ (মোট ১,৪৭৩)। এটি source list-এ প্রয়োগ করা চূড়ান্ত সংখ্যা নয়।
 - সীমান্তবর্তী ২:১১৪, ২:১৯০–১৯৪, ২:২১১–২২০ এবং ২:১৬৬–১৬৭-এর সিদ্ধান্ত স্থগিত; বিশেষত ২:২১৭-এর ঐতিহাসিক প্রেক্ষাপট যাচাই ছাড়া নির্দিষ্ট অভিযানের সঙ্গে যুক্ত করা হবে না।
+
+
+### 2026-12-29 continuation — Surah 2 (2:104–220)
+- Added verse-level semantic adjudications for 2:104–150, 2:151–184, and 2:185–220 to `AUDIT_BATCH_01.md`.
+- Explicitly separated direct event verses from contextual/supporting verses for Abraham/Ishmael and the Kaaba foundation (2:124–129), Jacob's deathbed dialogue (2:133), and the qibla change (2:142–150).
+- Flagged 2:114 and 2:217 as requiring sourced external historical identification before attaching them to a named incident.
+- Kept 2:166–167 and 2:210 in a distinct future/eschatological-scene register, not past historical chronology.
+- Marked ritual/legal/thematic passages (including fasting, Hajj practice, qisas, and broad collective descriptions) as non-event under the strict bounded-episode rule.
+- **Batch 01 remains OPEN.** Surah 2:221–286 and the full main-versus-parenthetical reference reconciliation remain outstanding. No final output lists or revised counts have been generated.
