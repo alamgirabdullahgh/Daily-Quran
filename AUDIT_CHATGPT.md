@@ -1,6 +1,6 @@
 # ChatGPT স্বাধীন অডিট — ঘটনা/অঘটনা সূচি
 
-**অবস্থা:** চলমান; এটি চূড়ান্ত শ্রেণিবিন্যাস নয়। মূল `main` শাখা অপরিবর্তিত রাখা হয়েছে।  
+**অবস্থা:** ১২টি ব্যাচের স্বাধীন শ্রেণিবিন্যাস সম্পন্ন; সমন্বিত ঘটনা/অঘটনা তালিকা ৬,২৩৬ আয়াতে যান্ত্রিকভাবে যাচাই করা হয়েছে। মূল `main` শাখা অপরিবর্তিত রাখা হয়েছে।  
 **উদ্দেশ্য:** কুরআনের প্রতিটি আয়াতের অর্থ ও প্রসঙ্গ পড়ে ঘটনা/অঘটনা নির্ধারণ; ঘটনাগুলোর কালক্রম, শিরোনাম, মূল ও সমপর্যায়ের আয়াত যাচাই; শেষে আলাদা দুইটি নতুন ফাইল তৈরি।
 
 ## অডিটের কাজের সংজ্ঞা (প্রাথমিক)
@@ -422,3 +422,25 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 | 109 | 6 | 0 | 6 | 6 |
 | 110 | 3 | 3 | 0 | 3 |
 - Next: begin Batch 12 (Surahs 111–114) with the same full verse-by-verse method.
+
+
+## 2026-12-29 — Global consolidation and final validation
+
+- **All 12 batches (Surahs 1–114) are complete.**
+- Created integrated files:
+  - `quran_events_chatgpt.md`
+  - `quran_non_events_chatgpt.md`
+  - `quran_parables_chatgpt.md`
+- Created `CHATGPT_VERIFICATION_CERTIFICATE.md`.
+- Global reference validation against canonical surah counts (6,236 verses):
+  - Event: 2,609 unique references.
+  - Non-event: 3,627 unique references.
+  - Event/non-event overlap: 0.
+  - Missing verses: 0.
+  - Duplicate references inside either list: 0.
+  - Out-of-range references: 0.
+  - Parable register: 91 unique refs; all 91 are in the non-event complement.
+  - Coverage equation: 2,609 + 3,627 = 6,236.
+- The per-batch totals are recorded in the verification certificate.
+- The original repository-wide `quran_events_minified.md`, `quran_event_verses.md` and `quran_non_event_verses.md` remain unchanged. The integrated ChatGPT lists are independent corrected outputs on this audit branch; they do not silently overwrite the user's original 231-heading source index.
+- **Final status:** semantic review of all 6,236 verses recorded across 12 batches; binary partition and reference integrity mechanically validated. Traditional identities and sabab reports not explicit in the Qur'anic wording remain labelled as contextual/external interpretations.
