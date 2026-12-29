@@ -907,3 +907,46 @@ All 206 verses have now been reviewed. This surah contains the extended Adam/Ibl
 7. **Ambiguous couple:** 7:189–190 must not be confidently titled Adam and Eve without external identification and a clear uncertainty label.
 
 **Surah 7 completion status:** all 206 verses have received a provisional semantic disposition. Final source-index edits and the final partition remain pending until Surahs 8–10 are also audited.
+
+
+## Surah 8 — complete verse-by-verse disposition (75/75 checked)
+
+All 75 verses have been reviewed. Surah 8 is closely tied to Badr, but not every verse in the surah is an event report: many verses are general battle rules, moral instruction, or community law. The Badr passages are grouped as one connected battle with distinct phases and contextual references.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 8:1–4 | Non-event | Spoils dispute and general descriptions of believers; not a discrete incident by themselves. |
+| 8:5–8 | Event — Badr, departure and encounter context | The Prophet's departure and the believers' disagreement/reluctance are tied to the Badr expedition. Keep as the opening context of the Badr event. |
+| 8:9–10 | Event — Badr, prayer for aid and angelic support | Directly describes the believers' supplication and divine reassurance. Main supporting verses for the Badr aid scene. |
+| 8:11 | Event — Badr, sleep and rain | Specific divine support in the battle context; retain as supporting detail. |
+| 8:12–14 | Event — Badr, angelic intervention and battle | Direct battle-context material. Keep within Badr; do not create a separate angel-creation event. |
+| 8:15–19 | Event — Badr, battlefield confrontation and outcome | Direct battle instructions and address concerning the encounter. 8:17's throwing/gravel clause is a battle-specific divine-action reference. |
+| 8:20–25 | Non-event | General obedience and moral warning. |
+| 8:26 | Non-event / retrospective community reminder | General reminder of the believers' earlier weakness and subsequent security; not a separate named migration event. |
+| 8:27–29 | Non-event | General trust, temptation, and moral instruction. |
+| 8:30 | Event — Meccan plot against the Prophet | A bounded plot to detain, kill, or expel the Prophet is explicitly described. Keep as a distinct event from Badr. The plot's detailed historical actors and chronology require an external sirah source. |
+| 8:31–35 | Non-event / thematic | Recurring objections, challenge, and description of pagan worship at the Ka'bah; not a single bounded incident. |
+| 8:36–40 | Non-event / general conflict instruction | General spending, warfare, and exhortation; not a report of one battle. |
+| 8:41 | Event-context — Badr / Day of Criterion | The verse explicitly refers to the day the two forces met and the Criterion was revealed. Retain as a direct contextual reference to Badr, while its main subject is the rule for dividing spoils. |
+| 8:42–44 | Event — Badr, positions and perceived numbers | Direct description of the two forces' positions, the caravan, and the perceived numbers before the encounter. These are core Badr scene verses. |
+| 8:45–46 | Event-context / battle instructions | Instructions for steadfastness and unity during an encounter. Keep as context for Badr only if the index's heading includes battle instructions; they are not an independent named event. |
+| 8:47–49 | Event-context — Badr and Satan's withdrawal | 8:47–48 describe the opposing force's boastful departure and Satan's withdrawal when the armies meet; 8:49 records the hypocrites' response. Keep as Badr context, with 8:49 marked as commentary/response rather than core action. |
+| 8:50–51 | General death-scene / eschatological register | Angels taking the souls of disbelievers and striking them is depicted, but the wording is general and not limited to named Badr casualties. Do not use as the principal verse for a Badr battle action. |
+| 8:52–54 | Non-event / retrospective comparison | Pharaoh's people and earlier deniers are invoked as a general precedent; not one new Exodus episode. |
+| 8:55–59 | Non-event / general treaty warning | Describes recurring covenant-breaking and the rule for ending a treaty when treachery is feared. It does not identify Banu Nadir or Banu Qurayza by name. |
+| 8:60–66 | Non-event / general military law and instruction | Preparation, peace, divine support, and force ratios are instructions, not a narration of one specific battle. |
+| 8:67–71 | Event — Badr prisoners and spoils aftermath | Directly concerns taking prisoners, the decision about ransom, and the prisoners' response. Keep as the post-battle Badr phase, distinct from the combat itself. |
+| 8:72–75 | Non-event / community and alliance rules | General migration, mutual support, and inheritance/kinship rules; not a single Hijrah event. |
+
+### Surah 8 main/supporting verse decisions
+
+1. **Badr opening and battle:** 8:5–19 are the departure, prayer, divine support, and combat sequence; 8:41–44 are the clearest battlefield setting and encounter details; 8:47–49 are related battle-context/response verses.
+2. **Badr aftermath:** 8:67–71 concern prisoners and ransom after the battle. Keep this as a distinct phase within the wider Badr event.
+3. **Meccan plot:** 8:30 is a separate bounded plot. Do not conflate it with Badr or treat every later migration instruction as part of the plot.
+4. **Treaty-breaking:** 8:55–58 are general treaty principles and descriptions. Remove them from a named Banu Nadir/Qurayza event unless a separate, sourced historical link is documented; 8:55 in particular is not an incident report.
+5. **Angel death scene:** 8:50–51 are general descriptions and cannot independently establish a specific Badr death scene.
+6. **General laws:** 8:60–66 and 8:72–75 are not historical event passages merely because they occur in a surah revealed in a battle context.
+
+**Surah 8 completion status:** all 75 verses have received a provisional semantic disposition. Final source-index edits and the exact partition remain pending until Surahs 9 and 10 are complete.
