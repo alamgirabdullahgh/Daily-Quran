@@ -2068,3 +2068,51 @@ Compared the current Surah 9 event headings and their references with the Bengal
 - Tabuk: keep mobilisation and excuses separate from battle-action claims; no battle at Tabuk is narrated in these cited verses.
 
 **Surah 9 status:** all current Surah 9 event-index references have received a first-pass reconciliation. A full verse-by-verse sweep of all 129 verses and exact source-list edits remain pending.
+
+
+## Surah 10 — first-pass event-index reconciliation
+
+Compared the current Surah 10 event headings and cited verses with the Bengali text. The strongest narrative clusters are Nuh's address (10:71–73), Moses/Pharaoh (10:75–92), and the repentance of Yunus' people (10:98). Many other cited verses are general argument, parable, or future scenes.
+
+### Direct narrative and event-bearing passages
+- **10:71–73 — Nuh's address and the Ark:** 10:71–72 contain Nuh's challenge and call; 10:73 states that they rejected him, so he and those with him were saved in the Ark and the rejecters drowned. Keep as one connected Nuh episode. 10:74 is a transition to later messengers, not part of the Ark scene.
+- **10:75–82 — Moses and Aaron before Pharaoh, magicians and the sign:** 10:75–77 introduce the confrontation; 10:78 records the accusation; 10:79–80 summon the magicians; 10:81–82 describe the defeat of false magic and the establishment of truth. Keep as one contest/confrontation sequence. Do not call 10:81–82 a separate “magicians executed” episode; no execution is narrated here.
+- **10:83–89 — believers' fear, Moses' instruction, prayer and response:** 10:83 describes the small group believing despite fear; 10:84–86 their trust and supplication; 10:87 the instruction to establish houses/prayer; 10:88 Moses' supplication against Pharaoh's wealth and hardened hearts; 10:89 the response that the prayer is accepted. These are connected sub-scenes, not a completed destruction event.
+- **10:90–92 — Pharaoh's drowning and body preserved as a sign:** 10:90 narrates the crossing and Pharaoh's drowning/confession; 10:91 is the response to his late belief; 10:92 states that his body is preserved as a sign. Keep as one event, with 10:90 principal and 10:91–92 supporting aftermath.
+- **10:98 — Yunus' people believe and punishment is lifted:** direct exception to the general pattern; keep as a distinct event. The verse does not describe the full story of Yunus' departure or the fish; do not add those details under this reference.
+- **10:22–23 — storm at sea and deliverance:** the verse is framed as a general example of people calling sincerely during danger and reverting after rescue. Do not claim it is a named historical shipwreck; place in a parable/example register unless the project explicitly includes generic illustrative scenes.
+
+### Eschatological scenes and general doctrine
+- **10:10 — Paradise inhabitants' final praise:** future Paradise scene, but the verse gives a general description of their prayer and greeting, not a unique named conversation.
+- **10:28–30 — future gathering and separation of partners:** direct eschatological scene; 10:28 introduces the gathering and exchange, 10:29 the witness statement, 10:30 the individual recognition of deeds. Keep as one future scene.
+- **10:45 — future gathering and people's recognition of the short worldly stay:** eschatological scene/summary, not a separate historical event.
+- **10:47–52 — messengers, judgment and punishment:** 10:47–49 are general principles about messengers and the appointed term; 10:50–52 depict a future punishment challenge and its arrival. Do not combine all five verses into one named event.
+- **10:53–56 — confirmation of judgment and divine power:** general doctrine and warning, not a separate staged scene.
+- **10:13–14 — earlier communities destroyed and later generations made successors:** general historical summary, not one named nation's destruction.
+- **10:3 — creation of heavens and earth in six days and establishment over the Throne:** doctrinal creation statement, not a detailed narrated creation sequence. It should not be a standalone “event” unless the index's declared scope includes concise creation declarations.
+- **10:24 — worldly-life parable:** explicitly a simile/example; remove from historical event list.
+- **10:129 — doctrinal statement that Allah is Lord of the Throne:** not an Arsh event.
+
+### Existing-heading corrections
+1. **“আসমান-জমিন সৃষ্টি” (10:3):** 10:3 is a concise doctrinal statement about creation in six days and the Throne; do not present it as a detailed creation narrative. If retained, label it a creation declaration and distinguish it from the full creation sequence.
+2. **“নূহের দাওয়াত” (10:71–73):** retain; include 10:73 as the direct outcome (rescue in the Ark and drowning of rejecters). 10:74 is a transition, not a direct Nuh verse.
+3. **“ফেরাউনের দরবারে” (10:75–82):** retain as a connected confrontation/contest. 10:79–82 cover the magicians' contest; 10:81–82 do not narrate their execution.
+4. **“জাদুকরদের শাস্তির হুমকি” (10:83–86):** these verses concern the believers' fear, trust and prayer, not a threat to execute the magicians. Move to the Moses/Israelites' fear-and-supplication scene.
+5. **“মিশরে ৯ নিদর্শন” (10:87):** remove 10:87 from this heading. It is an instruction to Moses and Aaron about houses, prayer and giving good news; it does not enumerate nine signs.
+6. **“ফেরাউনের ডুবে মরা” (10:90–92):** retain; 10:90 is principal, 10:91–92 are direct aftermath and the body-as-sign statement.
+7. **“মুসার বদদোয়া” (10:88–89):** retain as a distinct supplication-and-response sub-scene; 10:88 is the prayer, 10:89 the acceptance. Keep cross-linked to the larger Moses/Pharaoh narrative.
+8. **“উপমায় বর্ণিত ঘটনা” (10:24):** remove from historical events. This is a parable of worldly life.
+9. **“ইউনুসের কওমের তাওবা” (10:98):** retain; this is a direct, distinct statement that Yunus' people believed and the humiliating punishment was lifted. Do not attach the fish story to 10:98.
+10. **“হাশরের ময়দান” (10:28–30, 10:45 etc.):** keep future scenes in a separate eschatological register; 10:28–30 is one scene, while 10:45 is a broader gathering summary.
+11. **“জাহান্নামীদের সংলাপ” (10:25–27):** 10:25–26 concern the call to the abode of peace and the reward of good-doers; 10:27 is a general description of evil-doers' recompense. These are not a staged Hell dialogue. Remove from a dialogue heading.
+12. **“আরশ-কুরসি-লওহে মাহফুজ” (10:129):** remove. 10:129 is a doctrinal closing statement, not a narrated event.
+
+### Main/supporting placement
+- Nuh: 10:71–73 are one connected narrative; 10:73 is essential for the rescue/drowning outcome.
+- Magicians' contest: 10:75–82; 10:79–82 are the contest core, 10:81–82 the sign/outcome.
+- Pharaoh's drowning: 10:90 is the core; 10:91–92 are the immediate response and sign.
+- Moses' supplication: 10:88 is principal; 10:89 is the response.
+- Yunus' people: 10:98 is the direct principal verse; no parallel fish narrative is contained in this verse.
+- Future gathering: 10:28–30 should remain one connected scene, distinct from 10:45 and the general warnings in 10:47–56.
+
+**Surah 10 status:** current Surah 10 event-index references have received a first-pass reconciliation. A full verse-by-verse sweep of all 109 verses and exact source-list edits remain pending.
