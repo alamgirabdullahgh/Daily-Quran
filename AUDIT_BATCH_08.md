@@ -252,3 +252,42 @@ Apply these corrections only to references from Surahs 71–80; preserve referen
 - **71:1–12,21–28 — Noah's preaching, rejection, and final supplication; 71:23 names the idols.**
 
 **Reconciliation status:** this is the Batch 08 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 381-verse partition remain to be generated and validated.
+
+
+## Batch 08 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_08_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_08_EVENTS_CHATGPT.md) — historical/terrestrial event references and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের/সহায়ক আয়াত.
+- [BATCH_08_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_08_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_08_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_08_PARABLES_CHATGPT.md) — parables/analogies separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 71 | 28 | 20 | 8 | 28 |
+| 72 | 28 | 18 | 10 | 28 |
+| 73 | 20 | 5 | 15 | 20 |
+| 74 | 56 | 35 | 21 | 56 |
+| 75 | 40 | 31 | 9 | 40 |
+| 76 | 31 | 18 | 13 | 31 |
+| 77 | 50 | 24 | 26 | 50 |
+| 78 | 40 | 24 | 16 | 40 |
+| 79 | 46 | 28 | 18 | 46 |
+| 80 | 42 | 20 | 22 | 42 |
+| **Total** | **381** | **223** | **158** | **381** |
+
+### Validation results
+
+- Event references: 223 lines / 223 unique references; no duplicate event references.
+- Non-event references: 158 lines / 158 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 71–80: 0.
+- Out-of-range references: 0.
+- Parable/analogy register: 2 references; all are correctly included in the non-event complement.
+- Coverage equation: 223 + 158 = 381.
+
+**Count correction:** the initial first-pass note said 347 verses. Recalculation from canonical surah lengths gives **381**; the final files and validation use 381.
+
+**Batch 08 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 81–114 have been audited. The source-index correction ledger remains the guide for later global integration.
