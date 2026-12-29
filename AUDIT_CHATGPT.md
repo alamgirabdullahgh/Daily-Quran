@@ -452,3 +452,10 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - **All 12 batches now have event/non-event files and batch-specific correction ledgers.**
 - Whole-Qur'an validation across batches: 6,236 verses expected; aggregate event refs 2,609; aggregate non-event refs 3,627; totals reconcile to 6,236. Each batch has zero overlap, zero missing refs, zero duplicate refs and zero out-of-range refs.
 - Next required work: create consolidated whole-Qur'an event and non-event files from the twelve batch outputs, then verify the combined outputs and document final counts. The original quran_event_verses.md source index is still not overwritten.
+
+
+### 2026-12-29 continuation — Surah 5 first-pass review saved
+- Reviewed all 120 Bengali verse texts and all existing event-index headings containing Surah 5 references.
+- Recorded the brothers' offerings/murder/burial narrative (5:27–31), Moses and the Holy Land (5:20–26), testament witness dispute (5:106–108), disciples' request for the heavenly table (5:112–115), and the future Jesus dialogue (5:116–119).
+- Flagged important false associations: 5:12 is not the raised-mountain episode; 5:11 does not identify Hamra al-Asad; 5:3 does not itself narrate the Farewell Hajj; 5:110 is a separate retrospective address, not the future questioning scene.
+- Surah 5 first-pass review is saved in `AUDIT_BATCH_01.md`; exact event/non-event output edits and the final mechanical partition check remain pending.
