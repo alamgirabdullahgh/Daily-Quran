@@ -499,3 +499,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Corrected 10:83–87: these verses concern believers' fear/trust and the instruction about houses/prayer, not a magicians' execution threat or an enumeration of nine signs.
 - Removed 10:24 from historical events as a parable; separated future gathering scenes from general judgment doctrine; flagged 10:3 and 10:129 as doctrinal statements rather than detailed events.
 - Current-reference review saved. Complete verse-by-verse sweeps and exact source-list edits for Surahs 6–10 remain pending; Batch 01 is not certified final.
+
+
+### 2026-12-29 continuation — Surah 11 full semantic sweep saved
+- Read all 123 Bengali verse entries in `data/quran-chunks/b/11.json` and recorded a verse-by-verse disposition in `AUDIT_BATCH_02.md`.
+- Working event clusters: creation (11:7); Nuh/Flood (11:25–49); Hud/'Ad (11:50–60); Salih/Thamud (11:61–68); Ibrahim/Lut (11:69–83); Shu'ayb/Madyan (11:84–95); Musa/Pharaoh (11:96–99); future gathering/outcomes (11:103–108).
+- Working partition: 82 event-related references and 41 non-event references; no final certification until the partition is mechanically checked and event heading/main-supporting placement is reconciled.
+- Important distinctions: 11:89 is a retrospective warning, not a new event; 11:100–102 is a general historical summary; 11:110 is not a narrative of the Torah's delivery; 11:103–108 is future eschatology.
+- Saved on branch `audit/chatgpt-independent-review`; next sequential work: Surah 12, with the same full-text method.
