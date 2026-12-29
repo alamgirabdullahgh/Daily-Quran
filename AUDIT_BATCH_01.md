@@ -1470,3 +1470,97 @@ All verses 6:1–165 were checked against the Bengali source text.
 14. Keep 6:158 in the future-sign/eschatological register, not past chronology.
 
 **Status after this sweep:** all 165 verses of Surah 6 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
+
+
+## Surah 7 — complete verse-by-verse semantic disposition (second sweep)
+
+All 206 verses of Al-A'raf were checked against the Bengali source text. The narrative episodes below are separated from retrospective summaries, general doctrine, parables and future judgment scenes.
+
+| Verse(s) | Disposition | Reason / boundary |
+|---|---|---|
+| 7:1–3 | Non-event | Opening letters and general instruction to follow revelation. |
+| 7:4–5 | Retrospective summary | Many communities destroyed and their admission of wrongdoing; not one bounded town/event. |
+| 7:6–9 | Eschatological judgment scene | Future questioning of messengers/communities and weighing of deeds; distinct from past destruction summaries. |
+| 7:10 | Non-event | General reminder of human settlement/provision on earth. |
+| 7:11–18 | Event | Creation of Adam, command to prostrate, Iblis' refusal, expulsion and respite. 7:18 continues the expulsion/judgment, not a separate event. |
+| 7:19–25 | Event | Adam and spouse in the Garden, Satan's temptation, eating, recognition, repentance and descent. Connected continuation of the Adam/Iblis narrative, with phases. |
+| 7:26 | Non-event | General clothing/modesty instruction. |
+| 7:27 | Retrospective reference | Recalls Adam's parents being expelled from the Garden; it supports the Adam episode but is a warning to later descendants, not a new episode. |
+| 7:28–33 | Non-event | General religious and ethical instruction; no narrated pagan ritual scene. |
+| 7:34–36 | Non-event | General principle of appointed terms and response to messengers. |
+| 7:37 | Event scene, generic | Death scene in which messengers/angels take the souls of those who fabricated lies against Allah and question them about alleged partners. No named person is identified. |
+| 7:38–41 | Eschatological dialogue | Future entry into Hell and mutual blame between earlier/later followers; keep as a future scene, not past history. |
+| 7:42–43 | Eschatological scene | Believers enter Paradise, inner resentment removed, and they praise Allah. |
+| 7:44–45 | Eschatological dialogue | Paradise dwellers call to Hell dwellers; the announcement of Allah's curse follows. |
+| 7:46–49 | Eschatological scene | The people of A'raf recognize groups and address Paradise dwellers; keep distinct from the general Paradise entry scene. |
+| 7:50–51 | Eschatological dialogue | Hell dwellers ask for water/provision and are refused; their neglect of the meeting is recalled. |
+| 7:52–53 | Non-event / future disclosure | Revelation and the future manifestation of its outcome; 7:53 contains a future regret/wish but not a fully staged historical event. It may be cross-linked to an eschatological warning, not counted as a separate earthly episode. |
+| 7:54 | Non-event | General creation/sovereignty statement, not a narrated creation scene. |
+| 7:55–56 | Non-event | Supplication and prohibition of corruption. |
+| 7:57–58 | Parable/sign illustration | Rain, dead land and revived growth illustrate resurrection and good/poor receptivity; not an actual named town resurrection event. |
+| 7:59–64 | Event | Noah's preaching, his people's rejection, and rescue of Noah and those in the Ark while rejecters drown. The narrative is one connected episode; 7:64 is the rescue/destruction climax. |
+| 7:65–72 | Event | Hud and the people of 'Ad: warning, rejection, and divine rescue of Hud and believers with destruction of deniers. |
+| 7:73–79 | Event | Salih and Thamud: she-camel sign, rejection, killing of the she-camel, earthquake and aftermath. 7:79 is Salih's departure/closing speech, not a new episode. |
+| 7:80–84 | Event | Lot's warning, people's response, rescue of Lot's family except his wife, and stone punishment. |
+| 7:85–93 | Event | Shu'ayb and Madyan: preaching, rejection, threat/expulsion, earthquake and aftermath. Treat as one episode; 7:93 is the closing departure/speech. |
+| 7:94–102 | Retrospective summary | General pattern of hardship, prosperity, denial and destruction across communities; not a single historical event. |
+| 7:103–108 | Event | Moses is sent to Pharaoh; the confrontation begins and Moses' staff/hand signs are shown. |
+| 7:109–126 | Event | Pharaoh's council, gathering of magicians, contest, defeat of magic, magicians' prostration/faith and Pharaoh's threat. One connected contest episode. |
+| 7:127–129 | Event-linked continuation | Pharaoh's leaders react and threaten Israelite sons; Moses counsels patience and promises deliverance. This is a connected oppression/response phase, not proof that the threat was immediately carried out here. |
+| 7:130–136 | Event | Plagues/signs, Pharaoh's repeated requests for relief and broken promises, then drowning. Keep plague sequence and drowning as phases of the Exodus episode; 7:136 is the explicit drowning climax. |
+| 7:137 | Retrospective aftermath | Israel inherits the blessed land and Pharaoh's works are destroyed; aftermath, not the sea crossing itself. |
+| 7:138–140 | Event | After crossing the sea, Israelites encounter a people devoted to idols and ask Moses for an idol; Moses rebukes them. |
+| 7:141 | Retrospective reminder | Recalls Pharaoh's oppression and Israel's deliverance; supports Exodus context but does not narrate a new liberation. |
+| 7:142–147 | Event | Moses' appointed forty-night meeting, delegation of Aaron, request to see Allah, mountain's destruction and Moses' collapse, followed by the tablets. Keep mountain encounter and tablet delivery connected but distinguish the dialogue/vision test from later calf worship. |
+| 7:148–154 | Event | Calf made during Moses' absence, Israel's worship, repentance, Moses' return/anger, Aaron's explanation, Moses' supplication and acceptance/mercy. One calf episode with phases. |
+| 7:155–156 | Event | Moses chooses seventy representatives; an earthquake seizes them and Moses supplicates. The text says they are seized by the earthquake; it does not explicitly say they were resurrected. 7:156 continues the supplication and divine response. |
+| 7:157–158 | Non-event | General description of the Messenger and universal mission, not a bounded historical episode. |
+| 7:159 | Non-event | General description of a guided group among Moses' people. |
+| 7:160 | Event | Twelve springs emerge when Moses strikes the rock; cloud shade and manna/quails are also recalled. Keep the water miracle as the core action and food/shade as related provisions, not automatically as equivalent main verses. |
+| 7:161–162 | Event | Command to enter the town with humility and ask forgiveness, followed by the wrongdoers changing the word and punishment. Town is unnamed in the verse. |
+| 7:163–166 | Event | Sabbath community tested by fish appearing on Sabbath; a group advises, a group questions the warning, the rescuers are saved and transgressors are punished/transformed. Keep the warning and final transformation within one episode. |
+| 7:167–170 | Non-event / retrospective thematic | Long-term dispersion, testing, later heirs of scripture and their conduct; not one bounded incident. |
+| 7:171 | Event-linked covenant scene | Mountain is raised over the Children of Israel as a covenant warning. Direct reference to the raised-mountain episode; keep distinct from the 7:155 seventy-person earthquake. |
+| 7:172–174 | Primordial covenant scene | The descendants of Adam are brought forth and made to testify to divine lordship. Treat as a distinct primordial scene, not an earthly historical episode. |
+| 7:175–177 | Parable | A person given signs who casts them off is compared to a panting dog. The Qur'an does not name him; “Bal'am ibn Ba'ura” is an external tafsir identification and must be labelled as such if included. |
+| 7:178–186 | Non-event | General guidance, misguidance, divine names, warning and argument. |
+| 7:187–188 | Non-event / eschatological warning | The Hour's timing is unknown; 7:187 is a question/answer and warning, not a narrated arrival scene. |
+| 7:189–190 | Ambiguous generic human-pair reference; not a named event | A pair, pregnancy and supplication are described, then shirk is mentioned. Identity and historical setting are not supplied; do not name Adam/Hawwa or assign to a specific family without external evidence. |
+| 7:191–198 | Non-event | Argument against worshipping powerless idols. |
+| 7:199–206 | Non-event | Ethical instruction, protection from Satan's prompting, Qur'an listening and angelic worship. |
+
+### Surah 7 — main verse vs “সমপর্যায়ের আয়াত” boundaries
+
+- **Adam/Iblis:** 7:11–18 covers creation/prostration/refusal/expulsion; 7:19–25 covers temptation, eating, repentance and descent. These are connected phases, not eight unrelated episodes. 7:27 is retrospective supporting reference only.
+- **Prophetic communities:** Noah 7:59–64, 'Ad 7:65–72, Thamud 7:73–79, Lot 7:80–84, and Madyan 7:85–93 each form their own episode. Keep one core event per community rather than creating a separate event for each speech verse.
+- **Moses/Pharaoh:** 7:103–108 initial confrontation/signs; 7:109–126 contest/magicians; 7:127–129 subsequent oppression and response; 7:130–136 plagues and drowning. These are linked phases of the Exodus narrative; do not claim 7:137 is the sea crossing.
+- **Moses' mountain meeting and calf:** 7:142–147 is the appointed meeting/tablets/vision test; 7:148–154 is the calf episode. Keep them distinct.
+- **Seventy representatives:** 7:155–156 directly says Moses selected seventy and an earthquake seized them; it does not state their resurrection. Avoid the title “70 leaders resurrected” unless supported by a separate, explicit cross-reference and a carefully explained identification.
+- **Mountain raised:** 7:171 is a direct covenant reference. It is related to 2:63, 2:93 and 4:154, but each cross-reference should be compared clause-by-clause rather than assumed to be the same moment.
+- **Eschatological register:** 7:6–9, 7:38–51 and 7:53 contain future judgment scenes/dialogues. Keep each scene distinct and separate from past prophetic history.
+- **Parables/ambiguous identity:** 7:57–58 and 7:175–177 are illustrative; 7:189–190 is an unnamed human-pair passage. None should be converted into a named historical event by guesswork.
+
+### Surah 7 — correction ledger for later source-list editing
+
+1. Remove 7:4–5 and 7:94–102 from any single named destroyed-community event; classify as retrospective summaries.
+2. Keep 7:6–9 and 7:38–51 in a separately marked eschatological register, with scene boundaries.
+3. Keep 7:11–25 as the Adam/Iblis narrative; 7:18 is continuation, not a separate event.
+4. Treat 7:27 as retrospective support, not a new Garden expulsion.
+5. Keep 7:37 distinct as a generic angelic death scene; do not infer a named person.
+6. Keep 7:54 out of a bounded creation episode.
+7. Keep 7:57–58 in parable/sign illustration, not a literal town-resurrection episode.
+8. Preserve the five distinct prophetic-community narratives 7:59–93.
+9. Do not treat 7:127–129 as proof of the actual execution of Pharaoh's threat.
+10. Keep 7:136 as drowning climax and 7:137 as aftermath, not sea crossing.
+11. Keep 7:142–147 separate from the calf episode 7:148–154.
+12. Correct any “seventy leaders resurrected” heading: 7:155 says earthquake seizure, not resurrection.
+13. Keep 7:160 as the rock/water miracle with provision context; do not flatten all provisions into the same principal act.
+14. Keep 7:161–162 as the unnamed town-entry/word-change episode.
+15. Keep 7:163–166 as the Sabbath-community episode, distinguishing admonishers, transgressors and outcome.
+16. Keep 7:171 as a direct raised-mountain reference, distinct from the seventy-person episode.
+17. Keep 7:172–174 as the primordial covenant scene, not ordinary historical chronology.
+18. Mark “Bal'am ibn Ba'ura” as external tafsir identification only; Qur'anic text leaves the person unnamed.
+19. Do not assign a named identity to the pair in 7:189–190 without a sourced argument.
+20. Keep 7:187–188 as a warning/question about the Hour, not an actual staged arrival.
+
+**Status after this sweep:** all 206 verses of Surah 7 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
