@@ -68,3 +68,20 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 2. **Ease with hardship:** 94:5–6 is a general promise, not a narrated hardship episode.
 
 **Surah 94 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 95–100 are reviewed.
+
+
+## Surah 95 — complete verse-by-verse disposition (8/8 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 95:1–3 | Non-event | Oaths by fig, olive, Mount Sinai, and the secure city; these are oath references, not narrated agricultural or Sinai events. |
+| 95:4–6 | Non-event | General human creation, decline, and reward for believers. |
+| 95:7–8 | Non-event / judgment doctrine | General challenge about denial of the Day of Recompense and Allah's perfect judgment. |
+
+### Surah 95 main/supporting verse decisions
+
+1. **Mount Sinai:** 95:2 is an oath by the Mount, not the forty-night appointment or a revelation scene.
+2. **Creation:** 95:4–6 is a general statement about human condition and reward, not a specific person's creation.
+3. **Judgment:** 95:7–8 is doctrine, not a developed eschatological scene.
+
+**Surah 95 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 96–100 are reviewed.
