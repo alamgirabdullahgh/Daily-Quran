@@ -87,3 +87,36 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 7. **Reunion:** 12:80–101 is the final reconciliation and dream-fulfilment sequence. 12:102 is retrospective framing, not an event verse.
 
 **Surah 12 status:** all 111 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition are pending until Surahs 13–20 are reviewed.
+
+
+## Surah 13 — complete verse-by-verse disposition (43/43 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 13:1 | Non-event | Opening statement about revelation. |
+| 13:2–4 | Non-event | Creation, celestial order, land, mountains, rivers, crops, and fruits are general signs, not narrated creation episodes. |
+| 13:5–7 | Non-event | General resurrection denial and demand for signs. |
+| 13:8–11 | Non-event | Divine knowledge, angels/recording, and general social-change principle. |
+| 13:12–13 | Non-event | Lightning, fear/hope, thunder, and thunderbolt are described as recurring signs; no named storm or specific struck person/community. |
+| 13:14–16 | Non-event | General invocation and monotheism discourse. |
+| 13:17 | Parable / analogy | Foam on floodwater and metal is an explicit comparison of truth and falsehood; keep in a separate parable register, not historical-event totals. |
+| 13:18–22 | Non-event | General reward, moral qualities, and covenant observance. |
+| 13:23–24 | Eschatological scene — righteous enter Paradise and angels greet them | Future scene of entry and angelic greeting. Keep in the Paradise register; it is a general promised scene, not a past event. |
+| 13:25–30 | Non-event | General warning, provision, belief, and prophetic mission. |
+| 13:31 | Non-event / hypothetical example | Hypothetical Qur'an moving mountains, splitting earth, or making the dead speak; not an actual miracle event. |
+| 13:32–34 | Non-event / retrospective generalization | Earlier messengers mocked and deniers punished, but no specific messenger or episode is identified. |
+| 13:35 | Eschatological description, not a bounded scene | General description of promised Paradise and Fire; no action/dialogue sequence. |
+| 13:36–40 | Non-event | People of the Book response, revelation, prophetic family life, and divine decree. |
+| 13:41 | Non-event | General statement about the earth being reduced at its edges; not a specific conquest/destruction report. |
+| 13:42–43 | Non-event | General account of earlier plotting and denial of the Prophet's mission; no named plot or specific historical episode. |
+
+### Surah 13 main/supporting verse decisions
+
+1. **Paradise greeting:** 13:23–24 is the only bounded future scene in the surah; 13:35 is a general description and should not be added as an equal main verse.
+2. **Lightning/thunder:** 13:12–13 are general natural signs, not one historical lightning-strike event.
+3. **Truth/falsehood comparison:** 13:17 belongs in the parable register.
+4. **Hypothetical miracles:** 13:31 must not be indexed as a miracle that actually occurred.
+
+**Surah 13 status:** all 43 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 14–20 are reviewed.
