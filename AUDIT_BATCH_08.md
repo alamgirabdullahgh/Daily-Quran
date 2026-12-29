@@ -44,3 +44,24 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 4. **Water:** 72:16–17 is conditional teaching, not a historical rainfall event.
 
 **Surah 72 status:** all 28 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 73–80 are reviewed.
+
+
+## Surah 73 — complete verse-by-verse disposition (20/20 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 73:1–10 | Non-event / worship instruction | Night prayer, Qur'an recitation, remembrance, and patience with opponents; general instruction, not a named prayer gathering. |
+| 73:11–13 | Non-event / warning | General warning to wealthy deniers and description of punishment; no specific individual is named. |
+| 73:14 | Eschatological scene/reference — earth and mountains shake and mountains become moving sand | Future cosmic upheaval; keep in the future register. |
+| 73:15–16 | Event-linked summary — a messenger was sent to Pharaoh and Pharaoh disobeyed and was punished | Direct retrospective reference to Moses/Pharaoh; use as a supporting summary, not a new confrontation. |
+| 73:17–18 | Eschatological scene/reference — a Day that turns children grey and the sky splits | Future judgment and cosmic transformation. |
+| 73:19 | Non-event | General reminder and invitation to take a path toward Allah. |
+| 73:20 | Non-event / general worship and social instruction | Night prayer, ease in recitation, charity, travel, striving, and seeking forgiveness; not one named worship event. |
+
+### Surah 73 main/supporting verse decisions
+
+1. **Moses/Pharaoh:** 73:15–16 is a concise historical parallel, not a detailed event.
+2. **Future scenes:** 73:14 and 73:17–18 are eschatological.
+3. **Night prayer:** 73:1–10 and 73:20 are instructions and general practice, not a named incident.
+
+**Surah 73 status:** all 20 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 74–80 are reviewed.
