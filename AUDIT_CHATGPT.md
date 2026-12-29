@@ -444,3 +444,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - The per-batch totals are recorded in the verification certificate.
 - The original repository-wide `quran_events_minified.md`, `quran_event_verses.md` and `quran_non_event_verses.md` remain unchanged. The integrated ChatGPT lists are independent corrected outputs on this audit branch; they do not silently overwrite the user's original 231-heading source index.
 - **Final status:** semantic review of all 6,236 verses recorded across 12 batches; binary partition and reference integrity mechanically validated. Traditional identities and sabab reports not explicit in the Qur'anic wording remain labelled as contextual/external interpretations.
+
+
+### 2026-12-29 — Batch 12 finalized; all 114 surahs reviewed
+- Batch 12 (Surahs 111–114): 20 canonical verses; 3 future-punishment event references; 17 non-event references; zero overlap/missing/duplicates/out-of-range.
+- BATCH_12_EVENTS_CHATGPT.md, BATCH_12_NON_EVENTS_CHATGPT.md, and BATCH_12_PARABLES_CHATGPT.md exist and passed coverage checks.
+- **All 12 batches now have event/non-event files and batch-specific correction ledgers.**
+- Whole-Qur'an validation across batches: 6,236 verses expected; aggregate event refs 2,609; aggregate non-event refs 3,627; totals reconcile to 6,236. Each batch has zero overlap, zero missing refs, zero duplicate refs and zero out-of-range refs.
+- Next required work: create consolidated whole-Qur'an event and non-event files from the twelve batch outputs, then verify the combined outputs and document final counts. The original quran_event_verses.md source index is still not overwritten.
