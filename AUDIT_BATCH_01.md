@@ -429,3 +429,32 @@ This section checks the current event-index references against the Bengali verse
 - **2:219–220 — transfer to non-event / legal and ethical guidance.** Questions about intoxicants, gambling, spending, and orphans receive general answers; no bounded episode.
 
 **Surah 2 status:** semantic review is still open. The sections above resolve 2:104–220 at verse level, but the complete event-index audit still needs a cross-check of 2:221–286, and then a final pass over all 286 verses to verify every event record's **মূল আয়াত** versus its genuinely related parenthetical/supporting verses. The source lists have not yet been edited, so no revised final counts are claimed.
+
+
+## Surah 2 — final range adjudication (2:221–286)
+
+### 2:221–242
+- **2:221–242 — non-event / legal and ethical guidance.** These verses address marriage, menstruation, marital relations, divorce, waiting periods, breastfeeding, maintenance, prayer in danger, and related rulings. They are not a sequence narrating one named marriage/divorce case. Even where the wording uses “when” or describes a hypothetical situation, the passage is legislation, not a historical episode. Do not treat 2:226–230 or 2:234–240 as named personal events.
+- **2:239 — non-event.** Prayer while walking or riding in a state of fear is a general concession, not an account of a particular battle.
+- **2:243 — retain as a narrated event.** It describes a large group who left their homes fearing death, God's command that they die, and their being brought back to life. The group and exact historical setting are not named in the verse; any identification (e.g. a particular community or prophet) must be labelled as tafsir-based inference. This is a principal verse for the event as stated in the Qur'an.
+- **2:244–245 — transfer to non-event.** 2:244 is a general command to fight; 2:245 is a general exhortation to spend. Neither narrates a bounded occurrence.
+
+### 2:246–260
+- **2:246–251 — retain as one connected historical narrative: the Israelites' request for a king, Talut's appointment, the Ark sign, the river test, and the encounter with Jalut.** Keep the whole sequence in one event record, not as six separate events. Main verses should be the direct narrative sequence 2:246–251; within the index's layout, identify the most central action as **মূল আয়াত** and put genuinely supporting/contextual references in parentheses. 2:250 is the prayer immediately before battle; 2:251 states the decisive victory and Dawud's killing of Jalut.
+- **2:252 — transfer to non-event / transition formula.** It is a general statement that the preceding account is among God's signs and that the Messenger is among the messengers; it is not a further action in the Talut/Jalut episode.
+- **2:253 — transfer to non-event / broad prophetic-history summary.** It gives a general account of differences in rank among messengers and later communities' disagreement/conflict, not one bounded battle or prophet episode.
+- **2:254–257 — transfer to non-event.** General exhortations/doctrine, including Ayat al-Kursi at 2:255; no narrated occurrence.
+- **2:258 — retain as a narrated dialogue event: Abraham's disputation with the ruler who argued over God's power.** The Qur'an does not name the ruler in this verse; do not put “Nimrod” forward as Qur'anic wording. Any name is an external traditional identification and must be marked accordingly. The direct exchange in 2:258 is the principal verse.
+- **2:259 — retain as a narrated sign/resurrection event.** A traveller passes a ruined settlement, questions how it can be revived, is caused to die for one hundred years, and is restored. The verse does not name the traveller; identifying him as Uzayr is an external exegetical identification, not explicit Qur'anic text. Keep 2:259 as the principal verse and label the person's identity unknown in the Qur'anic wording.
+- **2:260 — retain as a distinct narrated event: Abraham asks to be shown how the dead are revived and is shown the birds sign.** Do not merge it into 2:259; they are separate narrated episodes. 2:260 is the principal verse.
+
+### 2:261–286
+- **2:261 — transfer to non-event / parable register.** The seed with seven ears is an illustrative comparison, not a historical agricultural occurrence.
+- **2:264–266 — transfer to non-event / parable register.** These are illustrative comparisons about charity and its consequences, not actual narrated events.
+- **2:275 — transfer to non-event.** The image of those who consume usury rising like one afflicted by Satan is a simile within a legal/moral warning, not a staged eschatological scene.
+- **2:281 — transfer to non-event.** General warning about return to God and recompense; it does not narrate a particular future scene.
+- **2:284–286 — transfer to non-event.** General doctrine, the Messenger and believers' affirmation, and supplication; not a bounded event.
+- **2:262–263, 2:267–274, 2:276–280, 2:282–283 — non-event.** General ethical/legal instruction concerning charity, spending, usury, debt documentation, witnesses, and trust.
+
+### Surah 2 — closure of verse-level pass
+The full Surah 2 text has now been reviewed across 2:1–286 in the audit ledger. The main event-bearing narratives identified in this pass include: the Bani Israel episodes (2:49–73, 2:83–93), Abraham and the Kaaba (2:124–129), Jacob's deathbed dialogue (2:133), the qibla change (2:142–150), the future judgment scene (2:166–167), the future cloud/angel judgment scene (2:210), the revived group (2:243), Talut/Jalut (2:246–251), Abraham's disputation (2:258), the unnamed traveller's revival (2:259), and Abraham's birds sign (2:260). This is a semantic shortlist, not yet a certified final event index: every existing event record must still be reconciled so that its **মূল আয়াত** is the clearest direct text and its parenthetical references are genuinely related supporting/parallel verses. Exact output-list edits and mechanical recount are still pending.
