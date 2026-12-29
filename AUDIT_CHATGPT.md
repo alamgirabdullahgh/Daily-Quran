@@ -316,3 +316,23 @@
 - Surah 5: complete 5:1–120 verse-by-verse semantic disposition recorded in `AUDIT_BATCH_01.md`; includes the Holy Land refusal, Adam's two sons, judicial dispute, disciples/table episode, future Jesus dialogues, and source-caution notes for traditional identifications.
 - Latest saved audit commit: `93aac621afef1484157e617c7d6fc02a6a39774e`.
 - Batch 01 remains OPEN: Surahs 6–10 still require the same full verse-by-verse reconciliation, followed by exact source-list edits, main/সমপর্যায়ের separation, deduplication and mechanical revalidation. Do not mark the batch complete until these steps are actually done.
+
+
+### 2026-12-29 — Batch 09 finalized as independent batch lists
+- Completed full verse-by-verse review of Surahs 81–90 (243 verses; initial 304 count corrected after canonical recount).
+- Generated BATCH_09_EVENTS_CHATGPT.md, BATCH_09_NON_EVENTS_CHATGPT.md, and BATCH_09_PARABLES_CHATGPT.md.
+- Mechanical validation: 243 canonical verses; 107 unique event references; 136 unique non-event references; zero overlap; zero missing; zero out-of-range; zero duplicate event refs.
+- No standalone parable entries were assigned; analogical wording remains in the non-event complement.
+- **Batch 09 (Surahs 81–90) COMPLETE.** Original repository-wide 231-heading index remains unchanged; batch-specific lists and exact source-index reconciliation ledger are saved.
+- Per-surah counts:
+| 81 | 29 | 15 | 14 | 29 |
+| 82 | 19 | 12 | 7 | 19 |
+| 83 | 36 | 28 | 8 | 36 |
+| 84 | 25 | 14 | 11 | 25 |
+| 85 | 22 | 5 | 17 | 22 |
+| 86 | 17 | 2 | 15 | 17 |
+| 87 | 19 | 0 | 19 | 19 |
+| 88 | 26 | 18 | 8 | 26 |
+| 89 | 30 | 13 | 17 | 30 |
+| 90 | 20 | 0 | 20 | 20 |
+- Next: begin Batch 10 (Surahs 91–100) with the same full verse-by-verse method.
