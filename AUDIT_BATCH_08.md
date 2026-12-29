@@ -210,3 +210,45 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 4. **Future gathering:** 80:33–42 is a single eschatological scene.
 
 **Surah 80 status:** all 42 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 08 (Surahs 71–80; 347 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 08 — source-index reconciliation ledger (Surahs 71–80)
+
+Apply these corrections only to references from Surahs 71–80; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 79:27–33; these are general creation/provision signs, not a discrete event. |
+| 25 | নূহের দাওয়াত | Retain 71:1–12 and 71:21–28 as the direct Noah preaching/rejection/prayer narrative; remove 71:13–20, which is general creation discourse within Noah's speech. |
+| 26 | কওমে নূহের 5 মূর্তির নাম | Retain 71:23 as the direct list of the idols named by Noah's people; keep linked to the Noah narrative. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয় | Remove 77:16–18; general retrospective warning, not a named event. |
+| 70 | তূরে নবুওয়াত | Remove 79:15–25; this is Moses' mission/confrontation with Pharaoh, not the forty-night Mount appointment. |
+| 71 | ফেরাউনের দরবারে | Retain 79:15–25 as the direct Moses/Pharaoh narrative and 73:15–16 as supporting summary. |
+| 82 | তূরে 40 দিন | Remove all Batch 08 references; none of these passages directly narrates the forty-night appointment. |
+| 145 | প্রথম ওহী | Remove 73:1–10, 74:1–7, and 75:16–19; these are worship/revelation instructions, not the first-revelation scene. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 08 references; thematic collection, not one bounded event. |
+| 169 | আহলে বাইতের মিসকীন-ইয়াতীম-বন্দীকে আহার দান | Remove 76:7–12 as proof of a named Ahl al-Bayt event; these are general righteous qualities, and no family is named. |
+| 188 | ওয়ালিদের কুরআন-অস্বীকার | Retain 74:11–25 as an unnamed wealthy denier's deliberation/rejection; rename neutrally and label “al-Walid ibn al-Mughirah” as external asbab identification. Remove 74:26–31, which is future Hell punishment. |
+| 190 | আবাসা | Retain 80:1–10 as the direct encounter; “Abdullah ibn Umm Maktum” is external asbab/sirah identification. |
+| 195 | জিনদের কুরআন শ্রবণ | Retain 72:1–15 as the main listening/belief report and 72:19–20 as a related gathering scene; remove 72:16–18 and 72:21–28 as general doctrine/warning/future punishment. |
+| 199 | রূহ ছিনিয়ে নেওয়া | Retain 79:1–5 and 75:26–30 only as general angelic soul-taking/death-agony descriptions; do not identify a particular soul or historical death. |
+| 201 | সূর্য-চন্দ্র আলোহীন | Retain 75:7–9 as the future cosmic sign. |
+| 208 | প্রিয়জন বিনিময় | Retain 70:10–14 from the prior batch; 80:34–37 is a future family-separation scene and can support the same broad theme, but avoid duplicate refs. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য | Retain 73:14 and 73:17–18, 74:8–10, 77:8–15, 78:17–20, and 79:6–14 as future cosmic/gathering scenes. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 75:10–15, 77:38–40, 78:37–40, 79:34–41, and 80:33–42 as gathering/accountability scenes. |
+| 218 | জাহান্নামের জ্বালানি | Remove 76:4; it is a general punishment promise, not a developed scene. |
+| 221 | জাহান্নামের 19 প্রহরী | Retain 74:30–31 only as the direct statement about the keepers and the number; 74:35–39 are broader warning/accountability. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain 74:27–29 and 74:40–48, 77:29–40 and 77:46–50, 78:21–30 as direct future Hell scenes/dialogues. |
+| 229 | আল্লাহর দিদার-সালাম | Retain 75:22–23 only as the believers' looking toward their Lord; remove 75:24–25, which describe faces expecting calamity. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Retain 76:5–22, 77:41–44, and 78:31–36 as future Paradise scenes. Do not include general moral descriptions as if they were historical meals. |
+
+### Additional Batch 08 event entries required
+
+- **72:1–15 and 72:19–20 — jinn hear the Qur'an, believe, and gather around the Prophet:** related scenes; exact relationship is not specified.
+- **74:11–25 — unnamed wealthy denier deliberates and rejects the Qur'an as magic/human speech:** external al-Walid identification only with source note.
+- **79:15–25 — Moses is called in the sacred valley, confronts Pharaoh, and Pharaoh is punished.**
+- **80:1–10 — the Prophet turns away while a blind man approaches seeking guidance:** external identity note only.
+- **75:31–35 — an unnamed denier rejects the message and returns arrogantly to his family:** if retained, keep identity as tafsir-based, not Qur'anic.
+- **71:1–12,21–28 — Noah's preaching, rejection, and final supplication; 71:23 names the idols.**
+
+**Reconciliation status:** this is the Batch 08 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 381-verse partition remain to be generated and validated.
