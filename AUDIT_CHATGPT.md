@@ -102,3 +102,10 @@
 - Kept 2:166–167 and 2:210 in a distinct future/eschatological-scene register, not past historical chronology.
 - Marked ritual/legal/thematic passages (including fasting, Hajj practice, qisas, and broad collective descriptions) as non-event under the strict bounded-episode rule.
 - **Batch 01 remains OPEN.** Surah 2:221–286 and the full main-versus-parenthetical reference reconciliation remain outstanding. No final output lists or revised counts have been generated.
+
+
+### 2026-12-29 continuation — Surah 2 completed first semantic pass
+- Added verse-level adjudication for 2:221–286 to `AUDIT_BATCH_01.md`; all 286 verses now have a first-pass semantic decision or explicit contextual caveat.
+- Identified the principal Surah 2 narrative groups and kept future/eschatological scenes separate from past history.
+- Recorded non-Qur'anic identity cautions: the ruler in 2:258 and traveller in 2:259 are unnamed in the Qur'anic wording; traditional identifications must be labelled as external.
+- **Next required step:** reconcile each existing Surah 2 event heading against the source index's `মূল আয়াত` and parenthetical/supporting references; then produce corrected lists and rerun exact coverage/uniqueness checks. Surah 2 is not yet certified final, and Batch 01 remains OPEN.
