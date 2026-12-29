@@ -1877,3 +1877,37 @@ Reviewed all 120 Bengali verse texts and compared the existing event-index headi
 - For the testament dispute: 5:106–107 are the core procedure and testimony challenge; 5:108 is the stated safeguard/purpose. Traditional personal names must be labelled external.
 
 **Surah 5 coverage status:** every verse 5:1–120 has been assigned a provisional semantic disposition in this review. The exact source event/non-event files have not yet been edited from this ledger, and the full mechanical partition check must be rerun after all Surahs 1–10 have been reconciled.
+
+
+## Surah 6 — first-pass review of current event references and semantic boundaries
+
+The existing Surah 6 references were compared with the Bengali text. The main issue is that this surah is largely argument, warning, and theological discourse; many verses currently placed under event headings are not bounded historical narratives.
+
+### Direct event / scene candidates
+- **6:74–83 — Abraham's argument with his father and people, and the demonstration concerning the star, moon, and sun:** retain as a connected narrative of Abraham's dispute and reasoning. 6:74 is the direct opening exchange with his father; 6:76–79 contain the celestial observations and final declaration; 6:80–83 record the dispute and conclusion. Do not describe this as an unqualified “search for God” as if Abraham had been a disbeliever seeking a deity; the sequence is an argument demonstrating the invalidity of celestial objects as gods. The name “Azar” appears in 6:74 in this Bengali translation, but the historical identity and relation terminology require careful translation/tafsir handling.
+- **6:22–24 — future gathering and the polytheists' denial:** an eschatological dialogue/scene, not past history. 6:22 introduces the gathering and question; 6:23–24 give their answer and exposure. Keep as a future-scene entry if the project includes eschatology.
+- **6:27–30 — future scene at the Fire and standing before the Lord:** 6:27–28 show regret and the wish to return; 6:29 is a worldly-life claim in the same context; 6:30 is the direct questioning/answer scene. Keep in the future-scene register, but do not classify 6:29 as a separate event.
+- **6:128–130 — future gathering of jinn and humans and their mutual exchange:** retain as an eschatological dialogue scene. 6:128 is the direct address and reply; 6:130 continues the questioning and confession. 6:129 is a concluding principle, not a separate dialogue.
+- **6:44–45 — sudden seizure and destruction after prosperity:** event-like divine action described as a general pattern, not a named people or single historical episode. Keep only in a clearly labelled “general pattern / unnamed destruction” register, not in a named chronology.
+- **6:42–43 — earlier communities tested by hardship and illness:** broad historical summary and moral lesson, not a bounded named event.
+- **6:6, 6:10–11, 6:84–90 — retrospective destruction and prophetic-history summary:** do not place under one specific destruction event. 6:84–90 lists prophets and their families/descendants, not a single incident of destruction. 6:6 and 6:10–11 are general reminders of earlier peoples and the consequences of denial.
+
+### Existing-heading corrections
+1. **“আদম সৃষ্টি” (6:2): remove.** 6:2 is a general statement that humanity was created from clay and that a term was appointed; it is not the direct narrative of Adam's creation.
+2. **“ইব্রাহিমের রব-অনুসন্ধান” (6:75–83): rename and refine.** The passage is Abraham's demonstration/disputation concerning the star, moon, and sun, with 6:74 as the opening exchange with his father. Use 6:74–83 as the connected range if the heading includes both parts. Main verses for the celestial demonstration are 6:76–79; 6:80–83 are the ensuing dispute and conclusion. Avoid suggesting Abraham was genuinely a polytheist or merely searching for a deity.
+3. **“আযরের সাথে বিতর্ক” (6:74): keep as a distinct opening exchange only if the index intentionally separates it from the larger Abrahamic disputation.** Otherwise merge/cross-link with the 6:74–83 sequence. The verse's name spelling should be consistent with the chosen Qur'an translation and tafsir policy.
+4. **“পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ” (6:6, 6:10–11, 6:84–90, 6:154): remove 6:84–90 from a destruction heading.** These verses list prophets and revelation; 6:154 is the giving of the Book to Moses, not a destruction episode. 6:6 and 6:10–11 are generic retrospective warnings and should be placed in a historical-summary register rather than attached to a named event.
+5. **“মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ”:** most cited passages (6:4–5, 6:7–9, 6:19, 6:25–26, 6:33–47, 6:49–71, 6:91, 6:93, 6:100–101, 6:105, 6:107–114, 6:116, 6:123–124, 6:135–140, 6:143–150, 6:156–158) are recurring arguments, doctrinal challenges, or legal/thematic discourse. Do not treat this large collection as one chronological event. Keep a separate thematic corpus if the project needs to preserve these verses.
+6. **“মুমিনদের দোয়া ও উক্তি” (6:161–164):** these are the Prophet's general declaration of worship, sacrifice, life and death for Allah and universal accountability, not a single historical occurrence. Move to a thematic declaration/prayer register.
+7. **“হাশরের ময়দান ও হিসাব-নিকাশের সংলাপ ও দৃশ্য” (6:15–16, 6:22–24, 6:31, 6:94):** 6:22–24 is a direct future dialogue scene; 6:15–16 and 6:31 are general warning/regret statements; 6:94 is a future individual return to God and loss of worldly attachments. Keep only verses that actually depict a scene in the eschatological register; do not make all these verses equal principal references.
+8. **“জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য” (6:27–30, 6:128–131):** 6:27–30 and 6:128–130 are future scenes, but they are distinct settings and should not be merged. 6:131 is a general principle explaining why messengers are sent before destruction; it is not part of the dialogue.
+9. **“ইব্রাহিমের রব-অনুসন্ধান” and “আযরের সাথে বিতর্ক” overlap:** preserve one connected narrative with cross-links or explicitly state that the second heading is a sub-scene; do not count the same verses twice in the binary event partition.
+
+### Surah 6 — main vs parenthetical references
+- Abraham's dispute: 6:74 is the opening exchange; 6:76–79 are the celestial demonstration; 6:80–83 are the dispute and conclusion. Keep these as one connected narrative or clearly cross-linked sub-scenes.
+- Future polytheist denial: 6:22–24 is the direct scene; 6:15–16 and 6:31 are broad warnings, not parallel accounts.
+- Fire and return wish: 6:27–30 is one scene; do not split 6:29 into an independent event.
+- Jinn/human gathering: 6:128 and 6:130 contain the dialogue; 6:129 is a connecting principle, not a separate occurrence.
+- Prophetic list 6:84–90 and Moses' Book 6:154 are not destruction references.
+
+**Surah 6 status:** the current Surah 6 event headings and their cited verses have received a first-pass review. This is not yet a full 165-verse sweep; uncited verses and final event/non-event list edits remain to be checked.
