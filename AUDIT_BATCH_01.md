@@ -458,3 +458,47 @@ This section checks the current event-index references against the Bengali verse
 
 ### Surah 2 — closure of verse-level pass
 The full Surah 2 text has now been reviewed across 2:1–286 in the audit ledger. The main event-bearing narratives identified in this pass include: the Bani Israel episodes (2:49–73, 2:83–93), Abraham and the Kaaba (2:124–129), Jacob's deathbed dialogue (2:133), the qibla change (2:142–150), the future judgment scene (2:166–167), the future cloud/angel judgment scene (2:210), the revived group (2:243), Talut/Jalut (2:246–251), Abraham's disputation (2:258), the unnamed traveller's revival (2:259), and Abraham's birds sign (2:260). This is a semantic shortlist, not yet a certified final event index: every existing event record must still be reconciled so that its **মূল আয়াত** is the clearest direct text and its parenthetical references are genuinely related supporting/parallel verses. Exact output-list edits and mechanical recount are still pending.
+
+
+## Surah 2 — reconciliation against existing event headings and verse placement
+
+A direct comparison was made between the semantic pass above and every existing event-heading section that contains Surah 2 references. The following are structural corrections to the existing index. **মূল আয়াত** means the clearest direct Qur'anic account; supporting/parallel verses belong in parentheses or the supporting-verse subsection, not as equal principal verses.
+
+### Event headings requiring correction
+- **Event 1, “আসমান-জমিন সৃষ্টি”:** remove 2:29. It is a general creation summary, not the direct narrated creation account.
+- **Event 2, “আরশ-কুরসি-লওহে মাহফুজ”:** remove 2:255 from this event. Ayat al-Kursi is a doctrinal description of God's attributes and sovereignty, not an occurrence involving the Throne as a narrated event.
+- **Event 4, “ফেরেশতা সৃষ্টি”:** remove 2:210. It describes a future judgment scene involving God and angels, not the creation of angels. If retained, place it in a separately labelled eschatological-scene entry.
+- **Event 36, “ইব্রাহিমের রব-অনুসন্ধান”:** remove 2:131. The verse narrates Abraham's response to the command to submit; it does not describe his search for his Lord.
+- **Event 43, “ইব্রাহিমকে পরীক্ষা ও ইমামত”:** 2:124 is the direct principal verse; keep as **মূল আয়াত**. Do not use 2:131 as a supporting verse for this test unless the event definition explicitly expands to Abraham's submission scene.
+- **Event 45, “মক্কার নিরাপত্তা দোয়া”:** 2:126 is a supplication and may be the principal verse for this prayer entry, but it should not be merged with the construction action in Event 47.
+- **Event 47, “কাবা নির্মাণ”:** 2:127 is the direct **মূল আয়াত**. 2:125 and 2:128–129 are contextual/supporting verses (sanctuary command and the builders' supplications / request for a messenger). Keep them parenthetical/supporting, not as co-equal main verses.
+- **Event 53, “পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ”:** 2:53 and 2:130 are not discrete destruction episodes; 2:213–214 are broad salvation-history / collective hardship summaries. Remove these from a chronological event heading or move them to a thematic historical-summary register.
+- **Event 64, “ইয়াকুবের অসিয়ত”:** 2:133 is the direct deathbed question/dialogue and should be **মূল আয়াত**. 2:132 is preceding testament context and may remain parenthetical if the entry includes Jacob's final counsel. 2:134 is a general transition, not part of the scene.
+- **Event 82, “তূরে ৪০ দিন”:** 2:92 is a calf-episode retrospective, not a direct account of Moses' forty nights at the Mount. Do not use it as an equal principal verse for the forty-day stay.
+- **Event 83, “৭০ নেতার পুনর্জীবন”:** 2:55–56 narrates the demand, thunderbolt, and revival. 2:55 is the scene's lead verse; 2:56 directly records restoration to life. 2:7:155 is a related but not identical episode and must not be silently merged.
+- **Event 85, “তূর পাহাড় ঝুলানো”:** keep only the actual mountain-raising/covenant references. 2:83–86 do not describe the mountain being raised; remove them from this heading. 2:63 and 2:93 are the relevant Surah 2 references. Avoid duplicate placement of the same verse in the same event.
+- **Event 97, “তাবুত ফেরত পাওয়া”:** 2:248 is the direct principal verse; retain as **মূল আয়াত**.
+- **Events 98 and 99, “তালুত জালুত” / “দাউদ কর্তৃক জালুত বধ”:** Event 98 should cover the connected Talut narrative (2:246–250; 2:246–247 introduce the king and appointment, 2:248 the Ark sign, 2:249 the river test, and 2:250 the pre-battle supplication). Event 99 should cover the actual defeat and David's killing of Jalut in 2:251. Remove 2:252 from Event 99: it is a transition/summary, not part of the battle action. Avoid splitting one continuous narrative into unrelated standalone occurrences while preserving the distinct decisive action under Event 99.
+- **Event 117, “উপমায় বর্ণিত ঘটনা”:** remove 2:17–20, 2:171, and 2:264–266 from the historical event list. These are parables/illustrative comparisons, not historical occurrences. Keep them only in a separate parable register.
+- **Event 127, “উযাইরের ১০০ বছর”:** 2:259 is the direct principal verse, but the traveller is unnamed in the Qur'an. Rename neutrally (e.g. “ধ্বংসপ্রাপ্ত জনপদ ও এক ব্যক্তির পুনরুত্থান”) or retain the traditional name only with an explicit tafsir-identification note.
+- **Event 135, “ঈসার মোজেজা”:** remove 2:253. It is a broad statement about messengers and Jesus' signs, not an account of a particular miracle.
+- **Event 145, “প্রথম ওহী”:** remove 2:185. It mentions Ramadan as the month in which the Qur'an was sent down but does not narrate the first revelation scene.
+- **Event 151, “মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ”:** remove 2:170 and 2:212 from a specific Meccan chronological event. They are generalized criticism/description, not an identified Meccan incident.
+- **Event 156, “কিবলা পরিবর্তন”:** 2:144 is the clearest direct command and should be **মূল আয়াত**. 2:142–143 and 2:145–150 are context/repetition/argument around the same change; put them in parentheses/supporting references, and do not treat each as a separate occurrence. 2:148 is a general principle and should be excluded if the record is strictly the qibla-change episode.
+- **Event 158, “যুদ্ধের অনুমতি (নির্যাতন ও বহিষ্কারের কারণে)”:** 2:190–194 are legal instructions and contextual fighting language, not a self-sufficient named campaign narrative; 2:216 and 2:218 are general obligation/collective descriptions. Move these to a legal/context register unless an external source explicitly identifies a particular incident, with that identification labelled as inference.
+- **Event 163, “আহলে কিতাবের উক্তি ও আচরণ”:** this is a thematic corpus, not one chronological event. Surah 2 references in this heading (including 2:41–44, 2:62, 2:64, 2:74–82, 2:87–91, 2:94–105, 2:108–114, 2:116, 2:118, 2:120–122, 2:134–141, 2:159–160, 2:211) should be removed from the chronological event list or retained only in a separately labelled thematic register. Do not keep one verse as a supposed main event when the heading itself is thematic.
+- **Event 182, “সাহাবীদের প্রশ্নোত্তর ও শানে নুযূলের ঘটনা”:** the Surah 2 verses 2:187, 2:189, 2:215, 2:219–220, and 2:222 are general legal questions and answers, not necessarily bounded historical incidents. 2:217 has a historical context but requires a sourced identification before it can be attached to a named campaign. Do not present the whole set as one event.
+- **Event 183, “মুমিনদের দোয়া ও উক্তি”:** 2:200–201 and 2:285–286 are general remembrance, affirmation, and supplication, not one historical occurrence. Move to a thematic supplication/statement register.
+- **Event 187, “মুনাফিকদের উক্তি ও আচরণ (মদীনা)”:** 2:8–14 and 2:204–206 are thematic descriptions, not one bounded event. Move to a thematic register.
+- **Event 214, “হাশরের ময়দান ও হিসাব-নিকাশের সংলাপ ও দৃশ্য”:** remove 2:254, 2:275, 2:281, and 2:284 from the staged-scene heading. They are general doctrine, a simile, or broad warning. The specific future dialogue in 2:166–167 belongs in the eschatological-scene register.
+- **Event 218, “জাহান্নামের জ্বালানি”:** remove 2:24. It is a general warning about the Fire, not a staged scene or direct account of fuel being brought.
+- **Event 225, “জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য”:** 2:166–167 is the actual future dialogue scene and should be the principal Surah 2 reference. Remove 2:161–162 (general curse/lasting punishment) and 2:165 (general doctrine) from this specific dialogue scene.
+- **Event 230, “জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা”:** remove 2:25 from a staged dialogue heading. It is general good news/description, not an actual narrated dialogue scene.
+
+### Surah 2 parenthetical-reference rule
+Where an event is retained, do not flatten all references into one undifferentiated list. Use the existing index's intended hierarchy:
+1. **মূল আয়াত** — the most direct verse(s) for the defining action/dialogue.
+2. **(বন্ধনীর আয়াত)** — genuinely related parallel narration, immediate context, or supplementary details.
+3. Exclude general doctrine, broad moral instruction, unrelated retrospective references, and mere thematic similarity.
+
+This reconciliation is a proposed correction ledger; the source event files have not yet been modified. The next step is to apply only verified changes to the branch, then recompute counts and inspect every remaining Surah 2 event record for omissions and false associations.
