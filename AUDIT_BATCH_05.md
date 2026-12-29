@@ -56,3 +56,31 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 3. **Revelation modes:** 42:51–53 are doctrinal description, not a particular Gabriel visit or first-revelation scene.
 
 **Surah 42 status:** all 53 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 43–50 are reviewed.
+
+
+## Surah 43 — complete verse-by-verse disposition (89/89 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 43:1–8 | Non-event | Revelation, Qur'anic preservation, and collective warning about earlier deniers. |
+| 43:9–14 | Non-event | Creation signs and general travel/transport remembrance. |
+| 43:15–25 | Non-event / retrospective generalization | Pagan claims about Allah's offspring, angels, and ancestral imitation; no bounded incident. |
+| 43:26–28 | Event — Abraham disavows his people's idols and leaves a lasting monotheistic statement | Abraham tells his father and people that he is free of their worship except the Creator, who will guide him; he leaves the statement among his descendants. Keep as a concise historical speech/legacy event. |
+| 43:29–45 | Non-event | General revelation, worldly provision, prophetic warning, and instruction to hold to revelation. |
+| 43:46–50 | Event — Moses presents signs to Pharaoh and asks for relief from punishment | Moses is sent with signs; Pharaoh's people mock them; successive punishments come; they ask Moses to pray for relief and promise guidance, then break their promise when punishment is removed. |
+| 43:51–56 | Event — Pharaoh boasts before his people and his forces are drowned | Pharaoh's public speech about Egypt and rivers, his belittling of Moses, the people obey him, and Allah takes revenge by drowning them and making them a precedent. |
+| 43:57–65 | Non-event / theological dispute | Jesus is presented as a servant/sign, and the Prophet is instructed to clarify his message; opponents dispute. This is doctrinal exposition, not a narrated Jesus episode. |
+| 43:66 | Eschatological warning, not a bounded scene | The Hour may arrive suddenly while people are unaware. |
+| 43:67–73 | Eschatological scene — God-fearing friends become joyful and believers enter Paradise | Future separation of friends, reassurance to believers, and Paradise entry with golden vessels and desired rewards. |
+| 43:74–77 | Eschatological scene — Hell's inhabitants call Malik to end their existence | Future Hell dialogue and the response that they will remain. |
+| 43:78–80 | Non-event | General truth, rejection, and divine knowledge of secret counsel. |
+| 43:81–89 | Non-event | Monotheism, the Hour, intercession, and the Prophet's complaint/prayer; no bounded historical episode. |
+
+### Surah 43 main/supporting verse decisions
+
+1. **Abraham's disavowal:** 43:26–28 is a concise speech/legacy scene; do not add the full idol-breaking episode from other passages as though narrated here.
+2. **Moses/Pharaoh:** 43:46–50 is the signs/punishment/relief-request phase; 43:51–56 is Pharaoh's public boast and drowning. Keep as connected phases.
+3. **Jesus:** 43:57–65 is theological debate and description, not a new historical miracle episode.
+4. **Future scenes:** 43:67–73 and 43:74–77 are separate Paradise and Hell scenes.
+
+**Surah 43 status:** all 89 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 44–50 are reviewed.
