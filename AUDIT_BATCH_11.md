@@ -31,3 +31,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 2. **Hell and blessings:** 102:6–8 is a future punishment/accountability scene.
 
 **Surah 102 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 103–110 are reviewed.
+
+
+## Surah 103 — complete verse-by-verse disposition (3/3 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 103:1–3 | Non-event | Oath by time and general statement about human loss, with the exception of believers who do good and counsel truth/patience; no named group or episode. |
+
+### Surah 103 main/supporting verse decisions
+
+1. **Time oath:** 103:1–3 is a general moral principle, not a historical event.
+
+**Surah 103 status:** all 3 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 104–110 are reviewed.
