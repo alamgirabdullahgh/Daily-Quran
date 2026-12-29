@@ -176,3 +176,43 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 4. **Natural signs:** 36:33–44 are recurring creation signs, not a specific ship journey or harvest.
 
 **Surah 36 status:** all 83 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 37–40 are reviewed.
+
+
+## Surah 37 — complete verse-by-verse disposition (182/182 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 37:1–10 | Non-event | Oaths by angels/rows, divine unity, and protection of the sky; no specific angelic incident. |
+| 37:11–18 | Eschatological scene — deniers question resurrection and are told they will be raised | Future resurrection dialogue and the single blast; keep in the future register. |
+| 37:19–39 | Eschatological scene — gathering, questioning, mutual blame, and punishment | Future blast, gathering of wrongdoers and alleged deities, questioning, dialogue between followers/leaders, and recompense. |
+| 37:40–60 | Eschatological scene — chosen servants in Paradise and a believer sees his former companion in Hell | Future reward, gardens, cups, companions, dialogue among Paradise dwellers, and the glimpse of a former companion in Hell. Keep as one connected future sequence. |
+| 37:61 | Non-event / exhortation | General call to strive for such success. |
+| 37:62–68 | Eschatological scene — Zaqqum tree and boiling drink for Hell's inhabitants | Future punishment and food/drink of Hell; keep in the future register. |
+| 37:69–74 | Non-event / retrospective summary | Earlier generations followed misguided ancestors and received warnings; no specific community is named in this passage. |
+| 37:75–82 | Event — Noah's prayer, rescue, and drowning of the rest | Noah calls upon Allah, is rescued with his family, his descendants remain, and the rest are drowned. Keep as one concise narrative parallel. |
+| 37:83–98 | Event — Abraham challenges idol worship and is thrown into the fire | Abraham's purity/faith, dispute with his father and people, examination of the stars, entry into the idols' sanctuary, breaking the idols, confrontation, and plot to burn him; Allah makes their plan fail. Keep as one connected episode. |
+| 37:99–101 | Event — Abraham migrates and receives the glad tidings of a forbearing son | Abraham declares migration toward Allah and prays for a righteous child; the glad tidings follow. |
+| 37:102–107 | Event — Abraham's dream and the attempted sacrifice of his son | Abraham tells his son the dream, the son submits, Abraham lays him down, Allah calls him and substitutes a great sacrifice. The son is not named in these verses; do not state Ismail as explicit Qur'anic wording. |
+| 37:108–113 | Event aftermath — Abraham's legacy and glad tidings of Isaac | The account of Abraham's lasting mention, peace, and the glad tidings of Isaac; keep distinct from the attempted sacrifice itself. |
+| 37:114–122 | Event-linked summary — Moses and Aaron are rescued with their people and given the clear Book | A concise historical summary of divine favour, rescue from distress, victory, and scripture; no detailed Exodus action is narrated here. |
+| 37:123–132 | Event — Ilyas calls his people away from Baal | Ilyas warns his people against Baal and calls them to Allah; they reject him, and the passage states the fate of deniers and the honour of sincere servants. Keep as one concise prophetic episode. |
+| 37:133–138 | Event — Lot and his family are rescued and his people destroyed | Lot is rescued with his family except an old woman; the rest are destroyed, and travellers pass by the ruins. |
+| 37:139–148 | Event — Yunus leaves, is swallowed by a fish, and is restored to shore | Yunus departs in anger, boards a laden ship, loses the lot, is swallowed, glorifies Allah, is cast ashore ill, receives shade, and is sent to a large community that believes. Keep as one connected narrative. |
+| 37:149–163 | Non-event | General polemic against attributing daughters/sons to Allah and claims about angels/jinn; no historical episode. |
+| 37:164–166 | Non-event | Angels describe their ranks and glorification; general angelic statement, not a particular assembly. |
+| 37:167–170 | Non-event | Deniers' hypothetical claim that they would have been sincere if a reminder had come, followed by their rejection of the Qur'an. |
+| 37:171–179 | Non-event / future warning | General promise of victory for messengers and warning that punishment will come; 37:177 is a future warning, not a completed historical punishment scene. |
+| 37:180–182 | Non-event | Closing glorification and praise. |
+
+### Surah 37 main/supporting verse decisions
+
+1. **Noah:** 37:75–82 is a concise parallel narrative; it should support, not duplicate, the fuller Noah episodes elsewhere.
+2. **Abraham and idols:** 37:83–98 is one connected idol-breaking/fire-rescue narrative.
+3. **Abraham's son:** 37:99–101 is the migration/prayer/announcement; 37:102–107 is the sacrifice test; 37:108–113 is the legacy/Isaac announcement. The son is unnamed in 37:102–107.
+4. **Moses/Aaron:** 37:114–122 is a summary, not the detailed Exodus.
+5. **Ilyas:** 37:123–132 is a concise call against Baal; do not add details not present.
+6. **Lot:** 37:133–138 is rescue and destruction, with the ruins as a sign.
+7. **Yunus:** 37:139–148 is the fish, rescue, and return to a large community.
+8. **Future scenes:** 37:11–39, 37:40–60, and 37:62–68 are eschatological and must not be mixed with past events.
+
+**Surah 37 status:** all 182 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 38–40 are reviewed.
