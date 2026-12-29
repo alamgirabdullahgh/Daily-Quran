@@ -1055,3 +1055,131 @@ All 109 verses have been reviewed. The surah contains three clear historical pro
 6. **Creation:** 10:3 and 10:5–6 are general creation signs, consistent with 2:29, 4:1, 6:2, and 7:54; they should not be counted as bounded creation narratives.
 
 **Surah 10 completion status:** all 109 verses have received a provisional semantic disposition. This completes the verse-by-verse first pass for Surahs 1–10 (1,473 verses). The batch is not yet final: next steps are source-index reconciliation, exact main/parenthetical verse placement, generation of the final two lists, and mechanical validation of the 1,473-verse partition.
+
+
+## Batch 01 — exact source-index reconciliation plan (Surahs 1–10)
+
+The original source files were parsed using the repository's actual labels: **মূল আয়াত** and **সমপর্যায়ের আয়াত**. The following is the reference-level change ledger for every existing event heading containing at least one verse from Surahs 1–10. This is a proposed correction ledger; the original generated files have not yet been overwritten. References from Surahs 11–114 in the same headings are outside Batch 01 and must be preserved for their later batch audits.
+
+| Event no. | Existing heading | Required Batch 01 correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 7:54, 2:29, 10:3 from historical-event chronology: they are general creation/sovereignty statements, not bounded scenes. |
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 2:255 and 9:129 from event chronology. Ayat al-Kursi and the trust declaration are doctrine, not a narrated event. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 2:210 from angel-creation heading; it is a future judgment scene. Reassign 2:210 to the eschatological gathering register. |
+| 6 | খলিফা সৃষ্টি ও ফেরেশতাদের সংলাপ | Retain 2:30 as the principal scene verse. |
+| 7 | আদম সৃষ্টি | Remove 3:59, 6:2, and 4:1; each is a general statement/analogy, not a direct account of Adam's creation. |
+| 8 | আদমকে নাম শিক্ষা | Retain 2:31–33 as principal verses. |
+| 9 | সেজদা-অস্বীকার (ইবলিস) | Promote 2:34 and 7:11–12 to principal scene references; these directly narrate the prostration command/refusal. |
+| 10 | ইবলিসের অভিশপ্ত হয়ে বহিষ্কার | Retain 7:13 as principal and 7:18 as continuation/support. |
+| 11 | ইবলিসের কিয়ামত পর্যন্ত অবকাশ প্রার্থনা | Retain 7:14–15 as principal. |
+| 12 | শয়তানের অঙ্গীকার | Retain 7:16–17; remove 4:118–120 because these are general Satanic warnings/promises, not the same bounded pledge scene. |
+| 13 | জান্নাতে বসবাস ও নিষিদ্ধ বৃক্ষ | Retain 2:35 as principal and 7:19 as parallel/support. |
+| 14 | শয়তানের নির্দিষ্ট প্ররোচনা ও মিথ্যা কসম | Retain 7:20–21 as principal. |
+| 15 | নিষিদ্ধ ফল ভক্ষণ | Retain 7:22 as principal. |
+| 16 | তওবা ও ক্ষমা প্রার্থনা | Retain 7:23 as principal and 2:37 as supporting parallel. |
+| 17 | আদম-হাওয়ার সন্তান লাভ ও পরবর্তীদের শিরক | Remove 7:189–190 from confirmed historical-event chronology; the couple is unnamed and the passage is ambiguous/illustrative. Keep separately in an ambiguity register if desired. |
+| 18 | পৃথিবীতে অবতরণ | Retain 2:36 as principal; 2:38–39 and 7:24–25 as supporting descent context. |
+| 19 | রূহের জগতে মিছাক | Retain 7:172–174. Remove 3:81–82, which is the covenant of the prophets, not the primordial covenant of all human souls. |
+| 20–23 | হাবিল-কাবিলের কোরবানি / হুমকি / হত্যা / কাকের দাফন | Merge the four headings into one connected episode: “আদমের দুই পুত্রের কোরবানি, হত্যা ও দাফন”. Use 5:27–30 as principal narrative and 5:31 as the crow/burial aftermath. |
+| 25 | নূহের দাওয়াত | Retain 7:59–64 as a principal narrative parallel and 10:71–73 as supporting parallel; preserve the existing stronger main references from other surahs. |
+| 31 | আদ জাতি (ইরাম) | Retain 7:65–72; 7:70–72 are the later dialogue, warning, and rescue/outcome phases. Do not imply “Iram” is explicitly named in 7:65–72. |
+| 33–34 | সামুদ উটনি / সামুদ ধ্বংস | Retain 7:73–79. 7:73 is the she-camel sign; 7:77–78 are the killing and punishment; 7:74–76 and 7:79 are context/aftermath. |
+| 36 | ইব্রাহিমের রব-অনুসন্ধান | Retain 6:75–79 as principal and 6:80–83 as supporting dispute context. Remove 2:131; it is a submission statement, not the celestial-sign search. |
+| 37 | আযরের সাথে বিতর্ক | Promote 6:74 to principal for Abraham's challenge to his father; preserve the other already-listed references from outside this batch. |
+| 38 | নমরুদের সাথে বিতর্ক | Retain 2:258, but mark “Nimrod” as traditional external identification; the ruler is unnamed in the verse. |
+| 42 | চার পাখি | Retain 2:260 as principal. |
+| 43 | ইব্রাহিমকে পরীক্ষা ও ইমামত | Retain 2:124 as principal; remove 4:125, which praises Abraham's religion but does not narrate the test/appointment. |
+| 45 | মক্কার নিরাপত্তা দোয়া | Retain 2:126 as the prayer/dialogue scene; other parallels from outside Batch 01 remain to be reviewed in their batches. |
+| 47 | কাবা নির্মাণ | Retain 2:127 as principal; 2:125 and 2:128–129 as supporting context/supplication. |
+| 49 | কওমে লূত | Retain 7:80–84 as one connected narrative, with 7:80–81 warning and 7:82–84 response/rescue/punishment. |
+| 51 | আসহাবুল আইকাহ | Retain 7:85–93 but correct the heading to “মাদইয়ান ও শুয়াইব”; 7:85 names Madyan, not al-Aykah. Do not assert the two labels are identical without an external source. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ | Remove all Batch 01 references from the event chronology. This is a thematic/retrospective collection, not one bounded event. |
+| 64 | ইয়াকুবের অসিয়ত | Retain 2:133 as principal and 2:132 as context; remove 3:93, which concerns Israel/Jacob's dietary restriction, not his deathbed testament. |
+| 66 | মুসার জন্ম | Remove 2:49; it describes Pharaoh's oppression of the Israelites, not Moses' birth. |
+| 71 | ফেরাউনের দরবারে | Retain 7:103–112 for the first confrontation/signs. Split 10:75–78 as parallel opening confrontation context; move 10:79–82 to the magician-contest heading (event 74). |
+| 74 | জাদুকরদের প্রতিযোগিতা | Retain 7:113–126 as principal and 10:79–82 as supporting parallel. |
+| 75 | জাদুকরদের শাস্তির হুমকি | Correct the title: 7:127–129 concern Pharaoh's subsequent threat/oppression and Moses' reassurance, not a threat specifically to the magicians. Remove 10:83–86; these verses concern the believing group and their prayer, not the magicians' punishment. |
+| 77 | মিশরে ৯ নিদর্শন | Retain 7:130–135; remove 10:87, which is a divine instruction about the believers' houses/prayer, not a plague. |
+| 78 | লোহিত সাগর দ্বিখণ্ডিত | Retain 2:50 as principal for the sea-crossing/rescue; keep only a carefully labelled cross-reference to 10:90 for the crossing context. Do not use 7:136 as the crossing verse; it states the drowning. |
+| 79 | ফেরাউনের ডুবে মরা | Promote 10:90–92 to principal; keep 7:136–137 as supporting drowning/aftermath. |
+| 80 | মুসার বদদোয়া | Retain 10:88 as principal and 10:89 as the divine response. |
+| 81 | মূর্তি চাওয়া | Retain 7:138–140; remove 7:141, which is a retrospective reminder of oppression/deliverance. |
+| 82 | তূরে ৪০ দিন | Retain 2:51 and 7:142–145 with distinct roles: appointment/Aaron's deputy (7:142), mountain-shattering scene (7:143), divine address/tablets (7:144–145). Remove 2:92 and 7:146–147, which belong to other contexts/general warning. |
+| 83 | ৭০ নেতার পুনর্জীবন | Correct the scope. Keep 2:55–56 as the demand to see Allah and thunderbolt/revival scene; 4:153 may remain a retrospective parallel with a caveat. Remove 7:155–156 from this heading: it is a separate episode involving seventy selected representatives seized by an earthquake, and the text does not explicitly say they were revived. Create a separate heading for 7:155–156. |
+| 84 | বাছুর পূজা | Retain 7:148–154 and 2:54, 2:52 with main/supporting roles; add 7:153 if absent. Do not include unrelated Mount or general covenant verses. |
+| 85 | তূর পাহাড় ঝুলানো | Retain 7:171 as principal and 2:63, 2:93, 4:154 as direct/supporting parallels. Remove 2:83–86, 4:155–156, and 5:7; these are covenant/retrospective statements, not direct mountain-raising verses. |
+| 86 | মান্না সালোয়া | Retain 2:57 as principal and 7:160 as a parallel provision reference; remove 2:61, which is the people's complaint. |
+| 87 | পাথরে লাঠি ১২ ঝর্ণা | Retain 2:60 as principal and add 7:160 as a supporting parallel, which explicitly mentions the twelve springs. |
+| 88 | গাভী জবাই | Retain 2:67–73 as principal narrative. |
+| 89 | তীহ ৪০ বছর | Retain 5:20–26 as principal; remove 5:12–14, which concern the earlier covenant with the Children of Israel. |
+| 90 | আসহাবুস সাবত | Retain 7:163–166 as principal and 2:65–66 as supporting parallel; remove 5:60, a general polemical statement. |
+| 91 | হিত্তাহ বলার নির্দেশ অমান্য | Retain 2:58–59 as principal and 7:161–162 as supporting parallel. |
+| 92 | বালাম বিন বাউরা | Remove 7:175–177 from historical-event totals and move to the separate parable register. The named identity is not in the Qur'anic text. |
+| 94 | বনি ইসরাইলের দুইবার বিপর্যয় | Remove 7:167–168 from a specific historical event; these are broad dispersion/prophecy statements. |
+| 96 | গৃহত্যাগীদের পুনর্জীবন | Retain 2:243 as principal. |
+| 97 | তাবুত ফেরত পাওয়া | Retain 2:248 as principal. |
+| 98 | তালুত জালুত | Retain 2:246–250 as the connected Talut/Jalut narrative. |
+| 99 | দাউদ কর্তৃক জালুত বধ | Retain 2:251 as principal; remove 2:252, which is a transition/general prophetic statement. |
+| 107 | হারুত মারুত | Retain 2:102 only with an explicit note that the Harut-Marut narrative and its interpretation have tafsir disagreements; do not overstate details absent from the verse. |
+| 117 | উপমায় বর্ণিত ঘটনা | Remove all parable references (including 2:17–20, 2:264–266, 3:117, 10:24, 2:171) from historical-event totals; move them to a separate parable register. |
+| 126 | ইউনুসের কওমের তাওবা | Retain 10:98 as principal; the town's name is not stated in the verse. |
+| 127 | উযাইরের ১০০ বছর | Retain 2:259 but rename neutrally as “এক ব্যক্তির ১০০ বছর পর পুনরুজ্জীবন”; “Uzayr” is an external traditional identification, not Qur'anic wording. |
+| 128 | জাকারিয়া মিহরাব | Retain 3:37 but rename “মারইয়ামের অভিভাবকত্ব ও মিহরাবে রিযিক”; the verse is not simply a separate “Zakariya's mihrab” event. |
+| 129 | ইয়াহইয়ার জন্ম | Rename “যাকারিয়ার দোয়া ও ইয়াহইয়ার সুসংবাদ”; 3:38–41 are prayer, annunciation, and sign, not the actual birth. |
+| 130 | মারিয়ামের জন্ম | Retain 3:35–36 as principal; 3:33–34 may remain only as clearly labelled lineage/selection context, not as the birth action. |
+| 131 | কলম নিক্ষেপ | Retain 3:44 as principal for the lots/guardianship selection. |
+| 132 | মারিয়ামের গর্ভধারণ | Retain 3:45–47 for the annunciation/conception dialogue; remove 3:42–43 (selection/worship) and 3:48 (subsequent teaching). |
+| 134 | দোলনায় কথা বলা | Remove 3:46; it predicts cradle speech, while the actual speech is narrated in 19:29–33. |
+| 135 | ঈসার মোজেজা | Retain 3:49 as principal and 3:50–51 as mission/context; remove 5:110 (future judgment address recounting past signs) and 2:253 (general prophetic distinction). Keep disciples' response 3:52–53 separate from the miracle list. |
+| 136 | আসমানি দস্তরখান | Retain 5:112–115 as principal request/supplication/answer and 5:111 as supporting opening response. |
+| 137 | ঈসাকে তুলে নেওয়া | Retain 3:54–55 as principal and 4:157–158 as direct parallel; remove 4:159 and 3:56–58 from the raising action. |
+| 138 | আহমদের সুসংবাদ | Move 7:157–158 to a prophetic-description/theme register; these verses do not narrate a bounded event. |
+| 139 | আল্লাহ-ঈসা সংলাপ | Retain 5:116–119 as the future judgment dialogue; remove 4:172–173, which are doctrinal statements, not a dialogue scene. |
+| 145 | প্রথম ওহী | Remove 2:185; it concerns Ramadan/fasting and is not the first revelation scene. |
+| 149 | কাফেরদের শিস তালি | Move 8:35 to a thematic description register; it describes pagan worship practice, not a single dated event. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 01 references from the event chronology. This is a thematic collection, not one event. |
+| 153 | হত্যা ষড়যন্ত্র নস্যাৎ | Retain 8:30 as principal for the specific plot against the Prophet. |
+| 154 | সওর গুহা | Retain 9:40 as principal; “Thawr” is external sirah identification, not named in the verse. |
+| 155 | মক্কা ছাড়ার দোয়া | Remove 3:195, 4:75, 8:26, and 4:100 as direct evidence for the Prophet's departure; they are general statements/context. 9:40 is the direct cave/Hijrah scene and remains under event 154. |
+| 156 | কিবলা পরিবর্তন | Promote 2:144 to principal; 2:142–143, 2:145–147, and 2:149–150 are context/support. Remove 2:148 as a general principle. |
+| 157 | আউস-খাজরাজের শত্রুতা দূর ও ভ্রাতৃত্ব | Retain 3:103 with a note that Aws/Khazraj is an external historical identification; remove 8:61–64, which are general peace/support instructions, not the reconciliation scene. |
+| 158 | যুদ্ধের অনুমতি | Remove all Batch 01 legal references (2:190–194, 2:216, 2:218, 4:71, 4:74, 4:76, 4:84) from the event chronology; they are general rules/context, not a named battle. |
+| 159 | বদর যুদ্ধ | Retain 8:5–19, 8:41–49, 8:67–71, 3:13, and 3:123 with role labels: encounter/battle, aid, battlefield context, and prisoners/aftermath. Remove 3:11–12 (generic Pharaoh comparison) and 8:59 (general warning). 8:1 may remain only as spoils-dispute context. |
+| 160 | ওহুদ যুদ্ধ | Keep 3:121–122 and 3:152–154 as the clearest Uhud scene references; 3:155 and 3:165–168 are supporting aftermath. Remove broad exhortation/doctrine passages (3:139–151, 3:156–164, 3:169–171, 3:175–179). Reassign 3:123 to Badr; do not include 3:124–127 as direct Uhud action without a clear contextual source. |
+| 161 | হামরাউল আসাদ | Retain 3:172–174 as principal; remove 5:11 and 4:104, which do not identify Hamra al-Asad. |
+| 162 | বনু নাদির কুরাইজা | Remove 8:55–58 from this named event; they are general treaty-breaking/response material and do not identify either group by name. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove all Batch 01 references from the event chronology. This is thematic, not one bounded episode. |
+| 165 | মুবাহালা | Retain 3:61 as principal and 3:60 as the immediate challenge/context. |
+| 171 | তু'মার খেয়ানত ও বিশ্বাসঘাতকের পক্ষে বিতর্ক | Retain 4:105–107 as principal; 4:108–113 as supporting continuation. Add 4:110–111 if absent. “Tu'ma” is a traditional external sabab identification and must be labelled/cited. |
+| 173 | তামীম দারী ও আদীর ওসিয়ত-ঘটনা | Remove 5:106–108 from historical-event totals; these verses prescribe a witness/oath procedure and do not narrate the named incident. |
+| 179 | মসজিদে দিরার | Retain 9:107–110 as principal. |
+| 180 | হুনাইন | Retain 9:25–26 as principal and 9:27 as aftermath. |
+| 181 | তাবুক | Retain Tabuk-context references 9:38–49, 9:81–96, 9:117, 9:120–121 with sublabels for mobilization, excuses, hardship, and return. Remove 9:122 as a general instruction. Do not treat all these verses as battlefield action. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূলের ঘটনা | Remove the Batch 01 legal/question references from the event chronology (including 4:127, 5:101–102, 2:187, 2:189, 2:215, 2:217, 2:219–220, 2:222, 4:176, 5:4); they are rulings or unsourced occasion-context, not bounded events. Move 8:41 to Badr context. |
+| 183 | মুমিনদের দোয়া ও উক্তি | Remove all Batch 01 references from the event chronology. This is a thematic/liturgical collection. |
+| 184 | বারাআত ঘোষণা | Retain 9:1–6 as principal; remove 9:28, which is a subsequent legal instruction, not part of the public proclamation itself. |
+| 185 | তিন সাহাবী | Retain 9:118 as principal for the three whose case was deferred; the names are not in the Qur'anic wording and need external source note. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ | Remove all Batch 01 references from the event chronology. This is a thematic collection, not a single event. Move 4:60–65 to a new neutral “dispute over judgment” event only if the anonymous-scene caveat is preserved. |
+| 193 | বিদায় হজ্জ | Retain 5:3 only as a contextual historical proclamation associated with the Farewell Pilgrimage; explicitly state that the verse itself is a mixed legal proclamation and does not narrate the Hajj journey. |
+| 199 | রূহ ছিনিয়ে নেওয়া | Retain 4:97 as principal and 4:98–99 as supporting. Keep 6:93, 7:37, and 8:50–51 only as clearly labelled general angel/death parallels; remove 4:18, 8:52, and 8:54. |
+| 214 | হাশরের ময়দান ও হিসাব-নিকাশের সংলাপ ও দৃশ্য | Retain direct future scenes: 3:106–107, 4:41–42, 5:109, 6:22–24, 6:94, 7:6–9, 10:28–30, and 10:45–46. Add 2:210 (angels' arrival in a judgment scene). Remove general doctrine/warnings such as 6:31, 2:254, 2:275, 2:281, 2:284, 3:25, 3:30, 3:180, 3:185, 6:15–16, and 10:47–49. Keep the distinct punishment dialogue 10:50–54 under the Hell-scene register, not as the gathering scene. |
+| 217 | আসহাবুল আরাফ | Retain 7:44–51 as the A'raf scene. |
+| 218 | জাহান্নামের জ্বালানি | Remove 2:24, 3:10, 4:10, and 4:30 from event chronology; they are general warnings, not a staged event. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain 2:166–167, 6:27–30, 6:128–130, and 7:38–42 as distinct future scenes; add 10:50–54 as a separate punishment/regret scene or a clearly labelled subscene. Remove generic punishment promises (4:56, 4:14, 4:93, 4:121, 4:169, 5:10, 5:36–37, 5:86, 3:196–197, 2:161–162, 2:165, 10:25–27). |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Remove general Paradise descriptions (2:25, 3:15, 3:198, 4:13, 4:57, 4:122, 4:124). Keep only actual future dialogue/scene verses under the appropriate Paradise-scene heading. |
+| 231 | জান্নাতিদের শেষ ডাক | Retain 10:10 as principal and 7:43 as supporting parallel. |
+
+### Additional Batch 01 event entries required before final list generation
+
+These are not safely represented by the current heading structure and need a new heading or a clearly separated sub-event. Preserve their verse roles and caveats:
+
+- **4:60–65 — anonymous dispute over judgment:** principal 4:60–63 and 4:65; 4:64 is general/conditional context. Move out of the broad hypocrite theme only if the anonymous-participant caveat is explicit.
+- **5:11 — attempted harm against believers:** 5:11 principal; group and occasion unnamed in the verse.
+- **5:12 — covenant with the Children of Israel and twelve leaders:** 5:12 principal; 5:13 is retrospective breach context.
+- **5:82–85 — group of Christians hears the revelation and weeps:** 5:82–84 principal response, 5:85 reward. Any delegation name is external identification.
+- **7:155–156 — seventy representatives seized by earthquake and Moses' supplication:** 7:155 principal, 7:156 supporting; do not call it resurrection.
+- **4:164 — Allah spoke directly to Moses:** narrowly scoped retrospective event reference only if the project includes such summary references; do not classify all of 4:163–164 as a single episode.
+- **10:50–54 — future punishment and regret scene:** keep in the eschatological register, distinct from the general gathering scene.
+- **5:3 — perfection-of-religion proclamation:** if retained as an event-context entry, label the Farewell Pilgrimage association as contextual/traditional and isolate the proclamation clause.
+
+**Reconciliation status:** this is the exact Batch 01 correction ledger. It is not yet the applied source edit. The original minified index and generated lists remain unchanged pending final review of the cross-batch event headings and preservation of all references from Surahs 11–114.
