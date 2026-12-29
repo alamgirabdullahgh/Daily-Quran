@@ -29,3 +29,30 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 4. **Natural signs:** 41:9–12 and 41:37–39 are general creation signs, not individual events.
 
 **Surah 41 status:** all 54 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 42–50 are reviewed.
+
+
+## Surah 42 — complete verse-by-verse disposition (53/53 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 42:1–12 | Non-event | Revelation, divine sovereignty, and creation/provision; no bounded episode. |
+| 42:13–15 | Non-event | General instruction to uphold religion and avoid division; no specific covenant ceremony is narrated. |
+| 42:16–19 | Non-event | General disputation, divine response, and provision. |
+| 42:20 | Eschatological promise, not a bounded scene | Whoever seeks the harvest of the Hereafter receives increase; this is a general promise, not a narrated harvest event. |
+| 42:21 | Non-event | General warning about those who invent religious practices without divine permission. |
+| 42:22 | Eschatological scene/reference — wrongdoers fear the consequences of their deeds while believers are in Gardens | Future fear and reward are described; keep in the future register. |
+| 42:23–26 | Non-event | General glad tidings, reward, repentance, and response to prayer. |
+| 42:27–35 | Non-event | Provision, rain, ships, storms, and human response as general signs; not one specific storm or rescue. |
+| 42:36–43 | Non-event | General moral instruction, forgiveness, patience, and retaliation principles. |
+| 42:44–45 | Eschatological scene — wrongdoers see the punishment and seek a way back | Future punishment and regret; 42:45 depicts them exposed to the Fire and humiliated. |
+| 42:46–48 | Non-event / warning | General statement that no protector can help those whom Allah leaves astray, and instruction to convey the message. |
+| 42:49–50 | Non-event | General divine sovereignty over children, male/female birth, and barrenness; not a named birth event. |
+| 42:51–53 | Non-event | General modes of divine communication and revelation; not one specific revelation episode. |
+
+### Surah 42 main/supporting verse decisions
+
+1. **Future judgment:** 42:22 and 42:44–45 are future scenes/references; keep them out of historical chronology.
+2. **Natural signs:** 42:27–35 are general rain/ship/creation signs, not specific events.
+3. **Revelation modes:** 42:51–53 are doctrinal description, not a particular Gabriel visit or first-revelation scene.
+
+**Surah 42 status:** all 53 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 43–50 are reviewed.
