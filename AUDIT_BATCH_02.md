@@ -379,3 +379,51 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 6. **Future scenes:** 19:66–72, 19:80–82, 19:85–87, 19:88–92, and 19:93–95 are eschatological; keep distinct from historical events.
 
 **Surah 19 status:** all 98 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 20 is reviewed.
+
+
+## Surah 20 — complete verse-by-verse disposition (135/135 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 20:1–8 | Non-event | Opening, revelation purpose, and divine attributes. |
+| 20:9–16 | Event — Moses sees the fire and is called at the sacred valley | Moses leaves his family, approaches the fire, hears the divine call, is told to remove his sandals, receives the commission and worship instruction, and is warned about the Hour. 20:10–14 are the principal call scene; 20:15–16 are the future warning/context. |
+| 20:17–23 | Event — Moses' staff and hand signs | The staff becomes a moving serpent and his hand emerges bright without disease. Keep as one sign-demonstration sequence. |
+| 20:24–36 | Event — Moses asks for help and Aaron is appointed | Moses is commanded to go to Pharaoh, supplicates for ease and eloquence, asks for Aaron as helper, and receives the answer. |
+| 20:37–41 | Event — Moses' infancy, rescue, return to his mother, and early life | Retrospective divine address recounting the mother's instruction, the basket in the river, Pharaoh's household taking Moses, his sister's intervention, return to his mother, the killing of a man, and his years in Madyan. Keep as one biographical sequence; do not invent details beyond the text. |
+| 20:42–48 | Event — Moses and Aaron are sent to Pharaoh | Divine instruction to both brothers, their concern about Pharaoh's violence, reassurance from Allah, and the demand to release the Israelites. |
+| 20:49–56 | Event — Moses debates Pharaoh about God and earlier peoples | Pharaoh questions Moses, Moses describes the Lord, Pharaoh asks about earlier generations, and Moses answers; creation signs are then described. 20:49–52 are the dialogue; 20:53–56 are general creation/revelation context and Pharaoh's rejection. |
+| 20:57–69 | Event — Pharaoh arranges a contest with the magicians | Pharaoh accuses Moses of magic, a date/place is agreed, the magicians assemble, Moses warns them, and the contest begins. |
+| 20:70–76 | Event — magicians believe and Pharaoh threatens them | The magicians prostrate and believe; Pharaoh threatens mutilation/crucifixion; they refuse to recant and affirm faith. 20:70–73 are the conversion/response; 20:74–76 are the future recompense warning within their speech. |
+| 20:77–79 | Event — Exodus through the sea and Pharaoh's drowning | Moses is instructed to take the Israelites by night through a dry path in the sea; Pharaoh pursues and is drowned. Keep crossing and drowning as one connected rescue event with separate phases. |
+| 20:80–82 | Event-context — Israelites at the Mount and provision of manna/quails | The Israelites are reminded of rescue, the appointment at the Mount, and provision of manna/quails; 20:80–81 are the historical reminder and warning, 20:82 the repentance principle. |
+| 20:83–85 | Event — Moses arrives ahead of his people and the Samiri misleads them | Moses is asked why he came ahead; he answers; Allah informs him that his people have been tested and Samiri has misled them. |
+| 20:86–91 | Event — calf made and worshipped; Aaron admonishes the people | Moses returns angry, confronts the Israelites and Aaron, and the people explain their actions. Keep as one connected calf episode. |
+| 20:92–94 | Event — Moses questions Aaron about the calf episode | Moses confronts Aaron; Aaron explains that he feared division and did not want to appear to have disobeyed. |
+| 20:95–98 | Event — Moses confronts Samiri and destroys the calf | Samiri explains his action, Moses pronounces his punishment, and the calf is burned and scattered. Keep as the concluding phase of the same calf episode. |
+| 20:99–101 | Non-event | General statement about previous accounts and the burden of those who turn away; no new episode. |
+| 20:102–112 | Eschatological scene — trumpet, gathering, mountains removed, and intercession | Future trumpet blast, sinners gathered, mountains pulverized, people following the caller, restricted intercession, and faces humbled before the Ever-Living. Keep in the future-judgment register. |
+| 20:113–114 | Non-event | Qur'an revealed in Arabic and instruction not to hasten recitation. |
+| 20:115 | Event-linked introduction — Adam forgets the command | Direct retrospective statement that Adam was given a command but forgot and lacked resolve. Keep as an introductory reference to the Adam episode. |
+| 20:116 | Event — angels prostrate and Iblis refuses | Direct prostration command and refusal. |
+| 20:117–119 | Event — Adam and spouse warned about Iblis and Garden provisions | Divine warning that Iblis is their enemy and description of the Garden's provision; part of the Garden narrative. |
+| 20:120–121 | Event — Iblis tempts Adam, both eat, and their nakedness is exposed | Direct temptation and eating; Adam's lapse is stated. |
+| 20:122–123 | Event — Adam is chosen, forgiven, and sent down | Divine turning toward Adam and the command for both to descend; keep as the closing phase. |
+| 20:124–127 | Eschatological scene — those who turn away from remembrance are raised blind and punished | Future resurrection, questioning, and punishment. Keep in the future register. |
+| 20:128–129 | Non-event / retrospective general warning | Earlier destroyed communities and appointed terms are mentioned collectively; no named episode. |
+| 20:130–132 | Non-event | Patience, prayer, family instruction, and provision. |
+| 20:133–135 | Non-event / general sign challenge | Demand for a sign and reference to earlier scriptures; no fulfilled miracle or bounded event is narrated. |
+
+### Surah 20 main/supporting verse decisions
+
+1. **Moses' call and signs:** 20:9–16 is the call at the sacred valley; 20:17–23 is the staff/hand sign demonstration. Keep distinct but linked.
+2. **Moses' commission:** 20:24–36 is the prayer for help and Aaron's appointment; 20:42–48 is the actual mission to Pharaoh.
+3. **Moses' infancy:** 20:37–41 is a retrospective but specific narrative. Keep it as one biographical event and distinguish it from the later call at the Mount.
+4. **Magicians:** 20:57–69 is the contest; 20:70–76 is the magicians' belief and Pharaoh's threat. Keep as connected phases.
+5. **Exodus:** 20:77–79 is the sea crossing and drowning; do not merge with the earlier contest.
+6. **Calf/Samiri:** 20:83–98 is one connected episode: Samiri's misguidance, calf worship, Moses/Aaron confrontation, Samiri's punishment, and destruction of the calf.
+7. **Adam:** 20:115–123 is the Adam episode's command, temptation, lapse, forgiveness, and descent; 20:116 is the Iblis refusal reference.
+8. **Future judgment:** 20:102–112 and 20:124–127 are separate eschatological scenes, not historical events.
+
+**Surah 20 status:** all 135 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 02 (Surahs 11–20; 1,010 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
