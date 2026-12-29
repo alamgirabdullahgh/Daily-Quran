@@ -195,3 +195,42 @@ Apply these corrections only to references from Surahs 91–100; preserve refere
 - **97:1–5 — Qur'an's descent on Laylat al-Qadr and angelic descent:** do not automatically conflate with the first revelation.
 
 **Reconciliation status:** this is the Batch 10 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 114-verse partition remain to be generated and validated.
+
+
+## Batch 10 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_10_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_10_EVENTS_CHATGPT.md) — historical/biographical event references and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের/সহায়ক আয়াত.
+- [BATCH_10_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_10_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_10_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_10_PARABLES_CHATGPT.md) — separate parable register; no standalone parable entries were assigned in this batch.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 91 | 15 | 5 | 10 | 15 |
+| 92 | 21 | 0 | 21 | 21 |
+| 93 | 11 | 3 | 8 | 11 |
+| 94 | 8 | 0 | 8 | 8 |
+| 95 | 8 | 0 | 8 | 8 |
+| 96 | 19 | 11 | 8 | 19 |
+| 97 | 5 | 5 | 0 | 5 |
+| 98 | 8 | 0 | 8 | 8 |
+| 99 | 8 | 8 | 0 | 8 |
+| 100 | 11 | 3 | 8 | 11 |
+| **Total** | **114** | **35** | **79** | **114** |
+
+### Validation results
+
+- Event references: 35 lines / 35 unique references; no duplicate event references.
+- Non-event references: 79 lines / 79 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 91–100: 0.
+- Out-of-range references: 0.
+- Explicit parable register: 0 standalone entries; analogical wording remains in the non-event complement.
+- Coverage equation: 35 + 79 = 114.
+
+**Count correction:** the initial first-pass note said 156 verses. Recalculation from canonical surah lengths gives **114**; the final files and validation use 114.
+
+**Batch 10 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 101–114 have been audited. The source-index correction ledger remains the guide for later global integration.
