@@ -328,3 +328,40 @@ Apply these corrections only to references from Surahs 41–50; preserve referen
 - **50:19–44 — death agony, trumpet, judgment, Hell, and Paradise:** split into separate future scenes rather than one “soul extraction” event.
 
 **Reconciliation status:** this is the Batch 05 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 416-verse partition remain to be generated and validated.
+
+
+## Batch 05 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_05_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_05_EVENTS_CHATGPT.md) — historical/terrestrial events and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_05_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_05_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_05_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_05_PARABLES_CHATGPT.md) — parables/analogies separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 41 | 54 | 17 | 37 | 54 |
+| 42 | 53 | 3 | 50 | 53 |
+| 43 | 89 | 26 | 63 | 89 |
+| 44 | 59 | 43 | 16 | 59 |
+| 45 | 37 | 9 | 28 | 37 |
+| 46 | 35 | 14 | 21 | 35 |
+| 47 | 38 | 3 | 35 | 38 |
+| 48 | 29 | 12 | 17 | 29 |
+| 49 | 18 | 2 | 16 | 18 |
+| 50 | 45 | 21 | 24 | 45 |
+| **Total** | **457** | **150** | **307** | **457** |
+
+### Validation results
+
+- Event references: 150 lines / 150 unique references; no duplicate event references.
+- Non-event references: 307 lines / 307 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 41–50: 0.
+- Out-of-range references: 0.
+- Parable/analogy register: 2 references; all are correctly included in the non-event complement.
+- Coverage equation: 150 + 307 = 457.
+
+**Batch 05 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 51–114 have been audited. The source-index correction ledger remains the guide for later global integration.
