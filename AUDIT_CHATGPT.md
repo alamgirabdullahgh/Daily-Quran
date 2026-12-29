@@ -228,3 +228,23 @@
 | 39 | 75 | 17 | 58 | 75 |
 | 40 | 85 | 49 | 36 | 85 |
 - Next: begin Batch 05 (Surahs 41–50) with the same full verse-by-verse method.
+
+
+### 2026-12-29 — Batch 05 finalized as independent batch lists
+- Completed full verse-by-verse review of Surahs 41–50 (457 verses).
+- Generated BATCH_05_EVENTS_CHATGPT.md, BATCH_05_NON_EVENTS_CHATGPT.md, and BATCH_05_PARABLES_CHATGPT.md.
+- Mechanical validation: 457 canonical verses; 150 unique event verses; 307 unique non-event verses; zero overlap; zero missing; zero out-of-range; zero duplicate event refs.
+- The 2 parable/analogy references are all included in the non-event complement.
+- **Batch 05 (Surahs 41–50) COMPLETE.** Original repository-wide 231-heading index remains unchanged; batch-specific lists and exact source-index reconciliation ledger are saved.
+- Per-surah counts:
+| 41 | 54 | 17 | 37 | 54 |
+| 42 | 53 | 3 | 50 | 53 |
+| 43 | 89 | 26 | 63 | 89 |
+| 44 | 59 | 43 | 16 | 59 |
+| 45 | 37 | 9 | 28 | 37 |
+| 46 | 35 | 14 | 21 | 35 |
+| 47 | 38 | 3 | 35 | 38 |
+| 48 | 29 | 12 | 17 | 29 |
+| 49 | 18 | 2 | 16 | 18 |
+| 50 | 45 | 21 | 24 | 45 |
+- Next: begin Batch 06 (Surahs 51–60) with the same full verse-by-verse method.
