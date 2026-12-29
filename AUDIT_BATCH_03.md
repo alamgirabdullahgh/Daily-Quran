@@ -289,3 +289,42 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 6. **Future scenes:** 27:82–85 and 27:87–90 are eschatological; keep distinct from historical events.
 
 **Surah 27 status:** all 93 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 28–30 are reviewed.
+
+
+## Surah 28 — complete verse-by-verse disposition (88/88 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 28:1–2 | Non-event | Opening letters and clear verses. |
+| 28:3–6 | Event-context — Pharaoh's oppression and the promise that the oppressed Israelites will inherit the land | Historical introduction to Moses' story: Pharaoh divides the people, kills sons, spares women, and Allah promises to empower the oppressed. Keep as the opening context, not a separate rescue event. |
+| 28:7–13 | Event — Moses' mother receives instruction, places him in the river, and he is returned to her | A connected infancy narrative: revelation/instruction to the mother, basket in the river, Pharaoh's household finds him, Pharaoh's wife intervenes, sister follows, and Moses is returned to his mother. |
+| 28:14–21 | Event — Moses reaches maturity, kills an Egyptian, regrets it, and escapes | Moses receives wisdom, intervenes in a fight, unintentionally kills a man, seeks forgiveness, is warned of a plot, and leaves the city. Keep as one connected episode. |
+| 28:22–28 | Event — Moses reaches Madyan, helps two women, and agrees to work/marry | Moses reaches the well, waters the women's animals, is invited to their father, receives the marriage/work proposal, and agrees to the term. The father and daughters are unnamed in the Qur'anic wording. |
+| 28:29–35 | Event — Moses sees the fire, receives the call/signs, and asks for Aaron's help | Moses travels with his family, sees fire near the Mount, receives the divine call and signs, explains his fear, and asks for Aaron as helper; Allah reassures him. |
+| 28:36–42 | Event — Moses confronts Pharaoh; Pharaoh rejects the signs and is seized | Moses brings clear signs; Pharaoh and Haman reject them and boast; Allah seizes Pharaoh and his forces and casts them into the sea. Keep the confrontation and drowning as one connected episode with distinct phases. |
+| 28:43–46 | Non-event / revelation context | Moses' Book and the Prophet's lack of eyewitness presence are explained; not a new Moses scene. |
+| 28:47–50 | Non-event | General warning, revelation, and challenge to bring a better guide. |
+| 28:51–55 | Non-event | People who received earlier scripture and their response to the Qur'an are described generally; no named delegation or single gathering. |
+| 28:56–60 | Non-event | Guidance, security of the Sacred Mosque, and general destruction principles. |
+| 28:61–64 | Eschatological scene — promised reward contrasted with criminals and their alleged partners | Future presentation of those who receive good promise and those brought as criminals; partners are summoned and fail to respond. Keep in the future register. |
+| 28:65–67 | Eschatological scene — people questioned about their response and false gods fail | Future questioning, silence, repentance, and the failure of alleged partners. |
+| 28:68–75 | Non-event | Divine sovereignty, creation signs, night/day, and general testimony. |
+| 28:76–82 | Event — Qarun's wealth, arrogance, public display, and being swallowed by the earth | A connected narrative: Qarun's wealth and pride (28:76–78), public display and people's reactions (28:79–80), destruction with his house (28:81), and public lesson/realization (28:82). |
+| 28:83–84 | Non-event | General principle about the Hereafter and recompense. |
+| 28:85 | Event-linked prophecy — the Prophet will be returned to the place of return | Promise that the One who revealed the Qur'an will return the Prophet to a place of return. The traditional identification is Mecca; the verse itself does not name the city. Keep as a prophetic promise/context, not a narrated return scene. |
+| 28:86–88 | Non-event | Revelation, monotheism, and the permanence of Allah. |
+
+### Surah 28 main/supporting verse decisions
+
+1. **Moses' infancy:** 28:7–13 is one narrative; 28:7 is the mother's instruction, 28:8–9 the discovery/adoption, 28:10–12 the sister's role, and 28:13 the return to the mother.
+2. **Moses' early adulthood:** 28:14–21 is one episode covering the killing, repentance, and escape.
+3. **Madyan:** 28:22–28 is the well encounter and agreement; do not assign names to the women/father from the verse alone.
+4. **Mount call:** 28:29–35 is the call/signs and Aaron's appointment.
+5. **Pharaoh:** 28:36–42 is confrontation, rejection, and punishment; distinguish the opening oppression context in 28:3–6.
+6. **Qarun:** 28:76–82 is one connected episode; 28:81 is the destruction and 28:82 the aftermath.
+7. **Prophet's return:** 28:85 is a promise, not a completed scene; “Mecca” is contextual identification.
+8. **Future scenes:** 28:61–67 are eschatological and must not be merged into historical chronology.
+
+**Surah 28 status:** all 88 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 29–30 are reviewed.
