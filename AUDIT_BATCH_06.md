@@ -211,3 +211,26 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 3. **Future scenes:** 58:6 and 58:18 are resurrection/judgment scenes; 58:22 is a general Paradise promise.
 
 **Surah 58 status:** all 22 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 59–60 are reviewed.
+
+
+## Surah 59 — complete verse-by-verse disposition (24/24 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 59:1 | Non-event | General glorification of Allah by all creation. |
+| 59:2–5 | Event — Banu Nadir are expelled from their fortified homes and palm trees are cut | A specific historical episode: the group is expelled, assumes its forts will protect it, fear overtakes them, they demolish homes, and some palm trees are cut/left by divine permission. “Banu Nadir” is named in verse 6, while the opening verses describe the event; keep as one connected expulsion episode. |
+| 59:6–7 | Event-linked context — spoils of Banu Nadir and distribution of fay | The property is acquired without a mounted battle and the rule of distribution is stated. 59:7 also gives a general principle for public wealth; distinguish the historical fay context from the general rule. |
+| 59:8–10 | Non-event / historical community description | Describes the emigrants, Ansar, and later believers' attitudes; these are collective character descriptions and prayers, not one specific event. |
+| 59:11–14 | Event-linked context — hypocrites promise to support the expelled People of the Book but fail | A specific political alliance/promise is described in relation to the expulsion context; keep as supporting context to the Banu Nadir episode, not a separate battle. |
+| 59:15–17 | Parable / analogy — hypocrites compared to Satan who disowns a person after leading him to disbelief | Explicit illustrative comparison; keep in the parable register, not historical events. |
+| 59:18–20 | Non-event | General instruction to prepare for the Hereafter and contrast between Paradise and Hell. |
+| 59:21 | Parable — if the Qur'an were sent upon a mountain, it would humble and split from fear | Explicit hypothetical analogy, not an actual mountain event. |
+| 59:22–24 | Non-event | Divine names and attributes. |
+
+### Surah 59 main/supporting verse decisions
+
+1. **Banu Nadir:** 59:2–5 is the expulsion/fortification/palm-tree scene; 59:6–7 is the fay aftermath and distribution; 59:11–14 is the hypocrites' failed promise. Keep as linked phases, not duplicate independent expulsions.
+2. **Muhajirun/Ansar:** 59:8–10 are general descriptions and supplications, not a single historical gathering.
+3. **Parables:** 59:15–17 and 59:21 are analogies, not historical events.
+
+**Surah 59 status:** all 24 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 60 is reviewed.
