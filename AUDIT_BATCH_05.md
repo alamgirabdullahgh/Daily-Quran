@@ -136,3 +136,32 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 3. **Natural signs:** 45:4–6 and 45:12–13 are recurring signs, not individual weather/sea events.
 
 **Surah 45 status:** all 37 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 46–50 are reviewed.
+
+
+## Surah 46 — complete verse-by-verse disposition (35/35 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 46:1–4 | Non-event | Revelation, creation, and challenge to idol worship. |
+| 46:5–6 | Eschatological scene — alleged deities fail to answer and become enemies | Future gathering and disavowal of those who worshipped them. Keep in the future register. |
+| 46:7–12 | Non-event | General rejection of revelation, the witness from the Children of Israel, and Moses' Book as prior guidance. |
+| 46:13–14 | Non-event / Paradise promise | General promise for those who remain steadfast; no narrated entry scene. |
+| 46:15–16 | Non-event | General instruction to honour parents and a model supplication at maturity; no named individual is identified. |
+| 46:17–18 | Non-event / generic family dialogue | A disbelieving child argues with parents about resurrection, but the wording is a general type/example, not a named family incident. |
+| 46:19 | Non-event | General principle of degrees according to deeds. |
+| 46:20 | Eschatological scene — disbelievers brought before Hell and rebuked | Future punishment and dialogue; keep in the judgment register. |
+| 46:21–26 | Event — Hud warns 'Ad; they mistake the approaching punishment cloud for rain and are destroyed by the wind | A specific historical narrative: Hud warns his people, they challenge him, a cloud approaches, they mistake it for rain, and the destructive wind devastates them. Keep as a connected event. |
+| 46:27–28 | Non-event / retrospective summary | Nearby towns were destroyed and their false gods failed to help; no named town or separate episode. |
+| 46:29–32 | Event — a group of jinn listen to the Qur'an and return to warn their people | A group of jinn attend the recitation, listen quietly, return to their community, and call them to believe in the revealed Book. Keep as one connected scene. |
+| 46:33 | Non-event | General proof of resurrection from creation. |
+| 46:34 | Eschatological scene — disbelievers acknowledge the reality of Hell | Future presentation before Hell and admission that the warning was true. |
+| 46:35 | Non-event | General instruction to the Prophet to be patient like resolute messengers. |
+
+### Surah 46 main/supporting verse decisions
+
+1. **Hud/'Ad:** 46:21–26 is the direct warning, cloud, wind, and destruction narrative; do not merge it into a generic list of destroyed peoples.
+2. **Jinn listening:** 46:29–32 is a distinct Qur'an-listening and return-to-warn scene; compare with 72:1–2 only after that later surah is reviewed.
+3. **Parents/child dialogue:** 46:15–18 is general guidance/example, not a named family episode.
+4. **Future scenes:** 46:5–6, 46:20, and 46:34 are eschatological.
+
+**Surah 46 status:** all 35 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 47–50 are reviewed.
