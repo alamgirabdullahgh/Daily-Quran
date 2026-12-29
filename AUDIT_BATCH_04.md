@@ -91,3 +91,33 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 6. **Future Hell dialogue:** 33:66–68 is an eschatological scene, not a past event.
 
 **Surah 33 status:** all 73 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 34–40 are reviewed.
+
+
+## Surah 34 — complete verse-by-verse disposition (54/54 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 34:1–8 | Non-event | Divine knowledge, resurrection denial, and general warning. |
+| 34:9 | Non-event / hypothetical warning | The verse warns that Allah could cause the earth to swallow deniers or bring down fragments of the sky; no actual punishment is narrated. |
+| 34:10–11 | Event — David's glorification with mountains/birds and softened iron | Allah commands the mountains and birds to glorify with David and softens iron for him; David is instructed in armour-making. Keep as one concise event/benefit account. |
+| 34:12–14 | Event — Solomon's wind, copper, jinn labour, and death | Wind is subjected to Solomon, molten copper flows for him, jinn work under his command, and his death is revealed when the staff is eaten by a creature and he falls. 34:14 is the direct death-disclosure scene; keep as one connected Solomon episode. |
+| 34:15–19 | Event — people of Sheba's two gardens, flood, and dispersal | The people have two gardens and a secure land, turn away, suffer the flood that changes the gardens, reject the easy travel routes, and are dispersed. Keep as one connected historical narrative. |
+| 34:20–21 | Non-event / retrospective principle | Satan's assumption proves true for many, but he had no power except to expose who believes in the Hereafter; not a bounded episode. |
+| 34:22–23 | Eschatological scene — intercession and the removal of fear | Future intercession is permitted only by Allah; when fear is removed, the participants ask what their Lord said. Keep in the future register. |
+| 34:24–25 | Non-event | General dialogue about guidance and accountability. |
+| 34:26 | Eschatological reference, not a developed scene | Allah will gather and judge between people; keep as a future judgment statement, not a separate narrative. |
+| 34:27–30 | Non-event | General monotheism, prophetic mission, and warning about the promised Hour. |
+| 34:31–33 | Eschatological scene — weak followers and arrogant leaders dispute before Allah | Future gathering and dialogue about who prevented whom from believing; keep in the judgment register. |
+| 34:34–39 | Non-event / retrospective generalization | Wealthy deniers and earlier messengers' communities are described generally; no named episode. |
+| 34:40–42 | Eschatological scene — angels deny being worshipped | Future gathering where Allah questions the angels, who disavow the people's worship; the alleged partners cannot benefit one another. |
+| 34:43–50 | Non-event | General rejection of revelation, previous communities, and prophetic warning. |
+| 34:51–54 | Eschatological scene — deniers panic, try to flee, and seek faith too late | Future fear, capture, late profession of faith, and separation from what they desire. Keep in the future register. |
+
+### Surah 34 main/supporting verse decisions
+
+1. **David:** 34:10–11 is one concise account of glorification and armour-making; do not merge it with Solomon's miracles.
+2. **Solomon:** 34:12–14 is one connected account of wind, copper, jinn labour, and death disclosure.
+3. **Sheba:** 34:15–19 is the separate historical account of the people of Sheba's gardens and dispersal. Do not merge it with the Queen of Sheba's diplomatic narrative in 27:20–44.
+4. **Future scenes:** 34:22–23, 34:31–33, 34:40–42, and 34:51–54 are eschatological dialogues/scenes.
+
+**Surah 34 status:** all 54 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 35–40 are reviewed.
