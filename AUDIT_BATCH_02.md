@@ -573,3 +573,48 @@ Created three standalone files on the independent-review branch:
 - Coverage equation: 519 + 491 = 1,010.
 
 **Batch 02 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 21–114 have been audited. The source-index correction ledger remains the guide for a later global integration pass.
+
+
+## Surah 11 — full verse-by-verse semantic disposition (123 verses)
+
+Source checked: `data/quran-chunks/b/11.json` (123 Bengali verse entries). Reviewed the complete surah in canonical order, not only verses already present in the event index.
+
+### Event-related verses
+
+- **Creation of the heavens and earth:** 11:7. Keep as a creation-event reference, but do not treat the verse's final clause about resurrection-denial as a separate historical event.
+- **Nuh and the Flood:** 11:25–49. Narrative sequence: mission and warning (25–26), opposition and debate (27–35), revelation and ark construction (36–39), boarding and flood (40–41), son and waves (42–43), recession of water/landing and final decree (44), Nuh's request and answer (45–47), deliverance/blessing (48–49). The son's drowning and the ark's landing are distinct narrative beats within the same episode.
+- **Hud and 'Ad:** 11:50–60. Mission, rejection, warning, Hud's dissociation from the people, deliverance, and the punishment/destruction of 'Ad. Do not collapse 11:50–57 (dialogue/warning) into the actual outcome in 11:58–60.
+- **Salih and Thamud:** 11:61–68. Mission and sign/camel covenant (61–64), violation (65), rescue and punishment (66–68). The text identifies the event and people; avoid adding unsupported details about the camel beyond the passage.
+- **Ibrahim's guests and Lut's people:** 11:69–83. Ibrahim's guests and glad tidings (69–76), arrival at Lut's town and the people's approach (77–80), angelic disclosure/escape instruction (81), destruction (82–83). Keep the Ibrahim and Lut sub-scenes linked but distinguish their event roles.
+- **Shu'ayb and Madyan:** 11:84–95. Mission and commercial wrongdoing (84–90), threats/rejection (91–93), rescue of Shu'ayb and believers and the punishment (94–95).
+- **Musa, Pharaoh and his chiefs:** 11:96–99. Mission and Pharaoh's leadership (96–97); 11:98–99 describe Pharaoh's leading his people to the Fire and the curse in both worlds. These verses are a consequence/eschatological extension, not a separate account of a battle or drowning in this surah.
+- **Future gathering and final outcomes:** 11:103–108. The gathering and judgment (103–105), the wretched in Hell (106–107), and the blessed in Paradise (108). Preserve as future eschatological scenes, not historical events.
+
+### Non-event verses
+
+- **11:1–6:** Revelation, worship/repentance, return to Allah, and divine knowledge/provision; no narrated event.
+- **11:8–24:** delayed punishment as warning, human disposition, revelation challenge, and future accountability/contrast of the two groups. 11:18–23 contain judgment-related statements, but not a developed scene comparable to 11:103–108; classify as doctrinal warning unless the project's event rule explicitly includes every brief future court image.
+- **11:12–17:** prophetic/revelation argument and reference to Musa's earlier Book; not an event narrative.
+- **11:24:** parable/comparison of the two groups; non-event.
+- **11:32–35:** within Nuh's narrative dialogue; retain as supporting event verses, not independent events.
+- **11:59–60, 11:67–68, 11:94–95:** aftermath/punishment verses remain within their respective historical event clusters.
+- **11:89:** Shu'ayb cites the earlier peoples of Nuh, Hud, Salih and Lut as warnings; this is a retrospective allusion, not a new event.
+- **11:98–99:** consequences tied to Pharaoh; do not list as a second independent historical episode.
+- **11:100–102:** summary and general lesson about destroyed settlements and divine seizure; no newly narrated named event. Keep outside the event partition unless a separate “historical summary” category is explicitly defined.
+- **11:109–115:** doctrinal warning, reference to Musa's Book, general recompense, guidance and prayer instruction; no discrete event. 11:110 is not a retelling of the giving of the Torah.
+- **11:116–120:** general reflection on earlier communities and the purpose of prophetic narratives; no additional named event. 11:120 is a statement about why the accounts are told, not itself an event.
+- **11:121–123:** challenge, waiting, divine knowledge and trust; no narrated event.
+
+### Main/supporting-verse boundary notes
+
+- Main narrative anchors: 11:25–26 (Nuh's mission), 11:36–40 (ark command/building/boarding), 11:44 (flood's end/landing); 11:50–53 and 11:58–60 (Hud/'Ad); 11:61–64 and 11:66–68 (Salih/Thamud); 11:69–76 and 11:77–83 (Ibrahim/Lut); 11:84–90 and 11:94–95 (Shu'ayb/Madyan); 11:96–99 (Musa/Pharaoh); 11:103–108 (final gathering and outcomes).
+- Dialogue and warning verses inside each narrative should remain supporting verses where the event list distinguishes “মূল আয়াত” from “সমপর্যায়ের আয়াত”; do not promote every dialogue verse into a separate event.
+- 11:7 is a supporting creation reference alongside other creation passages; it is not part of Nuh's Flood narrative.
+- 11:89 and 11:100–102 are retrospective/general summaries, not additional event records.
+- No person/place identification beyond what the Qur'anic text states should be presented as explicit wording.
+
+### Disposition totals
+
+- Event-related: 80 references (11:7; 11:18–23 excluded from event disposition as warning/doctrine; 11:25–99; 11:103–108). Note: event count in this line reflects the selected clusters: 1 + 25 + 11 + 8 + 15 + 12 + 4 + 6 = 82? **Recount required before certifying.**
+- Non-event: all remaining verses.
+- This semantic review is saved as a working disposition; the numerical partition must be mechanically checked against the 123 canonical verse numbers before the batch is marked complete.
