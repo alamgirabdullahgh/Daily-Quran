@@ -1980,3 +1980,44 @@ Compared all current Surah 7 event headings and cited verses with the Bengali te
 10. Separate the people of A'raf scene (7:46–49) from the Paradise/Hell exchanges (7:44–45, 7:50–51).
 
 **Surah 7 status:** all current Surah 7 event-index references have received this first-pass reconciliation. A full verse-by-verse sweep of all 206 verses and exact output-list edits remain pending.
+
+
+## Surah 8 — first-pass event-index reconciliation
+
+Compared the current Surah 8 event headings and references with the Bengali text. Surah 8 is substantially about Badr, but some verses are legal rulings or general principles placed beside the battle narrative and must not be treated as independent occurrences.
+
+### Badr narrative and related scenes
+- **8:1 — question about spoils:** a legal/community question, not the opening action of Badr. Keep as context to the post-battle spoils dispute, not as a battle event verse.
+- **8:5–8 — believers' reluctance and the two promised groups:** direct Badr context. 8:5–6 describe the departure and dispute; 8:7–8 explain the divine purpose. Keep as one lead-up passage.
+- **8:9–14 — prayer for help, angelic support and battle:** 8:9 records the supplication and promise of angelic aid; 8:10–11 the reassurance and rain/sleep; 8:12–14 the angelic command and punishment. These are direct Badr passages, not separate unrelated battles.
+- **8:17 — throwing and killing attributed to Allah:** direct principal verse for the act of throwing dust/handful and divine aid. It does not mean human action did not occur; preserve the verse's theological framing.
+- **8:18–19 — outcome and challenge to disbelievers:** 8:18 is a general statement about nullifying enemy plans; 8:19 is an address/challenge. Supporting Badr context, not a second battle.
+- **8:42–44 — battlefield positions, dream and visual perception:** direct Badr setting. Keep as supporting narrative detail to the same battle; 8:42 is the location/meeting arrangement, 8:43 the dream, 8:44 the perception of troop numbers.
+- **8:47–49 — enemy departure, Satan's retreat and hypocrites' remarks:** 8:47–48 describe the opposing force and Satan's withdrawal at the encounter; 8:49 records the hypocrites/ill-hearted group's remark. Keep as Badr context, but do not call the Satan episode a separate historical battle.
+- **8:50–51 — angels taking the souls of disbelievers:** a death scene associated with punishment; it is not a general “souls being taken” event for all people. Keep as a battle/punishment context only if the heading states the verse's specific scope.
+- **8:52–54 — Pharaoh's people as comparison:** retrospective analogy and summary, not the Badr action itself.
+- **8:67–71 — prisoners and ransom:** post-Badr legal admonition and address to captives. 8:67 is the principal rebuke about taking captives before decisive victory; 8:68–71 give qualification, lawful spoils and address to captives. Keep as post-battle consequences, not the battlefield sequence.
+- **8:30 — plot to imprison, kill or expel the Messenger:** retain as a distinct Meccan plot scene. The verse gives three proposed actions; do not reduce it to “murder plot” alone without noting imprisonment and expulsion alternatives.
+- **8:26 — believers' former vulnerability and Allah's shelter/help:** retrospective reminder, not a specific “dua to leave Makkah.” The verse does not record a supplication; remove from a heading that says “prayer for leaving Makkah.”
+- **8:61–64 — peace, reliance and divine support:** general instructions and reassurance, not one specific treaty or battle event.
+- **8:55–60 — covenant-breakers and military preparedness:** general legal/policy instructions, not a named Banu Nadir/Qurayza event. Do not infer a particular tribe or expedition from these verses alone.
+- **8:31–39 — Meccan objections, mockery, spending and fighting instruction:** mostly thematic/argumentative and legal context; not one bounded incident.
+- **8:35 — whistling and clapping at the Kaaba:** description of a recurring practice, not necessarily a single event. If kept, label it as a practice/ritual description rather than a chronological occurrence.
+
+### Existing-heading corrections
+1. **“হত্যা ষড়যন্ত্র নস্যাৎ” (8:30):** retain, but title should reflect the three alternatives in the verse—imprison, kill, or expel. Do not claim the verse states only a murder plot.
+2. **“মক্কা ছাড়ার দোয়া” (8:26):** remove. 8:26 is a retrospective reminder of weakness, shelter, divine support and provision; it is not a prayer.
+3. **“আউস-খাজরাজের শত্রুতা দূর ও ভ্রাতৃত্ব” (8:61–64):** remove these verses from that heading. 8:61–64 concern peace, reliance and divine support, not the Aws–Khazraj reconciliation. The relevant reconciliation is described in other passages (notably 3:103), and even there the tribal names are not in the verse.
+4. **“বদর যুদ্ধ” (8:1, 5–14, 17–19, 42–44, 47–49, 59, 67–71):** retain the direct Badr narrative references, but distinguish lead-up, battlefield action, enemy/Satan context, and post-battle captives. 8:1, 8:18–19, 8:59 and 8:67–71 are not all equal principal battle-action verses.
+5. **“বনু নাদির কুরাইজা” (8:55–58):** remove. The verses give general descriptions and rules about covenant-breakers and treaty termination; they do not name Banu Nadir or Banu Qurayza.
+6. **“সাহাবীদের প্রশ্নোত্তর” (8:41):** 8:41 is the general one-fifth rule for spoils and mentions the Day of Criterion/two armies meeting. It is a legal ruling with Badr context, not a question-and-answer incident.
+7. **“রূহ ছিনিয়ে নেওয়া” (8:50–54):** narrow the entry. 8:50–51 depicts angels striking the disbelievers at death in the context of the battle/punishment; 8:52–54 shifts to Pharaoh's people as a historical comparison. Do not keep 8:52–54 as part of the same death scene.
+
+### Main/supporting placement
+- Badr's core scene should be grounded in 8:5–14, 8:17, and 8:42–44; 8:47–49 and 8:67–71 are contextual/post-battle passages.
+- The plot against the Messenger is 8:30 only; no parenthetical verse should be added merely because it concerns Meccan opposition.
+- The captive/ransom issue is post-battle legal admonition (8:67–71), not an independent battle.
+- 8:26 is a retrospective reminder and must not be labelled a supplication.
+- 8:55–60 and 8:61–64 are general instructions, not evidence for named tribal or reconciliation episodes.
+
+**Surah 8 status:** current event-index references have received a first-pass reconciliation. A complete verse-by-verse sweep of all 75 verses and exact source-list edits remain pending.
