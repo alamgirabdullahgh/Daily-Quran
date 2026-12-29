@@ -140,3 +140,26 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Natural signs:** 67:19–23 and 67:30 are recurring signs, not specific bird/water events.
 
 **Surah 67 status:** all 30 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 68–70 are reviewed.
+
+
+## Surah 68 — complete verse-by-verse disposition (52/52 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 68:1–16 | Non-event | Oath by the pen, defence of the Prophet's character, warnings about opponents, and general descriptions of a wealthy denier. |
+| 68:17–32 | Parable/narrative example — owners of a garden plan to harvest secretly, but the garden is destroyed | A connected illustrative story about withholding the poor's share, their discovery of the ruined garden, mutual blame, and repentance. Keep in a separate parable/example register rather than historical-event chronology; the people/place are unnamed. |
+| 68:33 | Eschatological warning, not a bounded scene | General statement that punishment in the Hereafter is greater than the worldly example. |
+| 68:34 | Eschatological promise, not a bounded scene | General promise of Gardens for the God-fearing. |
+| 68:35–41 | Non-event | General argument about whether believers and criminals are equal and challenge to produce proof/partners. |
+| 68:42–43 | Eschatological scene — the Day when people are called to prostrate but cannot | Future judgment scene with humiliation and inability to prostrate. |
+| 68:44–47 | Non-event / future warning | Gradual respite and challenge to opponents' supposed knowledge; not a completed scene. |
+| 68:48–50 | Event-linked reference — Yunus's distress, prayer, rescue from the shore, and renewed selection | The verses recall Yunus as a cautionary parallel. They do not narrate the full fish episode; use as supporting reference to the Yunus narrative elsewhere, not a separate event. |
+| 68:51–52 | Non-event | General description of opponents' hostile gaze and their accusation of madness; Qur'an as a universal reminder. |
+
+### Surah 68 main/supporting verse decisions
+
+1. **Garden owners:** 68:17–32 is a narrated moral example/parable; keep separate from the historical-event list unless reliable evidence establishes a specific historical referent.
+2. **Prostration on the Day:** 68:42–43 is an eschatological scene.
+3. **Yunus:** 68:48–50 is a retrospective supporting reference, not a new Jonah episode.
+
+**Surah 68 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 69–70 are reviewed.
