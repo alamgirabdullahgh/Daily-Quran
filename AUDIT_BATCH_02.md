@@ -293,3 +293,44 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 7. **Future scenes:** 17:13–14, 17:49–52, 17:71–72, and 17:97–98 belong in a separate eschatological register.
 
 **Surah 17 status:** all 111 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 18–20 are reviewed.
+
+
+## Surah 18 — complete verse-by-verse disposition (110/110 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 18:1–8 | Non-event | Revelation, warning, and general worldly-life test; no bounded scene. |
+| 18:9–26 | Event — Companions of the Cave | Connected narrative: youths seek refuge (18:9–10), sleep for years (18:11), awaken and debate their duration/send one for food (18:12–20), discovery and public dispute (18:21), speculation about their number (18:22), and duration/knowledge context (18:23–26). Keep as one event; do not treat disputed number as Qur'anic certainty. |
+| 18:27 | Non-event | General instruction to recite revelation. |
+| 18:28–31 | Non-event / general exhortation and reward | Command to remain with believers and general Paradise promise; not a specific historical scene. |
+| 18:32–44 | Parable — two garden owners | Explicitly introduced as an example. The rich man's boasting, his companion's warning, the garden's destruction, and regret are an illustrative parable, not a verified historical event. Keep in a separate parable register. |
+| 18:45–46 | Parable/analogy and general principle | Worldly life compared to vegetation and wealth/children contrasted with lasting good deeds; not a historical event. |
+| 18:47–49 | Eschatological scene — mountains removed, people gathered, records presented | Future gathering, presentation before Allah, and the record of deeds. Keep in the judgment register. |
+| 18:50–51 | Event — Iblis refuses to prostrate to Adam | Direct retrospective reference to the command and Iblis's refusal, including the statement that Iblis was of the jinn. Keep as supporting parallel to the Adam/Iblis narrative elsewhere, not a separate second refusal. |
+| 18:52–53 | Eschatological scene — alleged partners summoned and Fire shown | Future summons, failure of false gods to respond, and the criminals seeing the Fire. Keep in the future register. |
+| 18:54–59 | Non-event | General human argumentativeness, signs, and warning about destroyed towns; no named episode. |
+| 18:60–64 | Event — Moses and his young companion travel to the meeting of the two seas | The journey, forgotten fish, and recognition of the missed sign. Keep as the opening phase of the Moses/servant narrative. |
+| 18:65–70 | Event — Moses meets the servant of special knowledge and asks to follow him | Meeting, request to learn, warning about patience, and Moses' promise. The servant is unnamed in the Qur'anic wording; “Khidr” is traditional identification. |
+| 18:71–73 | Event — boat is damaged and Moses objects | First test and objection, followed by the servant's reminder and Moses' apology. |
+| 18:74–76 | Event — the boy is killed and Moses objects | Second test and objection; keep as a distinct phase in the same journey. |
+| 18:77–82 | Event — wall repaired and explanations given | Third test and explanation of the boat, boy, and wall. Keep 18:77 as the final action and 18:78–82 as the explanation/closing phase. |
+| 18:83–88 | Event — Dhul-Qarnayn travels west and judges a people | Question about Dhul-Qarnayn, his empowerment, western journey, and choice to punish or treat kindly. Keep as first phase. |
+| 18:89–91 | Event — Dhul-Qarnayn travels east | Second journey and encounter with a people lacking shelter from the sun. |
+| 18:92–98 | Event — Dhul-Qarnayn reaches the two barriers and builds the barrier against Gog and Magog | He meets a people who ask for protection, constructs a barrier with iron and molten copper, and declares it a mercy from Allah that will eventually be levelled. Keep as one connected construction episode. |
+| 18:99–102 | Eschatological scene — Gog and Magog released, trumpet, gathering, and Hell | Future release/overflow, trumpet, gathering, and the presentation of Hell. Keep in the future-judgment register; 18:98 is the historical barrier construction, while 18:99 onward is future. |
+| 18:103–106 | Non-event | General warning about those whose deeds are lost and the consequences of disbelief. |
+| 18:107–108 | Eschatological scene — believers welcomed into Firdaus | Future Paradise entry and eternal residence. |
+| 18:109–110 | Non-event | General statement about the inexhaustibility of Allah's words and the Prophet's human/messenger status. |
+
+### Surah 18 main/supporting verse decisions
+
+1. **Companions of the Cave:** 18:9–26 is one event. 18:9–12 introduces refuge/sleep/awakening; 18:13–20 gives their faith and encounter; 18:21–26 is discovery, dispute, and duration. Keep the Qur'anic uncertainty about their number.
+2. **Two gardens:** 18:32–44 is a parable, not a confirmed historical event. Keep it out of the event total.
+3. **Moses and the servant:** 18:60–82 is one connected journey with three tests. The name “Khidr” is not stated in the Qur'an; mark it as traditional identification.
+4. **Dhul-Qarnayn:** 18:83–98 is a connected narrative with westward, eastward, and barrier-building phases. His identity is not stated by name in the Qur'an; do not identify him definitively with a historical king without external evidence.
+5. **Gog and Magog:** 18:92–98 is the barrier-building event; 18:99–102 is the future release/judgment scene. Keep past construction and future release separate.
+6. **Future scenes:** 18:47–49, 18:52–53, 18:99–102, and 18:107–108 belong in the eschatological register.
+
+**Surah 18 status:** all 110 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 19–20 are reviewed.
