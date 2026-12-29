@@ -350,3 +350,25 @@
 - The full verse-by-verse dispositions and the “মূল আয়াত” vs “সমপর্যায়ের আয়াত” boundaries are in `AUDIT_BATCH_01.md`.
 - Latest saved audit commit: `eaf308f4fe381c94e20c7ab714b19e13540f8a34`.
 - **Batch 01 is not certified complete yet.** Remaining work: reconcile every event heading against these dispositions; apply exact verse additions/removals while preserving the source's main/supporting sections; deduplicate repeated refs; generate the two final ChatGPT lists; then rerun coverage, exclusivity and reference-format validation. Only after that may Batch 02 begin.
+
+
+## Batch 01 — latest saved result (2026-12-29)
+
+The detailed second sweeps for Surahs 4–10 have been reconciled with the batch-specific files. Main/supporting placement was refined for 5:82, 7:156 and 10:50; 10:53 was moved to non-event. The parable/illustration register now contains 24 unique references.
+
+Latest direct validation:
+- Events: 406 unique refs.
+- Non-events: 1067 unique refs.
+- Overlap: 0.
+- Missing refs in Surahs 1–10: 0.
+- Parable refs: 24; not present in non-event complement: 0.
+- Equation: 406 + 1067 = 1,473.
+
+Files:
+- `BATCH_01_EVENTS_CHATGPT.md`
+- `BATCH_01_NON_EVENTS_CHATGPT.md`
+- `BATCH_01_PARABLES_CHATGPT.md`
+- Full verse-level reasoning and correction ledger: `AUDIT_BATCH_01.md`
+
+Latest batch audit commit: `38df15242c70c290135c3866eaf832f56d8d38bd`.
+Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20), using the same rules and saving a separate batch ledger; the global source index remains unchanged until all ten-surah batches are complete.
