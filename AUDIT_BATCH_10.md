@@ -35,3 +35,20 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 3. **Night/day:** 92:1–4 are rhetorical oaths and general creation, not specific events.
 
 **Surah 92 status:** all 21 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 93–100 are reviewed.
+
+
+## Surah 93 — complete verse-by-verse disposition (11/11 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 93:1–5 | Non-event / consolation and promise | Oaths by morning and night, reassurance that Allah has not abandoned the Prophet, and promise of future favour. |
+| 93:6–8 | Event-linked biographical summary — the Prophet's orphanhood, shelter, guidance, and provision | Direct retrospective references to the Prophet's personal history. These are concise summaries, not a detailed childhood narrative. |
+| 93:9–11 | Non-event / ethical instruction | Commands not to oppress the orphan, repel the petitioner, and proclaim Allah's favour. |
+
+### Surah 93 main/supporting verse decisions
+
+1. **Prophet's early life:** 93:6–8 is a personal biographical summary; retain as event-linked reference without inventing details.
+2. **Orphan/petitioner:** 93:9–11 are ethical instructions, not a specific orphan or petitioner incident.
+3. **Consolation:** 93:1–5 is reassurance and promise, not a separate historical event.
+
+**Surah 93 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 94–100 are reviewed.
