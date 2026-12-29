@@ -165,3 +165,22 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 4. **Final return:** 88:25–26 is a general judgment statement.
 
 **Surah 88 status:** all 26 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 89–90 are reviewed.
+
+
+## Surah 89 — complete verse-by-verse disposition (30/30 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 89:1–5 | Non-event | Oaths by dawn, ten nights, even/odd, and departing night; no specific time-bound historical event is named. |
+| 89:6–14 | Event-linked historical summaries — 'Ad/Iram, Thamud, and Pharaoh are cited as examples of oppressive peoples punished by Allah | Specific peoples/ruler and their punishment are referenced, but the passage is a concise collective reminder, not a detailed narrative. Keep as cross-references to their fuller accounts, not one combined event. |
+| 89:15–20 | Non-event | General human response to wealth/poverty and rebuke for neglecting orphans, the poor, inheritance, and wealth. |
+| 89:21–26 | Eschatological scene — earth is crushed, the Lord and angels arrive in ranks, Hell is brought, and the wrongdoer regrets | Future cosmic/judgment scene and punishment. |
+| 89:27–30 | Eschatological scene — the tranquil soul is called to return and enter among Allah's servants and His Garden | Future welcome/Paradise entry scene. |
+
+### Surah 89 main/supporting verse decisions
+
+1. **'Ad, Thamud, Pharaoh:** 89:6–14 is a collective historical reminder; do not treat it as a single combined episode.
+2. **Future judgment:** 89:21–26 is the gathering/Hell/regret scene.
+3. **Paradise entry:** 89:27–30 is the tranquil soul's future return and welcome.
+
+**Surah 89 status:** all 30 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 90 is reviewed.
