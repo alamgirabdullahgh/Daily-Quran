@@ -611,3 +611,52 @@ The remaining verse ranges were checked to distinguish bounded narrative from do
 - **3:200 — non-event / general closing exhortation to patience and steadfastness.**
 
 **Surah 3 coverage status:** The entire 200-verse text has now received a first-pass semantic disposition, and the existing event headings containing Surah 3 references have been reviewed. This does not yet certify the event list: next work is to apply the verified removals/reassignments, reconcile the exact main and parenthetical references for every retained event, and mechanically verify that the final event/non-event lists form a complete, non-overlapping partition.
+
+
+## Surah 4 — independent semantic and main/supporting-reference review (first pass)
+
+The current Surah 4 event-index references were compared with the Bengali verse text. The following are first-pass decisions; full source-list edits and the final 176-verse reconciliation remain pending.
+
+### Creation, Satan, and Abraham
+- **4:1 under “Adam creation”: remove.** The verse is a general address about humanity's creation from one soul and its mate; it is not a detailed narrated account of Adam's creation. It may be a thematic creation reference, not the principal verse of the Adam event.
+- **4:118–120 under “Satan's pledge”: retain only with careful scope.** 4:118 quotes Satan's curse and intention to take a share of God's servants; 4:119–120 list his promised misguidance and false promises. This is a general declaration/temptation discourse, not necessarily a single new historical scene. If kept as a narrated Satan declaration, 4:118 is the principal verse and 4:119–120 supporting detail; otherwise place in a thematic warning register.
+- **4:125 under “Abraham tested and made leader”: remove.** This verse praises submission and Abraham's religion; it does not narrate Abraham's test or appointment as leader (2:124 is direct for that event).
+
+### Retrospective history and Moses
+- **4:163–164 under “previous nations' destruction”: remove from a destruction event.** These verses list prophets who received revelation and state that God spoke to Moses; they do not narrate destruction.
+- **4:153–156 under “seventy leaders revived”: remove as a whole from that narrow heading.** 4:153 recalls the demand to see God and the thunderbolt, then mentions calf worship; 4:154 is the raised Mount covenant; 4:155–156 summarize covenant-breaking and accusations. The passage does not say the seventy leaders were revived. Keep 4:153 with the Sinai demand/thunderbolt event, and 4:154 with the mountain-raised covenant event. Do not infer the 70-person group from these verses.
+- **4:154 under “Mount raised”: retain as a principal/supporting reference.** It directly states the mountain was raised over them as part of the covenant. Distinguish it from 2:63 and 7:171, which may describe related but not automatically identical occasions.
+- **4:155–156 — thematic retrospective summary, not additional direct action verses.** Do not use them as main verses for the mountain-raising or a specific massacre unless a separate event is defined and supported.
+
+### Jesus and the dialogue
+- **4:157–159 under “Jesus raised”: 4:157–158 are the direct core.** 4:157 denies that Jesus was killed/crucified and 4:158 states that God raised him. 4:159 is a broader statement about the People of the Book and Jesus, not the raising action; keep only as context if directly relevant.
+- **4:172–173 under “Allah–Jesus dialogue”: remove.** These verses are doctrinal statements that Jesus and the close angels do not disdain servitude, followed by recompense; they are not a narrated dialogue between God and Jesus. They may be retained in a theological/theme register, not as a dialogue scene.
+
+### War, migration, and the Madinan community
+- **4:71–76 under “permission to fight due to persecution/expulsion”: distinguish command from episode.** 4:71–74 are general instructions and exhortations concerning readiness and fighting; 4:75 specifically invokes oppressed men, women, and children praying for rescue from an unjust town. None alone narrates a named battle or a complete permission episode. Keep in a legal/context register unless linked to a sourced historical setting.
+- **4:84 — non-event/legal instruction.** It commands the Prophet to fight and encourages believers; not a distinct battle scene.
+- **4:100 under “leaving Makkah”: keep only if the entry is about migration under oppression, but it is a general promise for those who emigrate.** It does not narrate one named migration or identify the emigrants. Do not present it as the direct scene of the Prophet's departure from Makkah.
+- **4:104 — non-event/legal instruction.** It gives guidance during pursuit after fighting; it does not name Hamra al-Asad. Remove from that named expedition unless sourced as context.
+- **4:105–113 under “Tu'ma's theft and defence”: retain as a bounded legal-dispute narrative, but identify the accused person only through sourced external context.** 4:105–107 state the judgment and warning; 4:108–109 describe concealment and argument on behalf of the treacherous party; 4:110–112 state repentance and the seriousness of false accusation; 4:113 describes divine protection and teaching. Use 4:105–107 as the principal legal decision/action, with 4:108–113 as supporting continuation. The name “Tu'ma” is not in the Qur'anic wording and must be labelled as traditional sabab identification.
+- **4:117 — remove from a specific Meccan-disbeliever objection heading.** It is a general statement about worshipping female deities and Satan; not a named Meccan objection scene.
+- **4:127 — retain only as a legal question-and-answer / contextual response, not a self-contained historical episode.** The verse concerns women's rights and orphans; it is legal guidance. A specific sabab can be cited as context, but must not turn the ruling into a fully narrated event.
+- **4:176 — non-event/legal ruling.** The inheritance ruling is not a narrated death/estate event.
+
+### Thematic, hypocrite, and eschatological headings
+- **4:44–55 and 4:150–152 — thematic People-of-the-Book material.** These verses describe recurring conduct, disputes, claims, and doctrinal positions; they are not one chronological episode. Move from the event chronology to a thematic register.
+- **4:60–68 — mixed passage, mostly thematic/legal.** 4:60–65 describe a dispute and refusal to accept the Prophet's judgment, but without named participants; 4:66–68 are hypothetical obedience examples and promises. If the project includes the dispute as a bounded anonymous incident, keep 4:60–65 as one episode with explicit “unnamed dispute” caveat; do not include 4:66–68 as equal main verses.
+- **4:77–83, 4:88–91, 4:137–143 — largely general instructions and descriptions of hypocrites/war conduct.** Do not classify as one specific Madinan hypocrite event. Some verses refer to actual community tensions, but the text does not identify a single bounded occurrence.
+- **4:97–99 — retain as a narrated death/angel dialogue scene for those who wronged themselves, but the individuals and exact migration setting are not named.** 4:97 is the principal verse; 4:98–99 are the exception for the genuinely helpless. Do not conflate with the Prophet's own Hijrah.
+- **4:10, 4:30, 4:56 — general punishment descriptions.** They are not a narrated “Hell fuel” episode; remove from a specific staged scene heading.
+- **4:13–14, 4:41–42 — general limits/recompense and witness scene.** 4:41–42 depict the future testimony scene and may be retained in an eschatological-scene register; 4:13–14 are general legal promise/threat, not a scene.
+- **4:121–124, 4:169 — general Paradise/Hell promise or warning, not a staged conversation among inhabitants.**
+- **4:93 — general warning about intentional killing and punishment; not a named murder episode.
+- **4:14 and 4:56 — future punishment descriptions without a specific narrated exchange; keep separate from dialogue scenes.
+- **4:18, 4:97–99 — do not combine.** 4:18 is a general rule about repentance at death; 4:97–99 is an actual depicted interrogation/response at death. Only the latter is scene-bearing.
+- **4:137–143 — repeated description of people who believe then disbelieve and hypocritical conduct; thematic register, not one event.
+- **4:141 — general description of hypocrites waiting for outcomes; not a specific named battle scene.
+- **4:169 — generic final punishment promise, not a staged dialogue.
+- **4:13, 4:57, 4:122, 4:124 — generic Paradise descriptions; not “Paradise inhabitants' dialogue” scenes.**
+
+### Surah 4 first-pass coverage note
+The existing event references in Surah 4 contain a mixture of true narrative passages, legal rulings, broad retrospective summaries, and thematic descriptions. Strongest event-bearing clusters identified in this pass include the anonymous dispute and judgment in 4:60–65 (if retained under an anonymous title), the death/angel scene in 4:97–99, the treachery/judgment episode in 4:105–113, and the Jesus crucifixion/raising passage in 4:157–158. The rest of the listed references above require removal, thematic reclassification, or a sourced contextual note. This is not yet a final certification of all 176 verses.
