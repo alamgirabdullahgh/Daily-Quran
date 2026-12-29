@@ -80,3 +80,33 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 3. **Hour:** 53:57–58 is a future warning, not a developed eschatological scene.
 
 **Surah 53 status:** all 62 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 54–60 are reviewed.
+
+
+## Surah 54 — complete verse-by-verse disposition (55/55 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 54:1–3 | Event — the Moon is split and deniers reject the sign | Direct statement that the Hour has drawn near and the Moon was split; the opponents dismiss the sign as recurring magic. Keep as a sign/event reference, while noting that its exact historical/eschatological timing is discussed in tafsir. |
+| 54:4–5 | Non-event | General warning and the limits of warning; no specific episode. |
+| 54:6–8 | Eschatological scene — the caller summons people from graves and they emerge with lowered eyes | Future resurrection and gathering, with people likened to scattered locusts. |
+| 54:9–17 | Event — Noah's people reject him, the Flood comes, and the Ark rescues him | Noah is mocked/threatened, prays for help, waters burst from sky and earth, he boards the Ark, and the people are drowned. Keep as one connected narrative. |
+| 54:18–22 | Event — 'Ad is destroyed by a violent wind | The wind strikes on an ill-omened day and uproots people like palm trunks. |
+| 54:23–32 | Event — Thamud reject Salih, receive the she-camel sign, and kill it | Salih's warning, demand/denial, she-camel test and water-turn arrangement, killing of the camel, and the single blast that destroys them. |
+| 54:33–40 | Event — Lot's people reject the warning, seek his guests, and are destroyed | Lot warns them, they demand his guests, their eyes are blinded, punishment strikes at dawn, and Lot's family is rescued. |
+| 54:41–42 | Event-linked summary — Pharaoh's people reject signs and are seized | Concise reference to the warnings and total seizure of Pharaoh's people; cross-reference the detailed Moses/Pharaoh narratives. |
+| 54:43–46 | Eschatological warning/scene — deniers face defeat and the Hour is more severe | The passage warns the current deniers and describes the coming Hour as more grievous; keep future context separate from historical battles. |
+| 54:47–48 | Eschatological scene — criminals are dragged face-first into Hell | Future punishment and rebuke. |
+| 54:49–53 | Non-event | General decree/measure and universal recording of deeds; no individual scene. |
+| 54:54–55 | Eschatological scene — the God-fearing dwell in Gardens and springs near the Sovereign | Future Paradise reward and honoured station. |
+
+### Surah 54 main/supporting verse decisions
+
+1. **Moon splitting:** 54:1–3 is a direct sign reference; avoid asserting more detail than the passage provides.
+2. **Noah:** 54:9–17 is one Flood/Ark narrative.
+3. **'Ad:** 54:18–22 is the wind/destruction episode.
+4. **Thamud:** 54:23–32 is the she-camel and punishment episode.
+5. **Lot:** 54:33–40 is the guests, rescue, and destruction sequence.
+6. **Pharaoh:** 54:41–42 is a summary parallel, not a detailed new confrontation.
+7. **Future scenes:** 54:6–8, 54:47–48, and 54:54–55 are eschatological.
+
+**Surah 54 status:** all 55 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 55–60 are reviewed.
