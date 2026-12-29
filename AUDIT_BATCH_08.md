@@ -109,3 +109,22 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 4. **Unnamed denier:** 75:31–35 is a specific behaviour sequence, but the person's identity is not Qur'anic wording.
 
 **Surah 75 status:** all 40 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 76–80 are reviewed.
+
+
+## Surah 76 — complete verse-by-verse disposition (31/31 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 76:1–3 | Non-event | Human creation and guidance as general doctrine; no named person's creation scene. |
+| 76:4 | Eschatological punishment reference, not a bounded scene | General threat of chains, shackles, and blazing Fire for disbelievers. |
+| 76:5–22 | Eschatological scene — the righteous receive drink, are protected from the Day's harm, and enter a richly described Paradise | Future reward and Paradise setting, including their charity/intentions, divine protection, clothing, drink, and attendants. The righteous group is not named; do not assign a specific historical family without external evidence. |
+| 76:23–26 | Non-event / revelation and worship instruction | Qur'an is sent down gradually and the Prophet is instructed in patience, remembrance, and night worship. |
+| 76:27–31 | Non-event | General criticism of worldly attachment, human creation, free will under Allah's will, and promise/threat. |
+
+### Surah 76 main/supporting verse decisions
+
+1. **Righteous feeding:** 76:7–10 describes general qualities and intentions; it does not name a particular family or meal event.
+2. **Paradise:** 76:11–22 is a future reward scene; keep it separate from any specific historical charity episode.
+3. **Revelation:** 76:23–26 is instruction, not a new revelation-occasion narrative.
+
+**Surah 76 status:** all 31 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 77–80 are reviewed.
