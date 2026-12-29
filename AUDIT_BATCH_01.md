@@ -1388,3 +1388,85 @@ All 120 verses were checked against the Bengali source text. The classification 
 15. Keep 5:111–115 as one connected table episode and distinguish request, supplication and divine answer.
 
 **Status after this sweep:** all 120 verses of Surah 5 have an explicit provisional semantic disposition above. This completes the Surah 5 text sweep, but exact source-list changes and cross-reference deduplication remain pending for Batch 01.
+
+
+## Surah 6 — complete verse-by-verse semantic disposition (second sweep)
+
+All verses 6:1–165 were checked against the Bengali source text.
+
+| Verse(s) | Disposition | Reason / boundary |
+|---|---|---|
+| 6:1–3 | Non-event | Praise and general statements of creation, sovereignty and knowledge; no bounded scene. |
+| 6:4–5 | Non-event | General rejection of signs and truth. |
+| 6:6 | Retrospective historical summary | Refers collectively to earlier communities destroyed; no single community or episode is narrated. |
+| 6:7–9 | Non-event | Hypothetical objections about a written revelation/angel messenger. |
+| 6:10–11 | Non-event / general historical warning | 6:10 recalls that messengers were mocked, but gives no individual event; 6:11 is a general instruction to travel and observe. |
+| 6:12–21 | Non-event | General doctrine, warning, testimony and polemic. |
+| 6:22–24 | Eschatological scene | Future gathering and questioning of those who associated partners with Allah; 6:22 is the scene's opening, 6:23–24 their response and exposure. Keep in the future-scene register. |
+| 6:25–26 | Non-event | General description of denial and obstruction. |
+| 6:27–30 | Eschatological scene | Future presentation at the Fire / before the Lord, regret and acknowledgment; distinct from 6:22–24's questioning about alleged partners. |
+| 6:31–32 | Non-event | General warning about the Hour and worldly life. |
+| 6:33–35 | Non-event | Consolation and general history of messengers' rejection; no named episode. |
+| 6:36–39 | Non-event | General statements about hearing, resurrection, signs and creatures. |
+| 6:40–41 | Hypothetical, not event | Conditional call for help in distress; it does not narrate an actual rescue. |
+| 6:42–45 | Retrospective historical summary | Earlier communities' hardship, failure to repent and sudden punishment are described collectively; not one named episode. |
+| 6:46–50 | Non-event | Rhetorical questions, general warning and the Prophet's role. |
+| 6:51 | Eschatological warning, not a staged scene | General warning of gathering without helpers/intercessors. |
+| 6:52–55 | Non-event | Address about not dismissing poor believers, social testing and repentance. |
+| 6:56–59 | Non-event | General doctrinal argument and divine knowledge. |
+| 6:60–62 | Non-event / general death doctrine | Nightly taking, daytime return and angelic taking of souls are general statements, not the account of a particular person's death. |
+| 6:63–64 | Hypothetical, not event | A rhetorical question about rescue from land/sea darkness; no named storm, voyage or rescue is narrated. |
+| 6:65–67 | Non-event / warning | Possible collective punishments and general warning, not an actual recorded conflict. |
+| 6:68–70 | Non-event | Instructions concerning mockery of revelation and worldly distraction. |
+| 6:71–72 | Parable / non-event | The person led astray in the wilderness by devils and called back by companions is an illustrative comparison, not a historical travel incident. Keep in a parable register if the project tracks parables. |
+| 6:73 | Eschatological declaration | Creation and trumpet/blowing statement; not a detailed scene. |
+| 6:74–83 | Event | Abraham challenges his father (named Azar in this translation) and people, observes the star, moon and sun, rejects their worship and disputes with his people. Treat as one connected Abraham episode with stages: 6:74–75 introduction, 6:76–79 celestial observation and declaration, 6:80–83 dispute/argument. |
+| 6:84–90 | Non-event / prophetic list | Names prophets and divine guidance; not one historical event. |
+| 6:91–92 | Non-event | Polemic about the Torah and statement about Qur'anic revelation; not the actual revelation scene. |
+| 6:93 | Event scene, generic unnamed subject | A specific deathbed scene is depicted: angels stretch out their hands and command the unjust claimant to release his soul, with a humiliating punishment. Keep as a generic scene of death/angel confrontation, not as a named person's biography. |
+| 6:94 | Eschatological scene | People return individually before Allah, separated from their alleged intercessors; future judgment scene. |
+| 6:95–103 | Non-event | General creation signs, natural processes, cosmology and divine attributes; not discrete creation episodes. |
+| 6:104–110 | Non-event | Guidance, prophetic instruction, refusal and general response to signs. |
+| 6:111 | Hypothetical, not event | Angels, dead speaking and all things gathered are presented as a counterfactual; do not classify as an actual angel descent or resurrection episode. |
+| 6:112–117 | Non-event | General account of adversaries, deception, judgment and guidance. |
+| 6:118–121 | Non-event | Dietary and slaughter rules; no particular sacrifice or meal is narrated. |
+| 6:122 | Parable / metaphor, not a named resurrection | “Dead then brought to life” is a figurative contrast for guidance and misguidance in this context; do not attach it to the raising of a specific dead person. |
+| 6:123–127 | Non-event | General descriptions of leaders' plots, rejection and guidance. |
+| 6:128–130 | Eschatological dialogue scene | Future gathering of jinn and humans, mutual benefit/confession and divine address; retain as a future scene, distinct from past historical events. |
+| 6:131–135 | Non-event | General principle of warning before destruction, degrees of deeds and divine independence. |
+| 6:136–140 | Non-event / thematic description | Pagan allocation of crops/animals, invented prohibitions and child-killing customs are described as recurring practices. No specific family, victim or dated killing is narrated. |
+| 6:141–145 | Non-event | Creation signs and dietary rules. |
+| 6:146–150 | Non-event / retrospective legal summary | Dietary restrictions imposed on the Jews and polemic about claims of prohibition; not a separate historical scene. |
+| 6:151–153 | Non-event | Ethical and legal commandments. |
+| 6:154–157 | Non-event / revelation address | Torah and Qur'an revelation are mentioned as divine guidance and proof; no scene of the actual descent is narrated. |
+| 6:158 | Eschatological future-sign warning | Awaiting angels, the Lord's sign or a sign from the Lord; future threshold scene/warning, not a past event. Keep separate from historical chronology. |
+| 6:159 | Non-event | General warning against division in religion. |
+| 6:160–165 | Non-event | General reward, Abrahamic monotheism, prayer declaration and human stewardship. |
+
+### Surah 6 — main verse vs “সমপর্যায়ের আয়াত” boundaries
+
+- **Abraham's celestial observation and dispute:** 6:74–83 is one connected episode. 6:76–79 are the central observation/declaration sequence; 6:74–75 and 6:80–83 are its narrative frame and dispute continuation. Do not split the stages into unrelated events.
+- **Future gathering scenes:** 6:22–24, 6:27–30, 6:94, 6:128–130 and 6:158 are not one generic “Day of Judgment” event. They depict distinct future scenes or warnings and should be separately identified.
+- **Death/angel material:** 6:60–62 is general doctrine; 6:93 is a specific but unnamed deathbed scene. Do not combine them indiscriminately.
+- **Earlier nations:** 6:6 and 6:42–45 are retrospective summaries. They are not equivalent to the named Noah/Ad/Thamud/Lot/Madyan narrative passages elsewhere.
+- **Parables:** 6:71 is an illustrative lost-traveller comparison; 6:122 is a metaphorical contrast of spiritual life/death. Neither should become a historical resurrection/travel event.
+- **Creation verses:** 6:1–2, 6:95–99 and 6:141 describe signs and ongoing creation; they are not discrete narrated creation episodes.
+
+### Surah 6 — correction ledger for later source-list editing
+
+1. Keep 6:1–2 and 6:95–99 out of bounded creation-event headings.
+2. Do not convert 6:6 or 6:42–45 into one named destroyed-nation event.
+3. Keep 6:22–24 and 6:27–30 as separate eschatological scenes.
+4. Do not treat 6:40–41 or 6:63–64 as actual rescue episodes; both are hypothetical/rhetorical.
+5. Keep 6:60–62 as general death doctrine; distinguish 6:93's specific unnamed deathbed scene.
+6. Keep 6:71 and 6:122 in the parable/metaphor register, not historical event lists.
+7. Treat 6:74–83 as one connected Abraham episode with internal stages; 6:80–83 are not a new independent episode.
+8. Do not count 6:84–90 as a single event; it is a prophetic list.
+9. Treat 6:93 as an unnamed generic death scene; do not infer a person's name.
+10. Keep 6:94 and 6:128–130 as distinct future judgment scenes.
+11. Do not interpret 6:111's counterfactual as an actual angelic descent/resurrection.
+12. Keep 6:136–140 as recurring pagan customs, not a named child-sacrifice incident.
+13. Keep 6:154–157 as revelation/guidance discourse, not the original descent episode.
+14. Keep 6:158 in the future-sign/eschatological register, not past chronology.
+
+**Status after this sweep:** all 165 verses of Surah 6 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
