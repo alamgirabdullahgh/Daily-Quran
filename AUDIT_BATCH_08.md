@@ -169,3 +169,24 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 2. **Creation signs:** 78:6–16 is general creation doctrine, not separate historical events.
 
 **Surah 78 status:** all 40 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 79–80 are reviewed.
+
+
+## Surah 79 — complete verse-by-verse disposition (46/46 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 79:1–5 | Non-event / angelic oath | Oaths by angels and their duties, including taking souls; general description, not one named soul-taking event. |
+| 79:6–14 | Eschatological scene — first quake, following quake, fearful hearts, and the great blast that brings people to the open plain | Future resurrection and gathering. |
+| 79:15–26 | Event — Moses is called in the sacred valley and confronts Pharaoh, who gathers people and claims supreme lordship before being seized | A connected Moses/Pharaoh narrative: call, mission, invitation to purification, signs, rejection, gathering, boast, and punishment. |
+| 79:27–33 | Non-event | Creation of the sky, night/day, earth, water, pasture, and mountains as general signs. |
+| 79:34–41 | Eschatological scene — the great calamity arrives, Hell is exposed, and people are divided by their deeds | Future judgment with Hell shown and the destinations of transgressors and those who restrain desire. |
+| 79:42–46 | Eschatological expectation/reference — question about the Hour and the shortness of worldly life when it is seen | Future timing and perspective; not a separate past event. |
+
+### Surah 79 main/supporting verse decisions
+
+1. **Moses/Pharaoh:** 79:15–26 is one connected call/confrontation/punishment episode; 79:20 is the sign phase and 79:23–24 Pharaoh's public boast.
+2. **Soul-taking angels:** 79:1–5 is an oath/general description, not a named death event.
+3. **Future scenes:** 79:6–14 and 79:34–46 are resurrection/judgment sequences.
+4. **Creation signs:** 79:27–33 are general signs, not a specific creation episode.
+
+**Surah 79 status:** all 46 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 80 is reviewed.
