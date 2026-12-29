@@ -84,3 +84,24 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 4. **Oaths/stages:** 84:16–19 is rhetorical oath and general life stages, not a named event.
 
 **Surah 84 status:** all 25 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 85–90 are reviewed.
+
+
+## Surah 85 — complete verse-by-verse disposition (22/22 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 85:1–3 | Eschatological oath/reference | Oaths by the sky, promised Day, and witness/witnessed; no developed scene. |
+| 85:4–8 | Event — People of the Trench burn believers for their faith and watch the punishment | A specific persecution episode: a trench with fire is prepared, believers are cast into it, and persecutors watch because of their faith. The group and exact historical identity are not named in the Qur'an; traditional identifications require external historical/tafsir sourcing. |
+| 85:9 | Non-event / doctrinal statement | Allah's sovereignty over heavens and earth and His witnessing of all things. |
+| 85:10–11 | Eschatological promise, not a bounded scene | General threat of Hell for persecutors who do not repent and promise of Gardens for believers. |
+| 85:12–16 | Non-event | Divine power, creation/resurrection, forgiveness, love, Throne, and will as general attributes. |
+| 85:17–18 | Event-linked retrospective references — Pharaoh and Thamud | Names two powerful historical peoples/rulers as examples; this is a concise reminder, not a detailed account. |
+| 85:19–22 | Non-event | General denial and statement that the Qur'an is preserved in the Guarded Tablet. |
+
+### Surah 85 main/supporting verse decisions
+
+1. **People of the Trench:** 85:4–8 is the direct persecution narrative; do not assert a particular king, location, or community identity without external sourcing.
+2. **Pharaoh/Thamud:** 85:17–18 is a retrospective reminder, not one combined event.
+3. **Future reward/punishment:** 85:10–11 are general promises, not developed scenes.
+
+**Surah 85 status:** all 22 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 86–90 are reviewed.
