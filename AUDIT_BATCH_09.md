@@ -21,3 +21,22 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Astronomical oaths:** 81:15–18 are rhetorical oaths, not specific star/night events.
 
 **Surah 81 status:** all 29 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 82–90 are reviewed.
+
+
+## Surah 82 — complete verse-by-verse disposition (19/19 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 82:1–5 | Eschatological scene — sky splits, stars scatter, seas surge, graves open, and deeds are exposed | Future cosmic upheaval and resurrection/accountability. |
+| 82:6–9 | Non-event | General admonition about human ingratitude and creation; no named creation scene. |
+| 82:10–12 | Non-event | Recording angels and their knowledge are described as a general ongoing process, not one specific record-opening scene. |
+| 82:13–16 | Eschatological scene — righteous in Paradise and wicked in Hell on the Day of Recompense | Future destinations and enduring punishment/reward. |
+| 82:17–19 | Eschatological scene/reference — the Day when no soul can help another and all authority belongs to Allah | Future judgment and absolute divine sovereignty. |
+
+### Surah 82 main/supporting verse decisions
+
+1. **Cosmic resurrection:** 82:1–5 is one future scene.
+2. **Recording angels:** 82:10–12 is general doctrine, not a specific event.
+3. **Destinations/judgment:** 82:13–19 is future reward, punishment, and judgment.
+
+**Surah 82 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 83–90 are reviewed.
