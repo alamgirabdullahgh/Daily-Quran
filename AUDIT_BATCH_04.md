@@ -413,3 +413,40 @@ Apply these corrections only to references from Surahs 31–40; preserve referen
 - **40:28–45 — believer from Pharaoh's family defends Moses and is rescued:** retain as a distinct phase of the Moses/Pharaoh confrontation; his personal name is not given in the Qur'an.
 
 **Reconciliation status:** this is the Batch 04 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 749-verse partition remain to be generated and validated.
+
+
+## Batch 04 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_04_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_04_EVENTS_CHATGPT.md) — historical/terrestrial events, primordial prophetic covenant, and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_04_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_04_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_04_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_04_PARABLES_CHATGPT.md) — parables/allegorical passages separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 31 | 34 | 7 | 27 | 34 |
+| 32 | 30 | 4 | 26 | 30 |
+| 33 | 73 | 30 | 43 | 73 |
+| 34 | 54 | 18 | 36 | 54 |
+| 35 | 45 | 5 | 40 | 45 |
+| 36 | 83 | 33 | 50 | 83 |
+| 37 | 182 | 131 | 51 | 182 |
+| 38 | 88 | 39 | 49 | 88 |
+| 39 | 75 | 17 | 58 | 75 |
+| 40 | 85 | 49 | 36 | 85 |
+| **Total** | **749** | **333** | **416** | **749** |
+
+### Validation results
+
+- Event references: 333 lines / 333 unique references; no duplicate event references.
+- Non-event references: 416 lines / 416 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 31–40: 0.
+- Out-of-range references: 0.
+- Parable/allegory register: 3 references; all are correctly included in the non-event complement.
+- Coverage equation: 333 + 416 = 749.
+
+**Batch 04 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 41–114 have been audited. The source-index correction ledger remains the guide for later global integration.
