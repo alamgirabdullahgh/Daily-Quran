@@ -59,3 +59,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 2. **The Crusher:** 104:4–9 is a future punishment scene, not a historical imprisonment.
 
 **Surah 104 status:** all 9 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 105–110 are reviewed.
+
+
+## Surah 105 — complete verse-by-verse disposition (5/5 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 105:1–5 | Event — the People of the Elephant are thwarted and destroyed by birds carrying stones | A specific historical event: an attacking force's plan is frustrated, flocks of birds pelt them with stones, and they are left like eaten straw. The Qur'an does not name the commander or give a date; traditional identification with Abraha's expedition requires external historical sourcing. |
+
+### Surah 105 main/supporting verse decisions
+
+1. **People of the Elephant:** 105:1–5 is one connected event; do not add the commander's name/date as Qur'anic wording.
+
+**Surah 105 status:** all 5 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 106–110 are reviewed.
