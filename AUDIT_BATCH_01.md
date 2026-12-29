@@ -1911,3 +1911,72 @@ The existing Surah 6 references were compared with the Bengali text. The main is
 - Prophetic list 6:84–90 and Moses' Book 6:154 are not destruction references.
 
 **Surah 6 status:** the current Surah 6 event headings and their cited verses have received a first-pass review. This is not yet a full 165-verse sweep; uncited verses and final event/non-event list edits remain to be checked.
+
+
+## Surah 7 — first-pass event-index reconciliation
+
+Compared all current Surah 7 event headings and cited verses with the Bengali text. This surah contains extensive narrative material, but several headings conflate adjacent scenes or assign later verses to the wrong event. Future scenes and general doctrine must remain distinguishable from past narrative.
+
+### Creation and Adam/Iblis sequence
+- **7:11–12 — creation and prostration refusal:** 7:11 is the direct creation/formation and command to prostrate; 7:12 is Iblis's answer. Keep together as one event sequence. 7:11 should be the principal verse for the prostration command; 7:12 for the refusal.
+- **7:13 and 7:18 — Iblis expelled:** 7:13 is the direct expulsion command; 7:18 repeats the expulsion with the consequence. Keep 7:13 principal and 7:18 supporting/closing, not as two separate expulsions.
+- **7:14–15 — Iblis asks for respite:** 7:14 is the request; 7:15 the grant. Keep as one exchange.
+- **7:16–17 — Satan's pledge:** 7:16 is the declaration of intent; 7:17 elaborates the directions of approach. Keep one connected speech, not two separate events.
+- **7:19–22 — Garden prohibition, temptation and eating:** 7:19 is the prohibition; 7:20–21 the temptation and oath; 7:22 the deception, eating, exposure and divine address. These are stages of one connected event. For “forbidden fruit eaten”, 7:22 is the principal verse; 7:19–21 are lead-up/supporting.
+- **7:23 — Adam and his spouse's repentance:** direct supplication after the transgression; keep as the prayer/repentance scene linked to 7:22.
+- **7:24–25 — descent to earth:** direct command and earthly-life statement; 7:24 is the principal descent verse, 7:25 its continuation. Do not duplicate as separate descent events.
+- **7:26–27 — clothing and warning:** general address and reminder; 7:27 retrospectively refers to Adam and his spouse being expelled. Not a new expulsion scene.
+- **7:172–174 — primordial covenant:** 7:172 directly describes the covenant of the children of Adam; 7:173–174 explain its purpose and prevent excuses. Keep as one distinct covenant event. Do not conflate it with the prophets' covenant in 3:81.
+
+### Earlier prophets and communities
+- **7:54 — creation of heavens and earth:** general creation statement, not a detailed chronological creation scene. Do not use as the sole main verse for a multi-stage creation heading.
+- **7:59–64 — Nuh's call and the flood consequence:** 7:59–62 contain the call and people's response; 7:63–64 continue the warning and rejection. The actual drowning is stated in 7:64. Keep as one connected Nuh narrative.
+- **7:65–72 — Hud and 'Ad:** 7:65–71 narrate Hud's warning and the people's response; 7:72 gives deliverance and destruction. Keep one connected episode. Avoid calling 7:65–72 the “Iram” narrative unless the external identification is explicitly sourced; Iram is not named in these verses.
+- **7:73 — Salih and the she-camel sign:** direct command to the people of Thamud. This verse alone is an introduction; the challenge and outcome continue in 7:74–79. The current heading “Thamud's she-camel” should include the connected context where available.
+- **7:74–79 — Thamud's rejection and destruction:** 7:77 records the hamstringing/defiance; 7:78 the earthquake and death; 7:79 Salih's departure statement. 7:78 is the principal destruction verse; 7:73–77 are context.
+- **7:80–84 — Lut's people:** 7:80–81 contain Lut's rebuke; 7:82–83 the people's response and deliverance of Lut's family; 7:84 states the rain/punishment. Keep as one connected narrative; do not reduce the episode to a generic “homosexuality” theme.
+- **7:85–93 — Shu'ayb and the people of Madyan:** 7:85–87 introduce the call and dispute; 7:88–90 show the leaders' threats and people's reaction; 7:91–93 state the earthquake/destruction and Shu'ayb's departure. Keep one connected episode; 7:91 is the principal destruction verse.
+- **7:94–102 — general pattern of testing and destruction of communities:** not one named event. 7:94–95 is a general pattern; 7:96–99 is general warning; 7:100–102 is retrospective summary. Move from a named chronological event heading to a general historical-summary register.
+- **7:103–108 — Moses before Pharaoh:** 7:103 introduces Moses; 7:104–105 is his address; 7:106–108 the sign of the staff/hand. Keep one connected audience scene.
+- **7:109–126 — magicians' contest and conversion:** 7:109–114 records Pharaoh's council and the contest setup; 7:115–119 the challenge and swallowing of the false display; 7:120–122 the magicians' prostration and belief; 7:123–126 Pharaoh's threat and their steadfast response. 7:118–119 is the decisive sign; 7:120–122 the conversion; 7:123–126 the threat. These are sub-scenes of one connected contest, not separate unrelated events.
+- **7:127–129 — Pharaoh's threat and Moses' counsel:** keep as the immediate aftermath of the magicians' conversion and the Israelites' complaint. Do not label as the actual killing of the magicians; the Qur'anic verses record a threat, not a completed execution.
+- **7:130–136 — signs/plagues and drowning:** 7:130–133 list signs and the people's response; 7:134 records their plea; 7:135 their broken promise; 7:136 the drowning. Keep the sequence connected. The heading “nine signs” needs correction: 7:130–136 mentions several signs but does not enumerate nine here; the number nine appears in other passages (e.g. 17:101, 27:12).
+- **7:137 — inheritance of the blessed land:** aftermath/consequence, not a separate plague or drowning action.
+- **7:138–141 — Israelites ask for an idol and Moses rebukes them:** keep as one connected event. 7:138 is the request; 7:139–141 Moses' response and warning. Do not present it as the actual making/worship of the calf, which is narrated later.
+- **7:142–147 — Moses' forty nights and the tablets:** 7:142 gives the appointment; 7:143 the request to see Allah and the mountain scene; 7:144–145 the tablets. The heading “forty days at Tur” should not include the later calf-worship verses. Keep 7:142–145 as the direct appointment/tablet episode; 7:146–147 are general consequence statements.
+- **7:148–154 — calf worship and Moses' anger/repentance:** 7:148 is the calf's making/worship; 7:149 records regret; 7:150 Moses' return and anger; 7:151 his supplication; 7:152 the punishment; 7:153 the repentance exception; 7:154 the tablets and Moses' anger subsiding. Keep one connected narrative, with 7:148 as principal for calf worship.
+- **7:155–156 — Moses chooses seventy and supplicates:** 7:155 explicitly mentions Moses choosing seventy men and the earthquake; it does not explicitly say they were revived. 7:156 is Moses' supplication and covenant request. Rename the existing “seventy leaders revived” heading: revival is not stated in these two verses. The related request for forgiveness/return to life may be narrated elsewhere (2:55–56), but do not silently merge distinct passages.
+- **7:157–158 — description of the Messenger and the unlettered Prophet:** these are prophetic identification/description and command to believe, not a direct “Ahmad's glad tidings” scene. The name Ahmad is not present in these verses; avoid claiming it is explicitly named here.
+- **7:159 — righteous group among Moses' people:** general description, not a new event.
+- **7:160 — water from the rock and manna/quails:** direct narrative of Moses striking the rock and twelve springs, plus provision. Keep as the principal verse for the water-from-rock event and manna/quails context; do not split the verse into unrelated occurrences unless the index uses sub-scenes.
+- **7:161–162 — command to enter the town and alteration of the word:** 7:161 is the instruction; 7:162 the disobedient alteration and punishment. Keep one connected episode.
+- **7:163–166 — Sabbath-breakers:** 7:163 sets the coastal town and test; 7:164 the warning exchange; 7:165 the rescue of those who forbade evil and punishment of wrongdoers; 7:166 the transformation. Keep one connected episode. The exact town is not named in the Qur'an.
+- **7:167–170 — later Israelite dispersion and covenant/book conduct:** broad retrospective/ongoing description, not a single event of “two destructions.” 7:167 is a long-term warning; 7:168–170 describe dispersion and later generations. Rename/reclassify from a specific two-destructions heading.
+- **7:171 — mountain raised over the Israelites:** direct principal verse for the raised-mountain covenant scene. Keep separate from the seventy-men earthquake in 7:155.
+- **7:175–177 — person who abandoned God's signs:** parable/example, not a securely named historical individual. The identification as Bal'am ibn Ba'ura is external exegetical tradition and must be labelled as such; move to a parable/illustration register if the project excludes uncertain named identifications.
+
+### Thematic and eschatological passages
+- **7:6–9 — questioning and weighing on the Day of Judgment:** future scene/eschatological frame, not past chronology. 7:6–7 concern questioning; 7:8–9 the scales. Keep as distinct linked sub-scenes or one eschatological section, not generic past events.
+- **7:37 — angels questioning at death:** a scene of the messengers taking souls and the deniers' response; distinguish from the later Day of Judgment scenes.
+- **7:38–42 — Hell dialogue and punishment:** 7:38–39 depict exchanges among successive groups; 7:40–41 describe punishment; 7:42 begins the contrasting believers. Keep 7:38–41 in a future Hell-scene register, not past chronology.
+- **7:43 — Paradise inhabitants' final declaration:** direct future Paradise scene and statement; keep separate from the Hell exchange. 7:44–45 is the exchange between Paradise and Hell inhabitants.
+- **7:44–51 — people of Paradise, Hell and A'raf:** this is a connected future scene with multiple exchanges. 7:44–45 is the Paradise/Hell exchange; 7:46–49 the people of A'raf; 7:50–51 the request of the people of Hell and the response. The existing “Ashab al-A'raf” heading should use 7:46–49 as its core, with 7:44–45 and 7:50–51 as adjacent context only if needed.
+- **7:52–53 — revelation and its interpretation:** general statement and future realization, not a detailed scene by itself.
+- **7:184–188 — Prophet's response to objections and question about the Hour:** thematic discourse; 7:187–188 are not a staged event, but a question and answer in the present address.
+- **7:189–190 — creation of a pair, pregnancy and invocation:** generic human pattern/example and warning against associating partners, not a named Adam-Hawwa offspring event. Remove from “Adam-Hawwa child and later shirk” as a historical episode.
+- **7:191–198 — argument against idols:** thematic polemic, not a bounded event.
+- **7:203 — request for a sign and response:** general recurring objection, not a named incident.
+
+### Surah 7 key correction list
+1. Merge/cross-link the Adam/Iblis sequence so the same verses are not counted twice: 7:11–18, 7:19–25.
+2. Correct “seventy leaders revived” (7:155–156): the verses state that Moses chose seventy and an earthquake occurred; they do not state revival.
+3. Correct “nine signs” (7:130–136): the passage mentions signs/plagues but does not enumerate nine in this range.
+4. Correct “magicians killed” (7:127–129): only a threat is narrated.
+5. Correct “Ahmad named” (7:157–158): the name Ahmad is not in these verses.
+6. Correct “two destructions of Bani Israel” (7:167–170): these verses describe warning, dispersion and later generations, not two explicitly narrated destruction events.
+7. Correct “Bal'am ibn Ba'ura” (7:175–177): the name is not in the Qur'anic text; treat as traditional identification of a parable/example.
+8. Remove 7:189–190 from the historical Adam-Hawwa offspring event; it is a generic pattern/example.
+9. Separate 7:37 (death/angels) from 7:6–9 and 7:38–51 (future judgment scenes).
+10. Separate the people of A'raf scene (7:46–49) from the Paradise/Hell exchanges (7:44–45, 7:50–51).
+
+**Surah 7 status:** all current Surah 7 event-index references have received this first-pass reconciliation. A full verse-by-verse sweep of all 206 verses and exact output-list edits remain pending.
