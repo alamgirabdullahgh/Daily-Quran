@@ -256,3 +256,63 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 4. **Women's pledge:** 60:12 is an instruction, not itself a narrated pledge event.
 
 **Surah 60 status:** all 13 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 06 (Surahs 51–60; 441 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 06 — source-index reconciliation ledger (Surahs 51–60)
+
+Apply these corrections only to references from Surahs 51–60; preserve all references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 57:3–4; general divine sovereignty/creation statement, not a discrete creation episode. |
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 54:52–53; these are records of deeds, not the Throne/Lawh. |
+| 5 | জিন জাতি সৃষ্টি | Remove 55:15; it is a general statement about jinn's creation, not a narrated creation scene. |
+| 7 | আদম সৃষ্টি | Remove 55:14; it is a general statement about human creation. |
+| 25 | নূহের দাওয়াত | Retain 54:9–17 as the direct Noah/Flood narrative; 51:46 is a short retrospective parallel. Remove 57:26–27 as a collective prophetic summary. |
+| 28 | মহাপ্লাবন | Retain 54:11–17 as the Flood/Ark narrative and 51:46 as a supporting summary. |
+| 31–32 | আদ জাতি / আদ ধ্বংস | Retain 54:18–22 and 51:41–42 as direct/parallel destruction references; remove 53:50–54, which lists multiple communities collectively. |
+| 33 | সামুদ জাতির উটনি | Retain 54:23–32 as the she-camel warning/killing/punishment sequence and 51:43–45 as a concise parallel. |
+| 39 | মূর্তি ভাঙা | Remove 60:4–6; these are Abraham's disavowal/prayer model, not the idol-breaking scene. |
+| 48 | ইসহাকের সুসংবাদ | Retain 51:24–30 as the angelic guests and glad tidings. |
+| 49–50 | কওমে লূত / লূত জাতি ধ্বংস | Retain 51:31–37 as the angels' mission announcement and 54:33–40 as the direct Lot warning/rescue/destruction narrative. Keep the phases distinct. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয় | Remove all Batch 06 references; this is a retrospective collection, not a single event. |
+| 71 | ফেরাউনের দরবারে | Retain 51:38–40 and 54:41–42 only as concise supporting summaries; do not treat them as detailed new confrontations. |
+| 82 | তূরে 40 দিন | Remove 53:36–42; these are general scripture/prophetic principles, not the forty-night appointment. |
+| 117 | উপমায় বর্ণিত ঘটনা | Move 57:20, 59:15–17, and 59:21 to the parable/allegory register; add 48:29 and 49:12 as analogies. |
+| 148 | মিরাজ/ইসরা | Retain 53:5–18 as the Prophet's revelatory vision/encounter, but rename neutrally; the exact identification and details of Mi'raj are tafsir-based and should be noted as such. |
+| 151 | মক্কার কাফেরদের আপত্তি | Remove all Batch 06 references; thematic collection, not one event. |
+| 152 | চাঁদ দ্বিখণ্ডিত | Retain 54:1–3 as the direct sign reference; note interpretive discussion about its timing/meaning without adding unsupported detail. |
+| 159 | বদর যুদ্ধ | Retain 54:43–46 only as a prophecy/warning that the deniers' assembly would be defeated; do not treat it as a detailed Badr battle narrative. |
+| 162 | বনু নাদির/কুরাইজা | Retain 59:2–5 as the expulsion scene, 59:6–7 as the fay aftermath, and 59:11–14 as the hypocrites' failed support promise. Remove 59:8–10, which are collective descriptions/prayers, not a single event. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove 57:16; general exhortation, not a bounded event. |
+| 166 | জিহার | Retain 58:1–4 as the complaint and legal resolution. |
+| 175–176 | হুদাইবিয়া / বাইয়াতে রিদওয়ান | Keep 48:10 and 48:18 as parallel references to one pledge; combine with 48:24–27, 60:10–11 and 57:10 only as contextual support with caveats. Do not duplicate the pledge as a separate event. |
+| 177 | খাইবার | Retain 48:15–17 and 48:19–21 only as a campaign/spoils context; “Khaybar” is external historical identification and should be sourced. |
+| 182 | সাহাবীদের প্রশ্নোত্তর | Remove 58:11–13; these are general gathering/consultation rules, not a named question-answer incident. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ | Remove 58:8 and 58:14–19 as a historical event; 58:18 is a future false-oath scene and should move to the eschatological register. |
+| 189 | হাতিবের গোপন চিঠি | Retain 60:1–3; the name “Hatib ibn Abi Balta'ah” is external asbab identification, not Qur'anic wording. |
+| 199 | রূহ ছিনিয়ে নেওয়া | Retain 56:83–94 only as the death/afterlife transition and three possible outcomes; rename, because the passage does not describe angels extracting a named soul. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য | Retain 52:9–16 and 56:1–10 as future cosmic/judgment scenes; 52:45–46 may remain as a warning reference, not a detailed scene. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 55:31–45, 56:7–14, 57:12–15, 58:6 and 58:18, and 50:20–44 only where they directly depict gathering/judgment; avoid duplicate refs with distinct Hell/Paradise scene headings. Remove 60:3, a general family-accountability statement. |
+| 216 | পুলসিরাত | Remove 57:12–13; these describe the light/barrier between believers and hypocrites, not an explicit Sirat bridge. |
+| 220 | যাক্কুম-হামিম | Retain 56:51–56 as the direct Zaqqum/boiling-drink passage. |
+| 223 | ইবলিসের ভাষণ | Remove 59:15–17; this is a parable about Satan's disavowal, not a direct speech by Iblis in a narrated event. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তি | Retain 52:11–16, 54:47–48, 55:37–45, 56:41–56, and 58:18 only as relevant future scenes; 58:6 is resurrection/records, not Hell dialogue. |
+| 227 | জান্নাতে চিরযৌবন | Retain 56:15–26 as the future Paradise scene; keep the heading neutral because “eternal youth” is not the wording of these verses. |
+| 230 | জান্নাতবাসীদের সংলাপ ও বর্ণনা | Retain 51:15–19, 52:17–28, 54:54–55, 55:46–76, and 56:27–40; remove 55:77–78, which are closing praise, not Paradise description. |
+
+### Additional Batch 06 event entries required
+
+- **51:24–30 — Abraham's angelic guests and glad tidings of Isaac.**
+- **51:31–37 — angels announce their mission to Lot's people and the rescue of believers.**
+- **51:38–40 and 54:41–42 — concise Moses/Pharaoh summary references.**
+- **51:41–42 — 'Ad destroyed by violent wind; 51:43–45 — Thamud seized by the blast.**
+- **53:5–18 — the Prophet's revelatory vision/encounter; retain interpretive caveats about the exact Mi'raj identification.**
+- **54:1–3 — Moon-splitting sign reference.**
+- **57:10 — pre-/post-Victory historical dividing point, with ambiguity over the exact “Victory”.**
+- **58:1–4 — zihar complaint; the woman's identity is external asbab context.**
+- **59:2–14 — Banu Nadir expulsion, fay aftermath, and failed hypocrite support promise.**
+- **60:4–6 — Abraham's disavowal/prayer model, distinct from the idol-breaking scene.**
+- **60:10–11 — emigrant women and treaty-related legal context, not a named individual migration.**
+
+**Reconciliation status:** this is the Batch 06 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 441-verse partition remain to be generated and validated.
