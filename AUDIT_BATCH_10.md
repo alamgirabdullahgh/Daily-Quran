@@ -117,3 +117,19 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 2. **Chronology:** this passage does not by itself establish whether the night is the first revelation night or a recurring annual decree night; avoid conflating it with 96:1–5 without evidence.
 
 **Surah 97 status:** all 5 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 98–100 are reviewed.
+
+
+## Surah 98 — complete verse-by-verse disposition (8/8 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 98:1–5 | Non-event | General statement about the People of the Book and polytheists awaiting clear proof, the Messenger reciting purified pages, and the core requirements of worship. This is mission/doctrine, not a particular revelation gathering. |
+| 98:6 | Eschatological promise, not a bounded scene | General promise of enduring Hell for disbelievers. |
+| 98:7–8 | Eschatological promise, not a bounded scene | General promise of Gardens and divine pleasure for believers; no narrated entry or dialogue scene. |
+
+### Surah 98 main/supporting verse decisions
+
+1. **Messenger and purified pages:** 98:1–5 is a general description of the Messenger's mission, not the first-revelation or Laylat al-Qadr scene.
+2. **Hell/Paradise:** 98:6–8 are general final-destination promises, not developed scenes.
+
+**Surah 98 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 99–100 are reviewed.
