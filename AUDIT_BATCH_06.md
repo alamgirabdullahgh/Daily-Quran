@@ -187,3 +187,27 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 4. **Noah/Abraham/Jesus:** 57:25–27 is a collective prophetic summary, not separate event narratives.
 
 **Surah 57 status:** all 29 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 58–60 are reviewed.
+
+
+## Surah 58 — complete verse-by-verse disposition (22/22 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 58:1–4 | Event — a woman disputes with the Prophet about her husband's zihar and Allah reveals the ruling | A specific woman brings her complaint to the Prophet and Allah hears the exchange; the legal ruling and expiation follow. The woman's name is not stated in the Qur'an; “Khawla bint Tha'labah” is external asbab identification and should be labelled accordingly. |
+| 58:5 | Non-event / general warning | General warning to those who oppose Allah and His Messenger. |
+| 58:6 | Eschatological scene/reference — all are raised and informed of their deeds | Future resurrection and disclosure of recorded deeds. |
+| 58:7 | Eschatological reference / general doctrine | Allah's knowledge of private conversation and universal presence; no specific secret meeting. |
+| 58:8–10 | Non-event | General prohibition of sinful whispering and instruction to converse in righteousness. |
+| 58:11–13 | Non-event / legal etiquette | Rules for making room in gatherings, rising, and charity before private consultation; no named gathering is narrated. |
+| 58:14–17 | Non-event | General description of hypocrites who ally with a hostile group, use oaths as shields, and face punishment. |
+| 58:18 | Eschatological scene — hypocrites swear falsely on the Day of Resurrection | Future gathering and false oath before Allah. |
+| 58:19–21 | Non-event / general promise | Satan's influence, the defeat of those opposing Allah, and the general promise of victory for Allah and His messengers. |
+| 58:22 | Non-event / general believer description and Paradise promise | General description of believers who do not ally with those opposing Allah and the promise of Gardens; no bounded scene. |
+
+### Surah 58 main/supporting verse decisions
+
+1. **Zihar complaint:** 58:1 is the direct complaint scene; 58:2–4 give the ruling and expiation. The woman's identity is external asbab context.
+2. **Private consultation charity:** 58:12–13 is a general legal instruction, not a named event.
+3. **Future scenes:** 58:6 and 58:18 are resurrection/judgment scenes; 58:22 is a general Paradise promise.
+
+**Surah 58 status:** all 22 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 59–60 are reviewed.
