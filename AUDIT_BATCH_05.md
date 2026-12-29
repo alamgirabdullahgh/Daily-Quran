@@ -242,3 +242,34 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 3. **Two groups fighting:** 49:9–10 is a conditional community rule, not a specific civil conflict.
 
 **Surah 49 status:** all 18 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 50 is reviewed.
+
+
+## Surah 50 — complete verse-by-verse disposition (45/45 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 50:1–5 | Non-event | Qur'anic oath and resurrection denial; no bounded episode. |
+| 50:6–11 | Non-event | Heavens, earth, mountains, plants, rain, and dead land revived as general signs. |
+| 50:12–14 | Non-event / retrospective list | Noah's people, people of al-Rass, Thamud, 'Ad, Pharaoh, Lot, al-Aykah, and Tubba' are listed collectively; no single episode is narrated. |
+| 50:15 | Non-event | General argument that Allah is not fatigued by first creation and can recreate. |
+| 50:16 | Non-event | General statement of divine knowledge of human thoughts and closeness. |
+| 50:17–18 | Non-event | Recording angels and written speech as a general process, not one specific person's record scene. |
+| 50:19 | Eschatological/after-death scene — death agony arrives | A direct description of the moment of death and removal of the veil; keep in the death/afterlife register, not past history. |
+| 50:20–22 | Eschatological scene — trumpet, gathering, and unveiling of the truth | Future trumpet blast, each person brought with a driver and witness, and the veil removed. |
+| 50:23–29 | Eschatological scene — record presented, command to cast the denier into Hell, and dispute with Satan | Future judgment dialogue involving the record-keeper, the person, his companion, and Allah's response. Keep as one connected scene. |
+| 50:30 | Eschatological scene — Hell is asked whether it is full | Future dialogue with Hell. |
+| 50:31–35 | Eschatological scene — Paradise brought near and believers welcomed | Future Paradise presentation, entry, and promise of more. |
+| 50:36–38 | Non-event / retrospective and creation principle | Earlier stronger communities were destroyed; creation in six days and no fatigue are general statements. |
+| 50:39–40 | Non-event | Instruction to the Prophet to be patient and glorify Allah at specified times. |
+| 50:41–44 | Eschatological scene — caller summons people and earth splits for the gathering | Future call from a nearby place, terrifying sound, resurrection, and people emerging from the earth to assemble. |
+| 50:45 | Non-event | General instruction to warn through the Qur'an; not a specific gathering. |
+
+### Surah 50 main/supporting verse decisions
+
+1. **Prior communities:** 50:12–14 is a collective list; do not treat it as one “previous nations” event.
+2. **Death and resurrection:** 50:19–22 is a death/trumpet/gathering sequence; keep distinct from the judgment dialogue in 50:23–29.
+3. **Hell:** 50:30 is a separate future dialogue with Hell.
+4. **Paradise:** 50:31–35 is a future entry/welcome scene.
+5. **Final gathering:** 50:41–44 is the call, resurrection, and assembly scene.
+
+**Surah 50 status:** all 45 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 05 (Surahs 41–50; 416 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
