@@ -150,3 +150,22 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 3. **Creation signs:** 77:20–28 is general doctrine, not a specific creation or rainfall event.
 
 **Surah 77 status:** all 50 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 78–80 are reviewed.
+
+
+## Surah 78 — complete verse-by-verse disposition (40/40 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 78:1–5 | Non-event / warning | Disputants ask about the Great News and are warned that they will know; no bounded scene. |
+| 78:6–16 | Non-event | Earth, mountains, pairs, sleep, night/day, heavens, sun, rain, crops, and gardens as general creation signs. |
+| 78:17–20 | Eschatological scene — Day of Decision, trumpet, gathering, sky opening, and mountains moving | Future gathering and cosmic transformation. |
+| 78:21–30 | Eschatological scene — Hell awaits transgressors, with boiling water/pus and increased punishment | Future Hell entry, recompense, and rebuke. |
+| 78:31–36 | Eschatological scene — the God-fearing receive Gardens, companions, drink, and generous reward | Future Paradise reward. |
+| 78:37–40 | Eschatological scene — Spirit and angels stand in ranks, permission to speak is limited, and deniers regret their deeds | Future judgment, testimony, and regret. |
+
+### Surah 78 main/supporting verse decisions
+
+1. **Future judgment:** 78:17–20 is the gathering/cosmic transformation; 78:21–30 the Hell scene; 78:31–36 the Paradise scene; 78:37–40 the final judgment and regret.
+2. **Creation signs:** 78:6–16 is general creation doctrine, not separate historical events.
+
+**Surah 78 status:** all 40 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 79–80 are reviewed.
