@@ -109,3 +109,11 @@
 - Identified the principal Surah 2 narrative groups and kept future/eschatological scenes separate from past history.
 - Recorded non-Qur'anic identity cautions: the ruler in 2:258 and traveller in 2:259 are unnamed in the Qur'anic wording; traditional identifications must be labelled as external.
 - **Next required step:** reconcile each existing Surah 2 event heading against the source index's `মূল আয়াত` and parenthetical/supporting references; then produce corrected lists and rerun exact coverage/uniqueness checks. Surah 2 is not yet certified final, and Batch 01 remains OPEN.
+
+
+### 2026-12-29 — Surah 2 event-index reconciliation
+- Compared every existing event-heading section containing Surah 2 references against the full verse-level ledger.
+- Recorded main-versus-supporting corrections for Kaaba construction (2:127 principal; 2:125, 2:128–129 supporting), Jacob's final dialogue (2:133 principal; 2:132 context), qibla change (2:144 principal; 2:142–143 and 2:145–150 context), Talut/Jalut (2:246–250) and David's killing of Jalut (2:251).
+- Flagged false or thematic associations in creation, angels, Abraham's search, Mount Tur, parables, first revelation, People of the Book, hypocrites, general supplications, and eschatological headings.
+- Preserved the distinction between an actual future scene (2:166–167; 2:210) and generic doctrine/warnings.
+- The proposed corrections are documented in `AUDIT_BATCH_01.md`; the source event files have not yet been changed. Next: apply the audited Surah 2 corrections to the working branch, rebuild the binary lists from the corrected event set, and mechanically verify the partition. Batch 01 remains OPEN.
