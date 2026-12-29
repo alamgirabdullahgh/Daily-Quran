@@ -722,3 +722,55 @@ This section completes the first semantic sweep of every verse in Surah 4. “Ev
 6. **Moses and direct speech:** 4:164 contains a direct statement that Allah spoke to Moses, but it is embedded in a broad messenger summary. If kept as an event, use only for that narrow proposition and mark it as a retrospective reference.
 
 **Surah 4 completion status:** all 176 verses have now been read and assigned a provisional semantic disposition. This completes the verse sweep, not the final source-list correction or final partition certification. The next step is to continue the same full-text method for Surah 5, then finish all ten surahs before producing the final two partition files.
+
+
+## Surah 5 — complete verse-by-verse disposition (120/120 checked)
+
+The complete Bengali text of Surah 5 has been reviewed. The decisions below distinguish actual narrated scenes from general law, repeated community descriptions, retrospective summaries, and future judgment scenes. Any external identification remains explicitly provisional until independently sourced.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 5:1–2 | Non-event | Covenant, lawful animals, sacred rites, and conduct rules. |
+| 5:3 | Historical-context candidate only | The “today I have perfected your religion” clause is traditionally associated with the Farewell Pilgrimage context, but the verse is principally a mixed legal proclamation, not a narrated Hajj scene. If retained, index only that clause and mark the occasion as contextual/traditional identification; do not classify the whole verse as an event narrative. |
+| 5:4–6 | Non-event | Hunting, food, marriage, and purification rules. |
+| 5:7–10 | Non-event | Covenant reminder, justice exhortation, and general promise/threat. |
+| 5:11 | Event candidate — attempted harm thwarted | The verse explicitly recalls a group who intended to extend their hands against the believers and Allah restrained them. It is event-bearing, but the group and occasion are unnamed in the verse. Keep a neutral heading; any named incident must be supported by a reliable sabab/tafsir source. |
+| 5:12 | Event — covenant with Children of Israel | The covenant and appointment of twelve leaders are explicitly stated. 5:12 is the principal verse; 5:13 is a retrospective account of breach and consequences, not another covenant event. |
+| 5:13–19 | Non-event / retrospective and theological discourse | Covenant breach, recurring conduct, revelation, and general theological address; not one bounded episode. |
+| 5:20–26 | Event — Moses and the refusal to enter the Holy Land | A connected dialogue and response sequence: Moses recalls blessings and commands entry (5:20–21), the people refuse and cite the powerful inhabitants (5:22–24), Moses disavows authority over the rebellious group (5:25), and the forty-year wandering sentence is given (5:26). Keep together as one episode with verse roles distinguished. The identity of the land’s inhabitants is not named here. |
+| 5:27–31 | Event — two sons of Adam | Explicitly introduced as the true account of Adam’s two sons. Offering, threat, refusal to retaliate, murder, crow, burial lesson, and remorse form one connected episode. 5:27–30 are the main narrative; 5:31 is the crow/burial aftermath. Do not split into four unrelated events. |
+| 5:32 | Non-event / legal-moral principle | General rule about the sanctity of life, referring back to the story but not narrating a new event. |
+| 5:33–40 | Non-event / legal rulings | Legal penalties, repentance, theft, and general divine authority; no named case. |
+| 5:41–43 | Non-event / possible occasion context | Describes groups who distort words and approach for judgment, but does not identify one bounded case or named litigants. Do not assign a specific historical case without external evidence. |
+| 5:44–50 | Non-event / retrospective legal-theological summary | Torah, Gospel, Qur'anic judgment, and general legal exhortation; not one historical event. |
+| 5:51–57 | Non-event | General alliance and community guidance. |
+| 5:58–60 | Non-event / thematic polemic | Mockery of prayer and doctrinal argument; 5:60's transformed groups are a general polemical statement, not a narrated transformation scene. |
+| 5:61–69 | Non-event / thematic | General descriptions of concealed disbelief, misconduct, and People-of-the-Book obligations. |
+| 5:70–71 | Non-event / retrospective summary | Repeated pattern of messengers being denied or killed; not one specific killing or historical episode. |
+| 5:72–77 | Non-event / theological discourse | Jesus' message, doctrinal correction, and warning; not a narrated dialogue scene. |
+| 5:78–81 | Non-event / thematic retrospective | Condemnation of disobedience among Children of Israel; no single bounded event. |
+| 5:82–85 | Event candidate — group hears revelation and weeps | The passage depicts a group of Christians hearing the revelation, recognizing truth, weeping, professing belief, and receiving the promise of reward. It is a bounded response scene, though the people are unnamed in the Qur'anic wording. Any identification as a named delegation (e.g. an Abyssinian/Najashi delegation) is external and must be labelled as such. 5:82–84 are the principal response; 5:85 is the stated reward. |
+| 5:86–93 | Non-event | General disbelief/reward and dietary, oath, and intoxicant rules. |
+| 5:94–100 | Non-event / legal test | Hunting restrictions during ihram and general moral instruction; the test is prescribed, not narrated as one particular hunt. |
+| 5:101–105 | Non-event | Questions, earlier communities' errors, pagan customs, and general responsibility. |
+| 5:106–108 | Non-event / legal procedure | Witnesses and oaths concerning a will during travel; the text gives a rule, not a specific reported incident. |
+| 5:109 | Eschatological scene — gathering of messengers | A future scene in which Allah gathers the messengers and asks about the response they received. Keep in a future-judgment register, not past historical events. |
+| 5:110 | Eschatological scene — Allah addresses Jesus | The verse is explicitly framed as Allah speaking to Jesus on the Day of Judgment, recounting blessings and earthly signs. It is not the original performance of all the miracles listed. Index as a future retrospective address, not as the historical miracle events themselves. |
+| 5:111 | Event — disciples' response to the call to believe | The disciples' response is narrated. It is the opening phase of the connected table episode, but should be distinguished from the request and descent. |
+| 5:112–115 | Event — request for the table and divine answer | The disciples request a table from heaven, explain their reasons, Jesus supplicates, and Allah answers. Keep as one connected episode: 5:112–114 are request/supplication; 5:115 is the divine answer and warning. Do not confuse the request with proof that the table had already descended within 5:112–114. |
+| 5:116–119 | Eschatological scene — Allah questions Jesus | A future judgment dialogue: Allah asks whether Jesus told people to worship him and his mother; Jesus disavows it and answers; Allah gives the final judgment statement. 5:116–118 are the dialogue; 5:119 is the divine verdict/recompense context. This is not an earthly conversation. |
+| 5:120 | Non-event | General declaration of divine sovereignty. |
+
+### Surah 5 main/supporting verse decisions
+
+1. **Attempted harm against believers:** 5:11 is the direct verse. Keep the heading unnamed unless a reliable external source establishes the incident; do not add details absent from the verse.
+2. **Children of Israel covenant:** 5:12 is principal. 5:13 is retrospective breach/consequence and should be separately labelled as context, not another covenant event.
+3. **Refusal to enter the Holy Land:** retain 5:20–26 as one connected narrative; 5:20–25 are dialogue and refusal, 5:26 is the sentence of forty years' wandering.
+4. **Two sons of Adam:** retain 5:27–31 as one episode; 5:32 is a general moral/legal principle and should not be a main verse.
+5. **Christians hearing the Qur'an:** retain 5:82–85 as a bounded response scene, but keep the group unnamed in the main title unless an external source is cited.
+6. **The heavenly table:** distinguish 5:111 (disciples' faith response) from 5:112–115 (request and answer). Do not call the descent itself a completed event before 5:115.
+7. **Future scenes:** 5:109, 5:110, and 5:116–119 are eschatological, not historical episodes. Keep the messengers' gathering and the Jesus dialogue distinguishable; 5:110 is a separate retrospective address to Jesus, not a report of the original miracles.
+
+**Surah 5 completion status:** all 120 verses have received a provisional semantic disposition. The source event-list edits and final binary partition are still pending until the full Batch 01 review is complete.
