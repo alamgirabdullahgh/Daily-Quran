@@ -167,3 +167,44 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 4. **Succession promise:** 24:55 is a promise, not a discrete historical succession event.
 
 **Surah 24 status:** all 64 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 25–30 are reviewed.
+
+
+## Surah 25 — complete verse-by-verse disposition (77/77 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 25:1–10 | Non-event | Revelation, monotheism, and opponents' recurring objections to the Prophet. |
+| 25:11–14 | Eschatological scene — deniers see Hell from afar and are cast into a narrow place | Future punishment scene with cries and regret. |
+| 25:15–16 | Eschatological scene — Paradise contrasted with the promised punishment | Future reward scene; 25:15 poses the contrast and 25:16 describes the promised residence. |
+| 25:17–19 | Eschatological scene — alleged deities questioned and disavow their worshippers | Future gathering and dialogue between Allah and those worshipped besides Him. Keep in the judgment register. |
+| 25:20–21 | Non-event | General statement that earlier messengers were human and opponents demand to see angels/Allah. |
+| 25:22–26 | Eschatological scene — angels appear, heavens split, and true sovereignty is manifest | Future judgment scene; 25:22 is the angels' appearance, 25:25 the sky splitting, 25:26 the Day's sovereignty. |
+| 25:27–29 | Eschatological scene — wrongdoer regrets choosing a misleading friend | Future regret dialogue; the friend is unnamed and the passage is a general warning, but the scene is explicitly placed “that Day.” |
+| 25:30 | Event-linked statement — the Messenger complains that his people abandoned the Qur'an | A direct prophetic complaint, but no particular gathering or date is narrated. Keep as an event-context reference only if the index includes the Prophet's complaint; do not turn it into a separate historical incident. |
+| 25:31–33 | Non-event | General opposition pattern and revelation response. |
+| 25:34 | Eschatological scene — deniers gathered on their faces toward Hell | Future punishment scene. |
+| 25:35–36 | Event-linked retrospective summary — Moses and Aaron sent to a denying people and that people destroyed | A concise historical reference; 25:35 identifies the mission, 25:36 the command to deny and subsequent destruction. Cross-reference the detailed Moses/Pharaoh narrative; do not count as a separate plague event. |
+| 25:37 | Event-linked summary — Noah's people drowned | Direct retrospective reference to Noah's rejection and drowning. Use as a supporting parallel to the Noah event, not a separate flood. |
+| 25:38–39 | Non-event / retrospective summary | 'Ad, Thamud, the people of al-Rass, and other generations are listed collectively; no detailed episode. |
+| 25:40 | Event-linked retrospective reference — people pass by the town struck by evil rain | Likely refers to Lot's town in traditional interpretation, but the verse does not name it. Keep only as a supporting reference to the Lot narrative with an explicit contextual-identification caveat. |
+| 25:41–44 | Non-event | Mockery and general descriptions of deniers. |
+| 25:45–50 | Non-event | Shadow, night/day, wind, rain, and revival of dead land as recurring signs, not one natural event. |
+| 25:51–52 | Non-event | General prophetic mission and instruction to strive with the Qur'an. |
+| 25:53–54 | Non-event | Two seas and human creation/kinship as general signs. |
+| 25:55–60 | Non-event | General shirk, prophetic mission, and creation statements. |
+| 25:61–62 | Non-event | Celestial signs and night/day cycle. |
+| 25:63–74 | Non-event | General qualities and prayers of the servants of the Merciful; no single supplication scene. |
+| 25:75–76 | Eschatological scene — the patient are welcomed into high chambers with greeting and peace | Future Paradise reward and welcome. Keep in the future register. |
+| 25:77 | Non-event | General statement about the consequence of rejecting the message and supplication. |
+
+### Surah 25 main/supporting verse decisions
+
+1. **Future Hell scenes:** 25:11–14, 25:17–19, 25:22–26, 25:27–29, and 25:34 are distinct future scenes; do not flatten them into one generic punishment event.
+2. **Moses and Noah:** 25:35–37 are retrospective summaries and should support the detailed events elsewhere, not create duplicate historical events.
+3. **Lot's town:** 25:40 may be linked to Lot only with a contextual/traditional identification note; the town is unnamed in the verse.
+4. **Paradise:** 25:15–16 and 25:75–76 are future promises/scenes; distinguish the general contrast from the explicit welcome in 25:75–76.
+5. **Natural signs:** 25:45–50 and 25:53–54 are general signs, not individual rain/shadow/sea events.
+
+**Surah 25 status:** all 77 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 26–30 are reviewed.
