@@ -209,3 +209,40 @@ Apply these corrections only to references from Surahs 101–110; preserve refer
 - **101:1–11, 102:6–8, 104:4–9 — future judgment and Hell scenes:** keep separate from historical events.
 
 **Reconciliation status:** this is the Batch 11 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 59-verse partition remain to be generated and validated.
+
+
+## Batch 11 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_11_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_11_EVENTS_CHATGPT.md) — historical event references and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের/সহায়ক আয়াত.
+- [BATCH_11_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_11_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_11_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_11_PARABLES_CHATGPT.md) — separate parable register; no standalone parable references were assigned.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 101 | 11 | 11 | 0 | 11 |
+| 102 | 8 | 3 | 5 | 8 |
+| 103 | 3 | 0 | 3 | 3 |
+| 104 | 9 | 6 | 3 | 9 |
+| 105 | 5 | 5 | 0 | 5 |
+| 106 | 4 | 0 | 4 | 4 |
+| 107 | 7 | 0 | 7 | 7 |
+| 108 | 3 | 0 | 3 | 3 |
+| 109 | 6 | 0 | 6 | 6 |
+| 110 | 3 | 3 | 0 | 3 |
+| **Total** | **59** | **28** | **31** | **59** |
+
+### Validation results
+
+- Event references: 28 lines / 28 unique references; no duplicate event references.
+- Non-event references: 31 lines / 31 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 101–110: 0.
+- Out-of-range references: 0.
+- Explicit parable register: 0 standalone entries.
+- Coverage equation: 28 + 31 = 59.
+
+**Batch 11 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 111–114 have been audited. The source-index correction ledger remains the guide for later global integration.
