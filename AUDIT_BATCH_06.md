@@ -234,3 +234,25 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 3. **Parables:** 59:15–17 and 59:21 are analogies, not historical events.
 
 **Surah 59 status:** all 24 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 60 is reviewed.
+
+
+## Surah 60 — complete verse-by-verse disposition (13/13 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 60:1–3 | Event-linked historical context — a believer secretly sends a message to the hostile Meccan side | The passage refers to a believer who sends them affection/news despite their expulsion of the Prophet and believers. The person is not named in the Qur'an; “Hatib ibn Abi Balta'ah” is external asbab identification. Keep as a contextual event reference, not a detailed letter-delivery narrative. |
+| 60:4–6 | Event — Abraham and his companions disavow their people's idolatry and pray for steadfastness | Direct statement of Abraham's disavowal and the companions' model, with a prayer for believers. Keep as one connected speech/prayer scene; Abraham's statement to his father is explicitly excepted. |
+| 60:7 | Non-event / future possibility | Promise that Allah may create affection between former enemies; not a completed reconciliation event. |
+| 60:8–9 | Non-event / general legal principle | General rules for kindness/justice toward non-hostile people and prohibition of alliance with those who fight/expel believers. |
+| 60:10–11 | Event-linked legal context — believing women migrate and are not returned to disbelieving husbands | The passage addresses women who migrate to the Muslim community and the legal consequences for marriages/dowries. It is connected to the Hudaybiyyah treaty context, but no individual woman is named; keep as historical/legal context, not a single named migration scene. |
+| 60:12 | Non-event / general pledge instruction | Instruction for accepting women's pledge under specified conditions; the verse itself is a general rule, not a narrated specific pledge ceremony. |
+| 60:13 | Non-event | General prohibition of alliance with a people under divine anger. |
+
+### Surah 60 main/supporting verse decisions
+
+1. **Secret message:** 60:1–3 is a historical-context reference; the person's identity is external asbab material, not Qur'anic wording.
+2. **Abraham's disavowal:** 60:4–6 is a connected model/prayer; do not conflate it with the separate Abraham idol-breaking episode.
+3. **Migrant women:** 60:10–11 is a legal/historical context related to treaty arrangements; it does not name individual women.
+4. **Women's pledge:** 60:12 is an instruction, not itself a narrated pledge event.
+
+**Surah 60 status:** all 13 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 06 (Surahs 51–60; 441 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
