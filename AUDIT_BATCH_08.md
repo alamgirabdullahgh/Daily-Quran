@@ -21,3 +21,26 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 3. **Noah's final complaint/prayer:** 71:21–28 is the rejection, punishment, and supplication phase.
 
 **Surah 71 status:** all 28 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 72–80 are reviewed.
+
+
+## Surah 72 — complete verse-by-verse disposition (28/28 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 72:1–15 | Event — a group of jinn hears the Qur'an, believes, and reports its experience to their people | The jinn listen to the recitation, affirm belief, reject shirk, describe their earlier assumptions and sky-listening practices, and distinguish the righteous from wrongdoers. Keep as one connected jinn-listening/response episode; their personal names and number are not stated. |
+| 72:16–17 | Non-event / conditional promise and warning | If people remain upright, abundant water is promised as a test; turning away brings hardship. This is a general conditional principle, not a particular rain event. |
+| 72:18 | Non-event | General instruction that mosques are for Allah's worship alone. |
+| 72:19–20 | Event-linked scene — jinn crowd around the Prophet as he stands to call upon Allah | A direct scene of jinn gathering around the Prophet's worship/recitation; it may be related to the listening episode in 72:1–15, but the exact relation is not specified. Keep as a linked scene, not a separate named group. |
+| 72:21–23 | Non-event / warning | The Prophet states he cannot independently harm/guide people and that disobedience brings Hell; general mission statement. |
+| 72:24 | Eschatological scene/reference — deniers see the promised punishment and realize their weakness | Future punishment becoming visible and the collapse of their perceived strength. |
+| 72:25 | Non-event / future timing statement | The Prophet does not know when the promised event will occur; timing belongs to Allah. |
+| 72:26–28 | Non-event | General doctrine of Allah's knowledge of the unseen and protection of revelation to chosen messengers. |
+
+### Surah 72 main/supporting verse decisions
+
+1. **Jinn listening:** 72:1–15 is the main account of the jinn hearing and believing.
+2. **Jinn crowding:** 72:19 is a direct scene, but its exact relation to 72:1–15 is uncertain; retain as linked context with a caveat.
+3. **Future punishment:** 72:24 is a future scene/reference; 72:25 is only a timing statement.
+4. **Water:** 72:16–17 is conditional teaching, not a historical rainfall event.
+
+**Surah 72 status:** all 28 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 73–80 are reviewed.
