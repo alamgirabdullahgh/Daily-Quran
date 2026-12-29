@@ -133,3 +133,18 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 2. **Hell/Paradise:** 98:6–8 are general final-destination promises, not developed scenes.
 
 **Surah 98 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 99–100 are reviewed.
+
+
+## Surah 99 — complete verse-by-verse disposition (8/8 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 99:1–5 | Eschatological scene — earth convulses, expels its burdens, and reports its news by Allah's command | Future cosmic upheaval and the earth's testimony. |
+| 99:6–8 | Eschatological scene — people emerge in separate groups and see every atom's weight of good or evil | Future gathering and exact disclosure/recompense of deeds. |
+
+### Surah 99 main/supporting verse decisions
+
+1. **Earth's convulsion/testimony:** 99:1–5 is one future scene.
+2. **Deeds displayed:** 99:6–8 is the outcome/accountability phase of the same future Day.
+
+**Surah 99 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 100 is reviewed.
