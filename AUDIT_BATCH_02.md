@@ -334,3 +334,48 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 6. **Future scenes:** 18:47–49, 18:52–53, 18:99–102, and 18:107–108 belong in the eschatological register.
 
 **Surah 18 status:** all 110 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 19–20 are reviewed.
+
+
+## Surah 19 — complete verse-by-verse disposition (98/98 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 19:1 | Non-event | Opening disjointed letters. |
+| 19:2–6 | Event — Zakariya's private supplication for an heir | Direct prayer scene: Zakariya calls privately, describes old age and his wife's barrenness, and asks for a successor. |
+| 19:7–10 | Event — glad tidings of Yahya and the sign given to Zakariya | Divine announcement, Zakariya's question, and the sign of three days without speaking to people while remaining healthy. |
+| 19:11 | Event aftermath — Zakariya signals his people to glorify Allah | Zakariya leaves the sanctuary/chamber and gestures to his people. Keep as supporting continuation, not a separate independent event. |
+| 19:12–15 | Event-linked account — Yahya's early life and virtues | Yahya is commanded to hold the Book, receives wisdom as a child, and is described as dutiful. 19:15 gives the blessing of peace on his birth, death, and resurrection; keep as a life-summary/support, not a separate birth scene. |
+| 19:16–21 | Event — Maryam withdraws and receives the announcement of Jesus | Maryam separates from her family, the spirit appears in human form, she seeks refuge, and the messenger announces a pure son. |
+| 19:22–26 | Event — Maryam's pregnancy, labour, and provision at the palm tree | She withdraws while pregnant, experiences labour, receives reassurance and provision of water/dates, and is instructed not to speak. |
+| 19:27–33 | Event — Maryam returns with Jesus and the infant speaks | Maryam presents the child, her people accuse her, she points to the infant, and Jesus speaks from the cradle. 19:30–33 are the principal cradle-speech verses. |
+| 19:34–40 | Non-event / theological and future warning | Jesus' true status, divine rejection of taking a son, and warning about the Day of Regret; no bounded earthly scene. |
+| 19:41–48 | Event — Abraham disputes with his father about idol worship | Abraham advises his father, the father threatens him, and Abraham responds peacefully and withdraws. |
+| 19:49–50 | Event aftermath — Abraham separates from his people and is granted Isaac and Jacob | Direct statement of withdrawal and the gift of descendants/prophethood. Keep as continuation of the father-dispute narrative. |
+| 19:51–53 | Event — Moses is called from the side of the Mount and Aaron is granted as prophet | 19:51 identifies Moses; 19:52 directly describes the call from the right side of the Mount and private address; 19:53 mentions Aaron being granted as a prophet. Keep as a concise historical reference, not a full Exodus scene. |
+| 19:54–55 | Non-event / character description | Ismail's truthfulness and instructions to his family are described generally; no bounded event. |
+| 19:56–57 | Event-linked retrospective statement — Idris raised to a high station | A brief historical/prophetic reference. The verse does not narrate the mechanism or circumstances; keep as a narrowly titled summary reference only. |
+| 19:58 | Non-event / prophetic-history summary | Collective description of prophets and their response to revelation; not one episode. |
+| 19:59–63 | Non-event / general warning and Paradise promise | Later generations' neglect, repentance, and promised Paradise; no bounded scene. |
+| 19:64–65 | Non-event | Statement about the angels' descent by Allah's command and divine lordship; not a particular Gabriel visit. |
+| 19:66–72 | Eschatological scene — resurrection, gathering, and passage to Hell | People question resurrection; Allah gathers them with devils, selects the most rebellious, and declares that all will approach Hell, then saves the righteous and leaves wrongdoers. Keep in a future-judgment register. |
+| 19:73–79 | Non-event | General debate, warning, and a person boasting of wealth/children; no narrated specific encounter. |
+| 19:80–82 | Eschatological scene — false gods disavow their worshippers | Future disclosure that alleged deities will deny the worship and become opponents. Keep as a future scene, not historical idol worship. |
+| 19:83–84 | Non-event | General statement about devils inciting disbelievers and the appointed term. |
+| 19:85–87 | Eschatological scene — the righteous gathered as honoured guests and criminals driven thirsty | Future gathering of the God-fearing and criminals; intercession is restricted. Keep as a distinct future scene. |
+| 19:88–92 | Eschatological warning — cosmic reaction to the claim that Allah has a son | The verses describe the enormity of the claim and the threatened cosmic rupture; this is a future-oriented warning/scene, not a past event. |
+| 19:93–95 | Eschatological scene — all creatures come individually before Allah | Universal servitude, divine enumeration, and individual arrival on the Day of Resurrection. Keep in the future register. |
+| 19:96–97 | Non-event | General promise of love for believers and the Qur'an made easy for warning. |
+| 19:98 | Non-event / retrospective summary | Earlier generations' destruction is mentioned collectively without a named community or bounded episode. |
+
+### Surah 19 main/supporting verse decisions
+
+1. **Zakariya/Yahya:** 19:2–6 is the supplication; 19:7–10 is the announcement/sign; 19:11 is the gesture to the people; 19:12–15 is Yahya's early-life description. Keep these as phases of one connected account.
+2. **Maryam/Jesus:** 19:16–21 is the annunciation; 19:22–26 the pregnancy/labour and palm-tree provision; 19:27–33 the return and cradle speech. Keep distinct phases, with 19:30–33 principal for the speech itself.
+3. **Abraham and his father:** 19:41–48 is the dispute; 19:49–50 is the withdrawal and gift of descendants.
+4. **Moses:** 19:52 is the direct Mount-call reference; 19:51 and 19:53 are identification/context.
+5. **Idris:** 19:56–57 is only a concise summary; do not invent a detailed ascent narrative.
+6. **Future scenes:** 19:66–72, 19:80–82, 19:85–87, 19:88–92, and 19:93–95 are eschatological; keep distinct from historical events.
+
+**Surah 19 status:** all 98 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 20 is reviewed.
