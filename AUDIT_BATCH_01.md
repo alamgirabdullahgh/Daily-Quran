@@ -1183,3 +1183,40 @@ These are not safely represented by the current heading structure and need a new
 - **5:3 — perfection-of-religion proclamation:** if retained as an event-context entry, label the Farewell Pilgrimage association as contextual/traditional and isolate the proclamation clause.
 
 **Reconciliation status:** this is the exact Batch 01 correction ledger. It is not yet the applied source edit. The original minified index and generated lists remain unchanged pending final review of the cross-batch event headings and preservation of all references from Surahs 11–114.
+
+
+## Batch 01 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_01_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_01_EVENTS_CHATGPT.md) — historical/terrestrial events and a separate future/eschatological-scene section, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_01_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_01_NON_EVENTS_CHATGPT.md) — complementary non-event verses, by surah.
+- [BATCH_01_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_01_PARABLES_CHATGPT.md) — parables and ambiguous illustrative passages, separately registered and included in the binary non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 1 | 7 | 0 | 7 | 7 |
+| 2 | 286 | 69 | 217 | 286 |
+| 3 | 200 | 45 | 155 | 200 |
+| 4 | 176 | 24 | 152 | 176 |
+| 5 | 120 | 30 | 90 | 120 |
+| 6 | 165 | 22 | 143 | 165 |
+| 7 | 206 | 117 | 89 | 206 |
+| 8 | 75 | 33 | 42 | 75 |
+| 9 | 129 | 39 | 90 | 129 |
+| 10 | 109 | 28 | 81 | 109 |
+| **Total** | **1,473** | **407** | **1,066** | **1,473** |
+
+### Validation results
+
+- Event references: 407 lines / 407 unique references; no duplicate event references.
+- Non-event references: 1,066 lines / 1,066 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 1–10: 0.
+- Out-of-range references: 0.
+- Parable-register references: 20; all 20 are also correctly present in the non-event complement.
+- Coverage equation: 407 + 1,066 = 1,473.
+
+**Batch 01 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 11–114 have been audited. The exact source-index correction ledger above remains the guide for a later global integration pass; all later batches must use the same rules and keep their own validated partition.
