@@ -195,3 +195,29 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 3. **Angel taking souls:** 47:27–28 is a death/judgment scene, not a named historical execution.
 
 **Surah 47 status:** all 38 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 48–50 are reviewed.
+
+
+## Surah 48 — complete verse-by-verse disposition (29/29 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 48:1–3 | Non-event / divine promise | Clear victory and forgiveness are promised; no action scene is narrated in these verses. |
+| 48:4–6 | Eschatological promise/description | Tranquillity is sent to believers, who are promised Gardens; hypocrites and idolaters are threatened with punishment. This is a promise, not a bounded future scene. |
+| 48:7–9 | Non-event | General divine sovereignty and the Prophet's mission. |
+| 48:10 | Event — pledge of allegiance under the Prophet's hand (Bay'at al-Ridwan) | Direct reference to those who pledged allegiance to the Prophet; keep as the principal verse. The name “Bay'at al-Ridwan” is historical terminology, not the verse's wording. |
+| 48:11–17 | Non-event / contextual address to Bedouin absentees | Describes those who stayed behind, their excuses, and a future call to fight a powerful people; no specific battle is narrated. |
+| 48:18–20 | Event — pledge under the tree and the immediate/future spoils promised to believers | 48:18 directly recalls the pledge under the tree and divine approval; 48:19–20 mention spoils and the enemy's restrained hands. Keep 48:18 principal and 48:19–20 supporting context; do not assign a specific campaign without external historical sourcing. |
+| 48:21–23 | Non-event / future victory promise and general divine pattern | A victory not yet attained is promised and the established divine pattern is stated; not a completed battle. |
+| 48:24–26 | Event — restraint of fighting at Mecca and the Hudaybiyyah context | Allah restrains both sides' hands after giving the believers power over the opposing group; the Sacred Mosque is obstructed and sacrifice animals are prevented from reaching their place. The treaty/Hudaybiyyah identification is contextual historical interpretation; the verses do not name the treaty. |
+| 48:27 | Event-linked prophecy — safe entry into the Sacred Mosque | The Prophet's true vision of entering the Sacred Mosque safely is recalled and promised. This is a fulfilled prophecy/related to the Hudaybiyyah-to-entry sequence, not a narrated entry action. |
+| 48:28 | Non-event | General statement of the Prophet's mission and religion's victory. |
+| 48:29 | Non-event / believer description | General description of the Prophet and companions; no specific prayer gathering is narrated. |
+
+### Surah 48 main/supporting verse decisions
+
+1. **Pledge under the tree:** 48:10 and 48:18 are parallel references to the same pledge; keep one event with 48:18 as the explicit “under the tree” reference and 48:10 as the pledge principle, avoiding duplicate event counts.
+2. **Hudaybiyyah:** 48:24–26 is the restraint/obstruction context; the treaty name is external historical identification.
+3. **Safe entry vision:** 48:27 is a prophecy/fulfilment reference, not the actual entry scene.
+4. **Spoils:** 48:19–20 mention spoils and future victories; do not assign a named campaign without reliable external evidence.
+
+**Surah 48 status:** all 29 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 49–50 are reviewed.
