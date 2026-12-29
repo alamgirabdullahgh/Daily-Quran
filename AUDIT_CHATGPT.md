@@ -336,3 +336,17 @@
 | 89 | 30 | 13 | 17 | 30 |
 | 90 | 20 | 0 | 20 | 20 |
 - Next: begin Batch 10 (Surahs 91–100) with the same full verse-by-verse method.
+
+
+## Latest continuation checkpoint — Batch 01 semantic sweeps
+
+- Surah 4: 176/176 verses dispositioned and saved.
+- Surah 5: 120/120 verses dispositioned and saved.
+- Surah 6: 165/165 verses dispositioned and saved.
+- Surah 7: 206/206 verses dispositioned and saved.
+- Surah 8: 75/75 verses dispositioned and saved.
+- Surah 9: 129/129 verses dispositioned and saved.
+- Surah 10: 109/109 verses dispositioned and saved.
+- The full verse-by-verse dispositions and the “মূল আয়াত” vs “সমপর্যায়ের আয়াত” boundaries are in `AUDIT_BATCH_01.md`.
+- Latest saved audit commit: `eaf308f4fe381c94e20c7ab714b19e13540f8a34`.
+- **Batch 01 is not certified complete yet.** Remaining work: reconcile every event heading against these dispositions; apply exact verse additions/removals while preserving the source's main/supporting sections; deduplicate repeated refs; generate the two final ChatGPT lists; then rerun coverage, exclusivity and reference-format validation. Only after that may Batch 02 begin.
