@@ -1632,3 +1632,74 @@ All 75 verses were checked against the Bengali source text. This surah is strong
 14. Keep 8:72–75 as community law and migration relations, not a single Hijrah event.
 
 **Status after this sweep:** all 75 verses of Surah 8 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
+
+
+## Surah 9 — complete verse-by-verse semantic disposition (second sweep)
+
+All 129 verses were checked against the Bengali source text. The surah contains several identifiable historical contexts (the public treaty notice, Hunayn, Tabuk, the cave during Hijrah, Masjid al-Dirar and the three who remained behind), alongside extensive legal, exhortative and thematic discourse.
+
+| Verse(s) | Disposition | Reason / boundary |
+|---|---|---|
+| 9:1–6 | Event | Public disavowal/treaty notice to specified polytheist groups, with a four-month period, proclamation at the major Hajj and safe-conduct for a person seeking to hear the message. Treat as one public declaration/treaty episode; 9:5 is a legal consequence within that proclamation, not an unrelated battle. |
+| 9:7–10 | Non-event / treaty context | General conditions of treaty fidelity and the conduct of treaty-breakers; not a new named incident. |
+| 9:11–16 | Event-linked exhortation / historical dispute context | Refers to broken oaths, attempts to expel the Messenger and the believers' response. 9:13–14 is directly linked to a specific conflict context, but do not invent the full campaign chronology from these verses alone. |
+| 9:17–24 | Non-event | Mosque eligibility, Hajj service, faith, migration and allegiance principles. |
+| 9:25–27 | Event | Hunayn: believers' numerical confidence, retreat, divine reassurance/reinforcement and acceptance of repentance. 9:25–26 are the battle core; 9:27 is the aftermath/forgiveness. |
+| 9:28–37 | Non-event | Sanctuary access, jizyah, doctrinal polemic, wealth, sacred months and calendar manipulation; not a single campaign. |
+| 9:38–41 | Event-linked, Tabuk mobilisation | Call to march, reluctance, warning and the instruction to go with available resources. 9:40 is a separate, explicit Hijrah cave scene and should not be subsumed under Tabuk. |
+| 9:42–49 | Event-linked, pre-Tabuk excuses | Excuses and reluctance before the expedition; this is the mobilisation/permission phase, not a battlefield report. 9:43 is a rebuke about granting permission. |
+| 9:50–57 | Non-event / thematic | Recurring hypocrite reactions, suspicion and social conduct; not one episode. |
+| 9:58–60 | Non-event / thematic and legal | Criticism over distribution and the categories of zakat recipients; not a single incident. |
+| 9:61–64 | Event-linked polemic, not a complete scene | Reports that some people hurt the Prophet and that a surah may expose concealed matters. The wording is generalized; any named speaker/incident requires external sourcing. |
+| 9:65–66 | Event-linked, anonymous mockery incident | A group claims they were joking after mocking Allah, verses and the Messenger. This can be a bounded anonymous incident, but no names or exact words beyond the verse should be invented. |
+| 9:67–73 | Non-event / thematic | General descriptions of hypocrites and believers, and broad commands to strive; not a single episode. |
+| 9:74 | Event-linked, anonymous utterance | Refers to a statement of disbelief after professed Islam and a frustrated intention; specific identity and details require an external report. Do not merge with every hypocrite description in 9:67–73. |
+| 9:75–78 | Event-linked, anonymous vow and breach | A group promises charity if given wealth, then withholds it and incurs hypocrisy. The Qur'an does not name the individual; keep separate from the mockery incident in 9:79. |
+| 9:79 | Event-linked, charity-mockery incident | Some mock believers who give generously and those who can give only their labour. This is a distinct conduct incident, though the mockers are unnamed. |
+| 9:80 | Non-event / general rule | General statement about seeking forgiveness for persistent rejecters. |
+| 9:81–89 | Event-linked, Tabuk non-participation and aftermath | People remain behind, justify their absence and are contrasted with the Messenger and believers who went. 9:81–83 describe the refusal/response; 9:84 gives the funeral-prayer prohibition for a hypocrite; 9:85–89 are continuing discourse. Keep phases separate and do not label all verses as one battlefield event. |
+| 9:90–96 | Event-linked, Tabuk excuses/return | Bedouin excuses, the unable and poor, and the excuses made on return; these are expedition-related social aftermath, not fighting scenes. |
+| 9:97–101 | Non-event / thematic | General characteristics of Bedouins, early emigrants/helpers and hypocrites. |
+| 9:102–106 | Event-linked, repentance of a group | Some acknowledge mixed good/bad deeds and await Allah's decision; 9:106 describes those whose matter is deferred. The verses do not give a full named roster here; any identification needs source support. |
+| 9:107–110 | Event | Masjid al-Dirar: construction with harmful intent, the Prophet's instruction not to stand there, and the building's unstable foundation analogy. 9:107–108 are the core; 9:109–110 explain the contrast/consequence. |
+| 9:111–112 | Non-event | General covenant and qualities of believers, not a specific battle or martyrdom episode. |
+| 9:113–115 | Retrospective Abraham reference / non-event | Abraham's earlier request for forgiveness and subsequent disavowal are recalled as an explanation. 9:114 is not a new standalone episode of the destruction of prior nations. |
+| 9:116 | Non-event | General divine sovereignty and life/death statement. |
+| 9:117 | Event-linked, Tabuk hardship | Allah's mercy to the Prophet, Muhajirun and Ansar during the difficult expedition; expedition hardship context. |
+| 9:118 | Event | The three whose matter was deferred, whose distress culminated in repentance accepted by Allah. This is a specific connected episode in the Tabuk aftermath; keep separate from the broader hardship of 9:117 while cross-linking them. |
+| 9:119 | Non-event | General command to be with the truthful. |
+| 9:120–122 | Non-event / expedition principles | General reward for hardship and the rule that not all believers should go out; not a report of one named expedition. |
+| 9:123–127 | Non-event / recurring hypocrite response | General instruction and recurring reactions to revelation. |
+| 9:128–129 | Non-event | General description of the Messenger's compassion and declaration of trust in Allah. 9:129 is not a reference to the Throne, Kursi or Preserved Tablet. |
+
+### Surah 9 — main verse vs “সমপর্যায়ের আয়াত” boundaries
+
+- **Public treaty notice:** 9:1–6 form one declaration sequence. 9:1–3 are the notice/proclamation, 9:4 protects faithful treaty partners, and 9:5–6 describe subsequent rules and safe-conduct. Keep the distinct functions visible rather than treating every verse as a battle scene.
+- **Hunayn:** 9:25–26 are the principal battle scene; 9:27 is the aftermath/repentance consequence.
+- **Hijrah cave:** 9:40 is the principal and explicit cave scene. Do not mix it with Tabuk merely because 9:38–49 also discuss an expedition.
+- **Tabuk:** 9:38–49 is primarily mobilisation and excuses; 9:81–96 is non-participation/return and excuses; 9:117–118 is hardship and the three who remained behind. These are connected to the expedition but are not interchangeable.
+- **Masjid al-Dirar:** 9:107–108 are principal; 9:109–110 explain the moral contrast and outcome. Do not add 9:129.
+- **Hypocrite incidents:** 9:65–66 (mockery), 9:74 (anonymous utterance), 9:75–78 (vow and breach), and 9:79 (mockery of charity) should not be collapsed into one generic “hypocrites” event.
+- **Abraham:** 9:113–115 is retrospective doctrinal context; do not classify 9:114 as a new episode or as destruction of previous nations.
+
+### Surah 9 — correction ledger for later source-list editing
+
+1. Keep 9:1–6 as the public treaty notice/proclamation sequence, with legal clauses distinguished from the announcement.
+2. Do not merge 9:7–10 into a new campaign; these are treaty principles.
+3. Keep 9:13–16 as conflict-related exhortation but do not invent a full battle narrative.
+4. Keep 9:25–27 as Hunayn, distinguishing battle core and aftermath.
+5. Remove 9:28 from the public proclamation event; it is a later sanctuary-access ruling.
+6. Keep 9:38–49 as Tabuk mobilisation/excuse material; do not treat all verses as battle actions.
+7. Keep 9:40 as the separate cave-of-Hijrah episode.
+8. Keep 9:50–60 as thematic/administrative discourse, not a named battle.
+9. Treat 9:61–64 as generalized polemic unless a specific incident is externally sourced.
+10. Keep 9:65–66 as an anonymous mockery incident; do not invent names.
+11. Separate 9:74, 9:75–78 and 9:79 into distinct anonymous incidents/themes.
+12. Keep 9:81–96 as Tabuk non-participation and aftermath, not as a single battlefield episode.
+13. Keep 9:102–106 as a deferred-repentance group context; avoid unsupported names.
+14. Keep 9:107–110 as Masjid al-Dirar.
+15. Remove 9:114 from any “destruction of prior nations” event; it is a retrospective Abraham explanation.
+16. Keep 9:117 and 9:118 linked but distinct in verse roles.
+17. Remove 9:129 from the Throne/Kursi/Lawh Mahfuz heading; it is a general declaration of trust.
+
+**Status after this sweep:** all 129 verses of Surah 9 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
