@@ -184,3 +184,22 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Paradise entry:** 89:27–30 is the tranquil soul's future return and welcome.
 
 **Surah 89 status:** all 30 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 90 is reviewed.
+
+
+## Surah 90 — complete verse-by-verse disposition (20/20 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 90:1–4 | Non-event | Oaths by the city, the Prophet's presence there, parent/child, and the general human condition of struggle. |
+| 90:5–10 | Non-event | General human arrogance, wealth, sight, speech, and guidance to two paths. |
+| 90:11–17 | Non-event / moral instruction | Freeing slaves, feeding the hungry/orphan/poor, faith, patience, and compassion; no named act of emancipation or feeding is narrated. |
+| 90:18 | Non-event / general reward promise | Those who follow these values are the people of the right; no developed Paradise scene. |
+| 90:19–20 | Eschatological punishment reference — deniers are enclosed by the Fire | Future punishment promise, not a detailed scene. |
+
+### Surah 90 main/supporting verse decisions
+
+1. **Freeing and feeding:** 90:11–17 is general moral instruction, not a specific emancipation or meal event.
+2. **Future Fire:** 90:19–20 is a general punishment promise, not a developed Hell dialogue.
+3. **City oath:** 90:1–4 is an oath/context statement, not a narrated event in the city.
+
+**Surah 90 status:** all 20 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 09 (Surahs 81–90; 304 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
