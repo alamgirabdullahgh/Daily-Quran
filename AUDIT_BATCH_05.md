@@ -110,3 +110,29 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 4. **Revelation night:** 44:3–6 is a revelation context statement, not a detailed first-revelation episode.
 
 **Surah 44 status:** all 59 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 45–50 are reviewed.
+
+
+## Surah 45 — complete verse-by-verse disposition (37/37 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 45:1–6 | Non-event | Revelation and natural signs in heavens, earth, human creation, animals, night/day, rain, and wind. |
+| 45:7–11 | Non-event / general warning | Repeated denial and mockery of revelation; no named encounter or bounded episode. |
+| 45:12–13 | Non-event | Sea and creation placed at human service as general signs. |
+| 45:14–15 | Non-event | Instruction to believers to forgive and principle of individual responsibility. |
+| 45:16–17 | Non-event / retrospective summary | Israelites received scripture, authority, and clear proofs, then disputed; no specific covenant or dispute scene is narrated. |
+| 45:18–20 | Non-event | General command to follow the revealed law and guidance. |
+| 45:21–23 | Non-event | General moral accountability and warning about following desire. |
+| 45:24–26 | Non-event | Resurrection denial and the general response that Allah gives life, causes death, and gathers people. |
+| 45:27–29 | Eschatological scene — every community kneels and receives its record | Future gathering, presentation of records, and exact recompense. Keep in the judgment register. |
+| 45:30 | Eschatological scene — believers enter their Lord's mercy | Future reward/entry scene. |
+| 45:31–35 | Eschatological scene — disbelievers questioned, their deeds exposed, and they remain in Hell | Future dialogue, exposure of deeds, and punishment. Keep in the future register. |
+| 45:36–37 | Non-event | Closing praise of Allah and declaration of His sovereignty. |
+
+### Surah 45 main/supporting verse decisions
+
+1. **Israelites and the Book:** 45:16–17 is a retrospective summary, not a specific historical event.
+2. **Future judgment:** 45:27–29, 45:30, and 45:31–35 are distinct judgment, Paradise, and Hell scenes.
+3. **Natural signs:** 45:4–6 and 45:12–13 are recurring signs, not individual weather/sea events.
+
+**Surah 45 status:** all 37 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 46–50 are reviewed.
