@@ -291,3 +291,41 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 5. **Hell/Paradise entry:** 39:71–72 and 39:73–75 are separate future scenes.
 
 **Surah 39 status:** all 75 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 40 is reviewed.
+
+
+## Surah 40 — complete verse-by-verse disposition (85/85 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 40:1–6 | Non-event / retrospective generalization | Revelation, divine attributes, and collective mention of earlier deniers; no single episode. |
+| 40:7–9 | Eschatological prayer/scene context | Angels bearing the Throne pray for believers and ask that they be admitted to Gardens; future Paradise promise, but primarily an angelic supplication. Keep in the future register if the index includes such scenes. |
+| 40:10–12 | Eschatological scene — disbelievers acknowledge their rejection and ask for another chance | Future call of regret, admission that they rejected faith, and acknowledgement that they accepted shirk when Allah alone was called. |
+| 40:13–15 | Non-event | General signs, revelation, and warning about the Day of Meeting. |
+| 40:16–17 | Eschatological scene — all appear before Allah and receive exact recompense | Future gathering, divine sovereignty, and no injustice in recompense. |
+| 40:18–20 | Eschatological scene — imminent judgment and truthful divine verdict | Future distress, no accepted intercessor, and Allah's just judgment. |
+| 40:21–22 | Non-event / retrospective warning | Earlier peoples were stronger but were seized because they rejected messengers; no named episode. |
+| 40:23–27 | Event — Moses is sent to Pharaoh, Haman, and Qarun; Pharaoh threatens to kill him | Moses comes with signs and clear authority; the leaders call him a magician/liar, Pharaoh orders his killing, and Moses seeks refuge in Allah. |
+| 40:28–44 | Event — the believing man from Pharaoh's family argues for Moses and warns his people | The believer, whose name is not given in the Qur'an, speaks in defence of Moses, recalls earlier messengers (including Joseph), warns of the Day of Calling, and urges his people to follow him. Keep as one extended speech within the Moses/Pharaoh confrontation. |
+| 40:45 | Event aftermath — Allah saves the believer from their plot | Direct statement that Allah protected him from their evil plans, while Pharaoh's people were overtaken by punishment. |
+| 40:46 | Eschatological scene — Pharaoh's people are exposed to the Fire morning and evening, then enter the greater punishment | The verse distinguishes an intermediate exposure from the Day of Resurrection's harsher punishment; keep in a future/after-death register. |
+| 40:47–50 | Eschatological scene — weak followers and arrogant leaders dispute in Hell; its keepers answer their plea | Future Hell dialogue and failed plea for relief. |
+| 40:51–52 | Eschatological promise/scene — messengers and believers aided, wrongdoers without excuse | Future support and the Day when excuses do not benefit wrongdoers. |
+| 40:53–54 | Non-event / retrospective summary | Moses receives guidance and the Israelites inherit the Book; a concise summary, not a new Sinai/Exodus episode. |
+| 40:55–60 | Non-event | General patience, forgiveness, resurrection certainty, and prayer instruction. |
+| 40:61–68 | Non-event | Creation, provision, life/death, and human development as general signs. |
+| 40:69–70 | Non-event | General condemnation of those who dispute revelation. |
+| 40:71–76 | Eschatological scene — deniers dragged in chains to boiling water and Hell | Future punishment, questioning about alleged partners, and entry through Hell's gates. |
+| 40:77–78 | Non-event / general prophetic-history statement | The Prophet is told to be patient; some messengers' stories are told and others are not. |
+| 40:79–81 | Non-event | Livestock, transport, and divine signs as general blessings. |
+| 40:82–83 | Non-event / retrospective summary | Earlier peoples' strength and rejection of messengers are described collectively; no specific event. |
+| 40:84–85 | Eschatological scene/reference — late belief after seeing punishment is useless | The wrongdoers profess faith only after seeing the punishment, but it no longer benefits them. Keep in the future register. |
+
+### Surah 40 main/supporting verse decisions
+
+1. **Moses/Pharaoh:** 40:23–27 is the mission and Pharaoh's threat; 40:28–44 is the believer's extended defence; 40:45 is his rescue. Keep as phases of one connected confrontation.
+2. **Believer from Pharaoh's family:** the Qur'an does not name him; “Hizqil” or other traditional names must be sourced and labelled external.
+3. **Joseph reference:** 40:34 is a retrospective statement about Joseph's earlier mission, not a new Joseph episode.
+4. **Pharaoh's punishment:** 40:46 is a future/after-death exposure scene; do not treat it as the historical drowning in the sea.
+5. **Future scenes:** 40:10–12, 40:16–20, 40:46–52, 40:71–76, and 40:84–85 belong in the eschatological register.
+
+**Surah 40 status:** all 85 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 04 (Surahs 31–40; 630 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
