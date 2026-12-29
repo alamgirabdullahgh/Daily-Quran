@@ -117,3 +117,10 @@
 - Flagged false or thematic associations in creation, angels, Abraham's search, Mount Tur, parables, first revelation, People of the Book, hypocrites, general supplications, and eschatological headings.
 - Preserved the distinction between an actual future scene (2:166–167; 2:210) and generic doctrine/warnings.
 - The proposed corrections are documented in `AUDIT_BATCH_01.md`; the source event files have not yet been changed. Next: apply the audited Surah 2 corrections to the working branch, rebuild the binary lists from the corrected event set, and mechanically verify the partition. Batch 01 remains OPEN.
+
+
+### 2026-12-29 continuation — Surah 3 first-pass event review
+- Compared every existing event-heading section containing Surah 3 references against the Bengali verse text.
+- Added corrections for Adam analogy (3:59), prophets' covenant (3:81–82), Jacob/Israel dietary statement (3:93), Maryam's birth and guardianship, Zakariya/Yahya annunciation, Jesus' signs and raising, Mubahala, Badr/Uhud, and Hamra al-Asad.
+- Recorded main-versus-supporting verse placement and cautioned against merging Badr, Uhud, and Hamra al-Asad or treating thematic/doctrinal passages as bounded events.
+- Surah 3 first pass is recorded but not certified: all 200 verses and the exact source event-list changes still need final reconciliation. Batch 01 remains OPEN.
