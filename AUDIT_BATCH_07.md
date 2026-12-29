@@ -96,3 +96,24 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Paradise:** 65:11 is a general promise, not a developed future scene.
 
 **Surah 65 status:** all 12 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 66–70 are reviewed.
+
+
+## Surah 66 — complete verse-by-verse disposition (12/12 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 66:1–2 | Event-linked household incident — the Prophet abstains from something lawful to please his wives and is given the oath-release ruling | Direct reference to a specific household situation; the lawful item and exact circumstances are not named in the Qur'an. Keep as one context-sensitive event with tafsir/sirah caveat. |
+| 66:3–5 | Event — the Prophet's private statement to one wife is disclosed and two wives are addressed | A specific confidential conversation, its disclosure, the Prophet's response, and a warning to the two wives. The wives are not named in the Qur'anic wording; traditional identifications (often Hafsa and Aisha) require external sourcing. |
+| 66:6 | Non-event / general instruction | Command to believers to protect themselves and their families from the Fire. |
+| 66:7 | Eschatological scene — disbelievers are told not to make excuses on the Day of Judgment | Future address and recompense; keep in the future register. |
+| 66:8 | Eschatological scene — believers' light moves before them and they pray for its completion | Future gathering, light, and supplication; keep in the future register. |
+| 66:9 | Non-event / general instruction | Command to the Prophet regarding opposition to disbelievers and hypocrites. |
+| 66:10–12 | Parable/examples — wives of Noah and Lot, Pharaoh's wife, and Maryam are examples for disbelievers/believers | These are moral examples, not narrated episodes in this passage. The historical stories are referenced, but the verses focus on the lesson drawn from their faith/disbelief. Keep in an examples register, not the event chronology. |
+
+### Surah 66 main/supporting verse decisions
+
+1. **Prophet's household incident:** 66:1–5 is one connected context; 66:3–4 is the direct confidential-conversation phase. Do not assert the identity of the wives without external source labels.
+2. **Future scenes:** 66:7–8 are distinct future scenes of regret and believers' light.
+3. **Examples:** 66:10–12 are moral exemplars, not separate narrative events.
+
+**Surah 66 status:** all 12 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 67–70 are reviewed.
