@@ -111,3 +111,50 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Al-Kawthar:** 108:1–3 is promise and instruction, not a narrated river-entry or sacrifice event.
 
 **Surah 108 status:** all 3 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 109–110 are reviewed.
+
+
+## Surah 108 — complete verse-by-verse disposition (3/3 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 108:1–3 | Non-event / promise and instruction | Gift of al-Kawthar, command to pray and sacrifice, and statement about the hostile opponent. The passage does not narrate a specific sacrifice or historical confrontation. |
+
+### Surah 108 main/supporting verse decisions
+
+1. Remove 108:1–3 from any standalone historical “Kawthar event” heading. It is a promise, instruction and polemical declaration, not a bounded episode.
+
+## Surah 109 — complete verse-by-verse disposition (6/6 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 109:1–6 | Non-event / doctrinal proclamation | A direct proclamation distinguishing worship and religious allegiance; it is not a recorded encounter with named interlocutors or a bounded debate scene. |
+
+### Surah 109 main/supporting verse decisions
+
+1. Remove 109:1–6 from a chronological “Meccan disbelievers' objections” event. It is a doctrinal declaration; if retained in a topical corpus, label it thematic rather than event.
+
+## Surah 110 — complete verse-by-verse disposition (3/3 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 110:1–3 | Event-linked prophecy/fulfilment | The arrival of divine help and victory and people's entry into the religion in groups form a bounded collective turning point. The Qur'an does not name the place; identifying the victory with the conquest of Makkah is a contextual tafsir/sirah identification. |
+
+### Surah 110 main/supporting verse decisions
+
+1. Keep 110:1–3 together as one event/prophesied fulfilment; do not split the victory, mass entry and instruction to glorify/seek forgiveness into separate events.
+2. If titled “Makkah conquest”, add a note that the place-name is contextual identification, not explicit wording in the surah.
+
+## Batch 11 — source-index reconciliation notes (Surahs 101–110)
+
+1. **101:1–11:** add as a future eschatological scene. 101:1–5 is the cosmic calamity imagery; 101:6–11 gives the weighing and outcomes.
+2. **102:1–5:** non-event warning; **102:6–8** future Hell-sighting and questioning scene.
+3. **103:1–3:** non-event moral maxim.
+4. **104:1–3:** non-event moral description; **104:4–9** future punishment scene.
+5. **105:1–5:** retain Ashab al-Fil as a historical event.
+6. **106:1–4:** remove from Ashab al-Fil; these are recurring Quraysh travel/security and provision conditions.
+7. **107:1–7:** remove from event categories; moral type, not a named historical person.
+8. **108:1–3:** remove from a standalone Kawthar event; promise and ritual instruction, not a narrated occurrence.
+9. **109:1–6:** remove from a chronological objection/argument event; doctrinal proclamation.
+10. **110:1–3:** retain as a collective victory/entry scene; Makkah identification is contextual and should be labelled.
+
+**Status:** Surahs 101–110 have now received full verse-level semantic disposition (59/59 verses). Batch 11 source reconciliation, exact binary partition generation and mechanical validation remain to be done before certification.
