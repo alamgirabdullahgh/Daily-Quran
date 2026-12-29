@@ -148,3 +148,23 @@
 - Key distinctions recorded: Surah 4 anonymous judgment dispute, angel interrogation, theft case, Sinai retrospective material, and Jesus raising; Surah 5 covenant, Holy Land refusal, two sons of Adam, Christians hearing revelation, heavenly table, and future Jesus dialogue; Surah 6 Abraham's episode and future scenes; Surah 7 separate prophetic narratives, Moses episodes, parable and primordial covenant; Surah 8 Badr phases and Meccan plot; Surah 9 treaty proclamation, Hunayn, Hijrah cave, Tabuk contexts, Masjid al-Dirar, and three left behind; Surah 10 Noah, Moses/Pharaoh, Yunus, and future judgment scenes.
 - External identifications (e.g. Thawr cave, Tu'ma, named Christian delegation, unnamed groups/individuals) are marked as contextual/traditional rather than Qur'anic wording.
 - **Batch 01 remains OPEN and is not certified final.** Next work: reconcile every existing source event heading and its exact মূল আয়াত / সমপর্যায়ের আয়াত references, apply corrections, generate the final event and non-event lists, and validate exact coverage and no overlap across all 1,473 verses.
+
+
+### 2026-12-29 — Batch 01 finalized as independent batch lists
+- Generated three batch-specific files: BATCH_01_EVENTS_CHATGPT.md, BATCH_01_NON_EVENTS_CHATGPT.md, and BATCH_01_PARABLES_CHATGPT.md.
+- The event file preserves মূল আয়াত / সমপর্যায়ের আয়াত and separates future/eschatological scenes from historical events.
+- Mechanical validation: 1,473 canonical verses; 407 unique event verses; 1,066 unique non-event verses; zero overlap; zero missing; zero out-of-range; zero duplicate event refs.
+- The 20 parable/ambiguous-register references are all included in the non-event complement.
+- **Batch 01 (Surahs 1–10) COMPLETE.** The original repository-wide 231-heading index has not been globally rewritten; the batch-specific independent lists and exact source-index correction ledger are saved on the audit branch.
+- Per-surah counts:
+| 1 | 7 | 0 | 7 | 7 |
+| 2 | 286 | 69 | 217 | 286 |
+| 3 | 200 | 45 | 155 | 200 |
+| 4 | 176 | 24 | 152 | 176 |
+| 5 | 120 | 30 | 90 | 120 |
+| 6 | 165 | 22 | 143 | 165 |
+| 7 | 206 | 117 | 89 | 206 |
+| 8 | 75 | 33 | 42 | 75 |
+| 9 | 129 | 39 | 90 | 129 |
+| 10 | 109 | 28 | 81 | 109 |
+- Next: begin Batch 02 (Surahs 11–20) with the same full verse-by-verse method.
