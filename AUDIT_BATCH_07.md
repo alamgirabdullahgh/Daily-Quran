@@ -163,3 +163,29 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Yunus:** 68:48–50 is a retrospective supporting reference, not a new Jonah episode.
 
 **Surah 68 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 69–70 are reviewed.
+
+
+## Surah 69 — complete verse-by-verse disposition (52/52 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 69:1–3 | Non-event | Opening oath and emphasis on the inevitable Reality. |
+| 69:4–5 | Event-linked summary — Thamud destroyed by the overwhelming blast | Concise retrospective reference to the destruction of Thamud; cross-reference the fuller Thamud narratives. |
+| 69:6–8 | Event — 'Ad destroyed by a furious wind for seven nights and eight days | Direct summary of the continuous wind and the people left like hollow palm trunks. |
+| 69:9–10 | Event-linked summary — Pharaoh, earlier communities, and the overturned town disobey their Lord's messenger and are seized | Collective retrospective reference to Pharaoh and Lot's town; use as supporting links to the detailed episodes, not one combined event. |
+| 69:11–12 | Event-linked summary — Noah's people overwhelmed by the Flood and believers carried in the vessel | Direct Flood reference and its lesson; cross-reference the fuller Noah narrative. |
+| 69:13–18 | Eschatological scene — trumpet blast, mountains crushed, heavens split, Throne borne, and all presented | Future cosmic upheaval and universal presentation before Allah. Keep in the future register. |
+| 69:19–24 | Eschatological scene — record given in the right hand and its recipient enters a high Garden | Future record, speech of confidence, and Paradise reward. |
+| 69:25–37 | Eschatological scene — record given in the left hand and its recipient is chained and cast into Hell | Future regret, loss of wealth/power, command to seize and chain, and punishment. |
+| 69:38–43 | Non-event | Oaths by the seen/unseen and affirmation that the Qur'an is revelation from the Lord of the worlds. |
+| 69:44–47 | Non-event / hypothetical warning | Conditional warning about the Prophet inventing revelation; no actual event is narrated. |
+| 69:48–52 | Non-event | General reminder, certainty of the Qur'an, and closing glorification. |
+
+### Surah 69 main/supporting verse decisions
+
+1. **Thamud and 'Ad:** 69:4–8 are concise historical summaries; link them to their fuller narratives without duplicating chronology.
+2. **Pharaoh/Lot:** 69:9–10 is a collective summary, not one combined event.
+3. **Noah:** 69:11–12 is a concise Flood reference.
+4. **Future scenes:** 69:13–18, 69:19–24, and 69:25–37 are separate cosmic judgment, Paradise, and Hell sequences.
+
+**Surah 69 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 70 is reviewed.
