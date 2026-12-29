@@ -1810,3 +1810,70 @@ Validation performed directly on the updated files:
 - Parable register: 24 distinct refs, all included in non-event complement.
 
 This revalidation certifies only the Batch 01 binary partition and the recorded main/supporting placement. It does not certify every traditional historical identification, and it does not modify the original 231-heading global source index.
+
+
+## Surah 5 — independent semantic review and main/supporting-reference adjudication
+
+Reviewed all 120 Bengali verse texts and compared the existing event-index headings that cite Surah 5. This pass distinguishes actual Qur'anic narrative from legal rulings, retrospective summaries, thematic polemic, and future scenes. Historical names not stated in the Qur'anic verse must remain labelled as external traditional identification.
+
+### Direct narrative and event-bearing passages
+
+- **5:11 — attempted hostile action against the believers:** event-bearing retrospective reminder that a group intended to extend their hands against the believers and Allah restrained them. Keep as a distinct anonymous event only if the index allows an unnamed incident; do not attach a named tribe or expedition without sourced historical evidence.
+- **5:12 — covenant with the Children of Israel and appointment of twelve leaders:** the verse explicitly narrates the covenant and appointment. Keep as an event-bearing covenant entry; do not mistake the conditional promises in the rest of the verse for a separate event.
+- **5:20–26 — Moses and the refusal to enter the Holy Land:** retain as one connected narrative. 5:20–21 set the command; 5:22 records the people's refusal; 5:23 gives the two men's counsel; 5:24 the people's defiant answer; 5:25 Moses' supplication; 5:26 the forty-year exclusion. For a heading narrowly about refusal, 5:22 and 5:24 are the direct core; for the full episode use 5:20–26 as the narrative range. Do not split each reply into unrelated events.
+- **5:27–31 — Adam's two sons and the first murder:** retain as a connected narrative. 5:27 introduces the offering and dispute; 5:28–29 the threat and warning; 5:30 the killing; 5:31 the crow teaching burial. For “murder”, 5:30 is the principal verse; 5:31 is the direct aftermath/supporting verse. The Qur'an does not name the brothers “Habil” and “Qabil”; mark those as traditional names, not Qur'anic wording.
+- **5:32 — general rule and moral teaching:** although it follows the murder narrative and recalls the Children of Israel, it is a general legal/moral principle, not another action in the brothers' story. Do not make it a principal event verse.
+- **5:33–34 — legal punishment and repentance exception:** legal provisions, not a narrated punishment case. Classify as non-event.
+- **5:35–40 — exhortation, apostasy/justice, and theft rulings:** non-event/legal guidance. 5:38 does not narrate a named thief having a hand cut off; it states a general rule.
+- **5:41–43 — People of the Book and a judgment request:** thematic/legal discussion. It may allude to a particular dispute, but the Qur'anic text here does not identify a bounded named case; do not create a named event without a sourced sabab report.
+- **5:44–50 — Torah, Gospel, Qur'an and judgment:** non-event/thematic legal and doctrinal discourse, not one chronological event.
+- **5:51–66 — alliance warning and People of the Book conduct:** mostly thematic address, recurring behaviour and admonition. Do not treat the whole block as one specific incident or as a single “hypocrite statement” event.
+- **5:67 — command to the Messenger to convey revelation:** non-event instruction, not a narrated episode of the final sermon or a particular revelation scene.
+- **5:68–71 — People of the Book belief and recurring rejection:** thematic summary, not one bounded event.
+- **5:72–77 — Jesus, Mary and doctrinal claims:** non-event/theological correction. 5:72–75 are not an actual Allah–Jesus dialogue; do not place them under a staged conversation heading.
+- **5:78–81 — curse and recurring alliance conduct among earlier communities:** retrospective/thematic summary, not one new historical occurrence.
+- **5:82–86 — reactions of different groups to the Messenger and revelation:** general descriptions and response patterns. Unless a particular occasion is sourced independently, do not assign these verses to one named delegation or one scene.
+- **5:87–89 — lawful things and expiation of oaths:** legal instruction, not a narrated oath incident.
+- **5:90–93 — intoxicants, gambling and obedience:** legal prohibition and general instruction; not a single historical incident.
+- **5:94–96 — hunting restrictions in ihram and sea game:** legal/testing provisions, not a named hunting episode. 5:94's test language is general and prospective.
+- **5:97–100 — sacred House, messenger's duty, and pure/impure distinction:** doctrinal and ethical statements, not an event sequence.
+- **5:101–104 — questions and inherited customs:** general instruction and criticism of ancestral customs. 5:101–102 recall earlier questioners in a broad way but do not identify a bounded incident in the Qur'anic wording. Keep out of a named “Sahaba questions / sabab” event unless the exact question and its reliable external report are supplied.
+- **5:105 — individual responsibility and guidance:** general exhortation, not an event.
+- **5:106–108 — testament witnesses during travel and dispute over testimony:** retain as a legal-case narrative/illustration. The text gives a specific procedure involving two witnesses and a challenge to their testimony. The names Tamim al-Dari and Adi are not in the verse; if the traditional sabab is used, label it external and cite its source. The main action is the testament/witness dispute; 5:106–107 are core, 5:108 explains the purpose and safeguard.
+- **5:109 — future gathering of messengers and questioning:** eschatological scene, not past historical chronology. Keep only in a distinct future-scene register.
+- **5:110 — Allah's address to Jesus recalling favours and miracles:** eschatological dialogue frame with retrospective references to Jesus' signs. It is not the original chronological occurrence of each miracle. If the index has an “Allah–Jesus dialogue” heading, this verse is the principal direct reference; 5:111–115 are not part of this same dialogue.
+- **5:111 — inspiration to the disciples and their affirmation:** event-bearing statement about the disciples' response. Keep distinct from the later request for the heavenly table.
+- **5:112–115 — disciples' request for a table from heaven and Jesus' supplication:** retain as one connected event. 5:112 introduces the request; 5:113 explains their stated reason; 5:114 is Jesus' supplication; 5:115 is Allah's answer and warning. For “heavenly table descended”, 5:115 is the direct promise/answer, but the verse is conditional future wording (“I will send it down”), not an explicit past-tense statement that the descent has already occurred. Do not claim the actual descent is narrated in these verses.
+- **5:116–119 — future questioning of Jesus and his answer:** retain as one eschatological dialogue scene. 5:116 is the question; 5:117–118 are Jesus' answer; 5:119 is the divine response/outcome. Keep separate from 5:110, which is a distinct address and recollection.
+- **5:120 — closing statement of divine sovereignty:** non-event/doctrinal conclusion, not another action in the dialogue.
+
+### Corrections to existing Surah 5 event headings
+
+1. **“হাবিল-কাবিলের কোরবানি” (5:27):** keep 5:27 as the direct introduction to the offerings; the Qur'an does not name the brothers. Use traditional names only with a note that the names are absent from the verse.
+2. **“কাবিলের হত্যার হুমকি” (5:28–29):** these verses are the threat and warning in the same brothers' narrative; keep as a sub-scene or supporting passage, not a separate unrelated event.
+3. **“হাবিল হত্যা” (5:30):** 5:30 is the principal verse for the killing. 5:31 is the immediate burial aftermath and should be supporting/parenthetical, not omitted if the heading covers the aftermath.
+4. **“কাকের মাধ্যমে দাফন শিক্ষা” (5:31):** 5:31 directly narrates the crow teaching; it can remain a distinct action under the same connected narrative, but cross-link it to the murder event to preserve continuity.
+5. **“তূর পাহাড় ঝুলানো” (5:12):** remove 5:12 from this heading. 5:12 is the covenant with Israel and appointment of twelve leaders; it does not say the mountain was raised. Do not conflate it with the raised-mountain passages elsewhere.
+6. **“তীহ ৪০ বছর” (5:20–26):** retain as the direct Surah 5 narrative; 5:26 explicitly states the forty-year exclusion. The title should make clear this is the consequence of refusing entry to the Holy Land, not an independent wilderness episode detached from the refusal.
+7. **“ঈসার মোজেজা” (5:110):** 5:110 is a retrospective list of signs within Allah's future address to Jesus. Do not treat it as the chronological occurrence of every miracle; link each miracle to its direct narrative passage elsewhere where available.
+8. **“আসমানি দস্তরখান” (5:112–115):** retain as a request and divine answer. Do not assert that the descent itself is explicitly narrated as completed; 5:115 is phrased as a promise with a warning.
+9. **“আল্লাহ-ঈসা সংলাপ” (5:116–119):** retain as the future questioning scene, with 5:116–118 as the core exchange and 5:119 as the outcome. Do not merge 5:110 into this scene.
+10. **“মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ” (5:103–104):** remove from a specific Meccan incident. The verses criticise inherited customs and do not name a particular Meccan objection scene.
+11. **“হামরাউল আসাদ” (5:11):** remove. 5:11 refers to an anonymous group whose hostile hands were restrained; it does not identify Hamra al-Asad. Do not use a shared broad theme of hostile intent as proof of the named expedition.
+12. **“আহলে কিতাবের উক্তি ও আচরণ” (5:15–19, 5:32, 5:41–86):** these are multiple thematic/legal blocks, not one bounded event. Keep them in a separate thematic register, not as a single chronological episode.
+13. **“তামীম দারী ও আদীর ওসিয়ত-ঘটনা” (5:106–108):** retain the testament/witness dispute, but the names Tamim and Adi are external traditional identifications, not stated in the Qur'anic text. The heading should be neutral or carry an explicit source note.
+14. **“সাহাবীদের প্রশ্নোত্তর ও শানে নুযূলের ঘটনা” (5:4, 5:101–102):** 5:4 is a general answer about trained hunting animals; 5:101–102 warns against certain questions and recalls earlier questioners generally. None should be treated as one named historical event without a separately sourced report.
+15. **“মুনাফিকদের উক্তি ও আচরণ” (5:52–63):** the range is thematic descriptions and recurring conduct, not one bounded hypocrite scene. Reclassify to thematic material.
+16. **“বিদায় হজ্জ” (5:3):** 5:3 includes the completion-of-religion declaration and the sacred-month/food rulings; it does not itself narrate the Farewell Hajj event. The historical association with the Farewell Pilgrimage is external context and should not be represented as an event explicitly narrated in this verse.
+17. **“হাশরের ময়দান” (5:109):** retain only as a future eschatological scene, not as past history.
+18. **“জাহান্নামীদের সংলাপ” (5:10, 5:36–37, 5:86):** remove these from a staged dialogue heading. They are general warning/descriptions, not a narrated exchange. Do not infer a conversation from second-person address alone.
+
+### Surah 5 — main verse and parenthetical-reference discipline
+
+- For the brothers' narrative: 5:30 is the principal killing verse; 5:31 is immediate aftermath. 5:27–29 are the lead-up and threat, not equal principal verses for the killing.
+- For Moses and the Holy Land: use 5:20–26 as a connected narrative; if the event is narrowly the refusal, the people's answers 5:22 and 5:24 are central, with 5:20–21 and 5:23, 5:25–26 as context and consequence.
+- For the heavenly table: distinguish the disciples' request (5:112–113), Jesus' supplication (5:114), and Allah's answer/warning (5:115). The Qur'anic wording here does not explicitly narrate a completed descent.
+- For the future Jesus dialogue: 5:116–118 are the direct exchange; 5:119 is the outcome. 5:110 is a separate future address and retrospective reminder.
+- For the testament dispute: 5:106–107 are the core procedure and testimony challenge; 5:108 is the stated safeguard/purpose. Traditional personal names must be labelled external.
+
+**Surah 5 coverage status:** every verse 5:1–120 has been assigned a provisional semantic disposition in this review. The exact source event/non-event files have not yet been edited from this ledger, and the full mechanical partition check must be rerun after all Surahs 1–10 have been reconciled.
