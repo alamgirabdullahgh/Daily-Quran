@@ -57,3 +57,24 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Death and charity:** 63:9–11 is general exhortation, not an individual's deathbed scene.
 
 **Surah 63 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 64–70 are reviewed.
+
+
+## Surah 64 — complete verse-by-verse disposition (18/18 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 64:1–4 | Non-event | Divine sovereignty, creation, and knowledge as general doctrine. |
+| 64:5–6 | Non-event / retrospective warning | Earlier deniers rejected human messengers and faced punishment; no specific people or episode are identified. |
+| 64:7–8 | Non-event | Resurrection affirmation and instruction to believe in Allah, His Messenger, and revelation. |
+| 64:9–10 | Eschatological scene — people gathered on the Day of Assembly and divided into Paradise and Hell | Future gathering and division with entry into Gardens or the Fire. Keep in the future register. |
+| 64:11–13 | Non-event | General doctrine of divine decree, guidance, obedience, and reliance. |
+| 64:14–16 | Non-event | General warning that some spouses/children may be a test and instruction to forgive, be mindful, obey, and spend; no named family incident. |
+| 64:17–18 | Non-event | General promise of multiplied reward for giving and statement of divine knowledge. |
+
+### Surah 64 main/supporting verse decisions
+
+1. **Day of Assembly:** 64:9–10 is a future gathering and division scene.
+2. **Family warning:** 64:14–16 is general instruction, not a named spouse/children conflict.
+3. **Earlier deniers:** 64:5–6 is retrospective summary, not a specific event.
+
+**Surah 64 status:** all 18 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 65–70 are reviewed.
