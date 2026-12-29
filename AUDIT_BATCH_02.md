@@ -245,3 +245,51 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 5. **Creation/natural signs:** 16:3–18 and 16:65–70 are general signs, not individual events.
 
 **Surah 16 status:** all 128 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 17–20 are reviewed.
+
+
+## Surah 17 — complete verse-by-verse disposition (111/111 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 17:1 | Event — Isra (night journey) | Direct reference to the Prophet's night journey from al-Masjid al-Haram to al-Masjid al-Aqsa. Keep as the principal verse; do not infer further travel details from this verse alone. |
+| 17:2–3 | Non-event | Moses receiving the Book and a general reminder of Noah's descendants; not a narrated episode here. |
+| 17:4–8 | Event — two periods of corruption among the Children of Israel and their punishments | A historical/prophetic sequence: warning of two corruptions (17:4), first punishment by powerful servants (17:5), restoration and increase (17:6), second punishment/entry into the sanctuary and destruction (17:7), and warning of possible mercy or recurrence (17:8). The Qur'an does not name the invading powers or provide the full external chronology; do not insert Babylon/Rome identifications as Qur'anic fact. |
+| 17:9–11 | Non-event | General guidance, reward, and human haste. |
+| 17:12 | Non-event | Night/day signs and calendar reckoning; not a particular celestial event. |
+| 17:13–14 | Eschatological scene/reference — each person's record is presented | Future presentation of the record and command to read it; keep in the judgment register. |
+| 17:15–21 | Non-event | General accountability, divine justice, worldly life, and reward. |
+| 17:22–39 | Non-event | Ethical, family, property, and social commands; no named cases. |
+| 17:40–48 | Non-event | Theological correction, Qur'anic discourse, and recurring opposition. |
+| 17:49–52 | Eschatological scene — denial of resurrection and the response to the call | Future resurrection, bones/stone/iron challenge, and the call that brings people back. Keep as a future scene, not past history. |
+| 17:53–59 | Non-event / general warning | Speech ethics, divine knowledge, and general destruction principle. 17:59 mentions the she-camel of Thamud retrospectively, not as a new episode. |
+| 17:60 | Event-linked reference — the vision shown to the Prophet and the cursed tree | The vision is traditionally connected to the Isra, but the verse itself says “the vision We showed you” without narrating the journey. Keep as supporting/contextual to 17:1 only with a note that the exact referent is tafsir-based; the cursed tree is a separate warning about the Hereafter, not part of the journey's physical route. |
+| 17:61–65 | Event — Adam/Iblis prostration refusal and Iblis's pledge | A connected scene: command to prostrate and Iblis's refusal (17:61), threat to mislead Adam's descendants (17:62), divine expulsion/permission (17:63), and pledge/limits of Satan's power (17:64–65). Keep as one episode with distinct dialogue phases. |
+| 17:66–70 | Non-event | General sea travel, danger, human dignity, and divine provision. |
+| 17:71–72 | Eschatological scene — every group called with its leader and record | Future gathering and presentation of records; 17:72 describes the blind in the Hereafter. Keep in the judgment register. |
+| 17:73–75 | Event — opponents attempt to pressure the Prophet to alter revelation | The passage depicts an attempt to make the Prophet compromise what was revealed, with a warning of severe consequences if he had yielded. Keep as an opposition/pressure scene; the participants are not named in the verse. |
+| 17:76–77 | Event-context — attempt to expel the Prophet and the divine precedent | 17:76 refers to the opponents' effort to drive the Prophet from the land and the short time they would remain afterward; 17:77 states the established pattern with previous messengers. Keep 17:76 as the principal attempted-expulsion reference; 17:77 is general precedent. |
+| 17:78–80 | Non-event | Prayer times and the Prophet's supplication; not a historical event. |
+| 17:81–89 | Non-event | Truth/falsehood, Qur'anic challenge, and general signs discourse. |
+| 17:90–93 | Event candidate — opponents demand extraordinary signs | A direct exchange in which opponents demand springs, gardens, pieces of the sky, angels, or a heavenly book and the Prophet answers that he is a human messenger. It is a bounded polemical dialogue, but the group is unnamed and the demands are not fulfilled. |
+| 17:94–96 | Non-event | General objection to a human messenger and divine testimony. |
+| 17:97–98 | Eschatological scene — deniers gathered and dragged to Hell | Future gathering in a state of blindness, muteness, and deafness, followed by the Fire. Keep in the future register. |
+| 17:99–100 | Non-event | General creation/recreation ability and human miserliness. |
+| 17:101–103 | Event — Moses' nine signs, Pharaoh's rejection, and drowning | Moses presents the signs, Pharaoh accuses him of magic, Moses responds, Pharaoh attempts to expel the Israelites, and Pharaoh and his forces are drowned. Keep as one connected confrontation and punishment episode. |
+| 17:104 | Event aftermath — Children of Israel settle in the land | A brief post-Exodus settlement reference; keep as aftermath/support, not a separate confrontation. |
+| 17:105–106 | Non-event | General revelation and staged recitation. |
+| 17:107–109 | Non-event / recurring response | People with prior knowledge prostrate and weep when the Qur'an is recited; the wording is a general recurring response, not one named assembly. |
+| 17:110–111 | Non-event | Prayer voice guidance and praise of Allah. |
+
+### Surah 17 main/supporting verse decisions
+
+1. **Isra:** 17:1 is the principal verse. 17:60 may be attached only as a tafsir-based supporting reference; do not claim that every detail of 17:60 is explicit in the verse.
+2. **Children of Israel's two corruptions:** retain 17:4–8 as a connected historical sequence, but do not name the invading powers without reliable external sources.
+3. **Adam/Iblis:** 17:61–65 is a connected scene; 17:61 is the direct prostration refusal, 17:62–65 the pledge and limits.
+4. **Prophetic pressure/expulsion:** 17:73–76 are connected but distinct phases; 17:77 is a general rule, not a further event.
+5. **Demands for signs:** 17:90–93 is a bounded dialogue, not an actual performance of the requested miracles.
+6. **Moses/Pharaoh:** 17:101–103 is the direct confrontation and drowning; 17:104 is aftermath.
+7. **Future scenes:** 17:13–14, 17:49–52, 17:71–72, and 17:97–98 belong in a separate eschatological register.
+
+**Surah 17 status:** all 111 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 18–20 are reviewed.
