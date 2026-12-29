@@ -44,3 +44,18 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Time oath:** 103:1–3 is a general moral principle, not a historical event.
 
 **Surah 103 status:** all 3 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 104–110 are reviewed.
+
+
+## Surah 104 — complete verse-by-verse disposition (9/9 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 104:1–3 | Non-event | General condemnation of slander, wealth-hoarding, and false belief in permanence. |
+| 104:4–9 | Eschatological punishment scene — the slanderer is cast into the Crusher, a Fire reaching hearts, and confined in extended pillars | Future Hell punishment imagery; the condemned person is a general type, not a named individual. |
+
+### Surah 104 main/supporting verse decisions
+
+1. **Wealth-hoarding:** 104:1–3 is a general moral description, not one person's story.
+2. **The Crusher:** 104:4–9 is a future punishment scene, not a historical imprisonment.
+
+**Surah 104 status:** all 9 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 105–110 are reviewed.
