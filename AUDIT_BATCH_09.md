@@ -241,3 +241,42 @@ Apply these corrections only to references from Surahs 81–90; preserve referen
 - **90:1–2 — city oath:** not a Meccan security prayer or historical event.
 
 **Reconciliation status:** this is the Batch 09 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 243-verse partition remain to be generated and validated.
+
+
+## Batch 09 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_09_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_09_EVENTS_CHATGPT.md) — historical event references and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের/সহায়ক আয়াত.
+- [BATCH_09_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_09_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_09_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_09_PARABLES_CHATGPT.md) — separate parable register; no explicit parable was assigned a separate verse entry in this batch.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 81 | 29 | 15 | 14 | 29 |
+| 82 | 19 | 12 | 7 | 19 |
+| 83 | 36 | 28 | 8 | 36 |
+| 84 | 25 | 14 | 11 | 25 |
+| 85 | 22 | 5 | 17 | 22 |
+| 86 | 17 | 2 | 15 | 17 |
+| 87 | 19 | 0 | 19 | 19 |
+| 88 | 26 | 18 | 8 | 26 |
+| 89 | 30 | 13 | 17 | 30 |
+| 90 | 20 | 0 | 20 | 20 |
+| **Total** | **243** | **107** | **136** | **243** |
+
+### Validation results
+
+- Event references: 107 lines / 107 unique references; no duplicate event references.
+- Non-event references: 136 lines / 136 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 81–90: 0.
+- Out-of-range references: 0.
+- Explicit parable register: 0 standalone entries; analogical wording is included in the non-event complement.
+- Coverage equation: 107 + 136 = 243.
+
+**Count correction:** the initial first-pass note said 304 verses. Recalculation from canonical surah lengths gives **243**; the final files and validation use 243.
+
+**Batch 09 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 91–114 have been audited. The source-index correction ledger remains the guide for later global integration.
