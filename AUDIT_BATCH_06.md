@@ -160,3 +160,30 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 4. **Natural signs:** 56:63–73 are recurring agriculture/water/fire signs, not particular events.
 
 **Surah 56 status:** all 96 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 57–60 are reviewed.
+
+
+## Surah 57 — complete verse-by-verse disposition (29/29 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 57:1–6 | Non-event | Divine sovereignty, creation, life/death, and knowledge as general doctrine. |
+| 57:7–9 | Non-event | General command to believe/spend and reminder of the Messenger's call. |
+| 57:10 | Event-linked historical context — distinction between spending/fighting before and after “the Victory” | The verse explicitly distinguishes those who spent/fought before the Victory from those after it. The exact identification of “the Victory” (Hudaybiyyah or the conquest of Mecca, depending on tafsir) is contextual and should not be asserted without source comparison. It is a historical dividing-point reference, not a battle narrative. |
+| 57:11 | Non-event | General exhortation to give Allah a good loan and promise of reward. |
+| 57:12–15 | Eschatological scene — believers' light moves ahead while hypocrites ask for light and are separated by a wall | Future scene of light, a barrier with a door, mercy inside and punishment outside, and dialogue between believers and hypocrites. Keep in the future register. |
+| 57:16–19 | Non-event | General exhortation to soften hearts, revive the earth, charity, and the status/reward of believers. |
+| 57:20 | Parable / analogy — worldly life compared to rain-grown vegetation that dries and becomes debris | Explicit comparison of worldly life to a crop cycle; keep in a separate parable register, not historical events. |
+| 57:21 | Eschatological promise, not a bounded scene | Command to race toward forgiveness and a Garden as wide as heaven and earth; general promise. |
+| 57:22–24 | Non-event | Decree, patience, and warning against arrogance/miserliness. |
+| 57:25 | Non-event / prophetic-history summary | Messengers, Books, justice, and iron are described generally; no particular messenger's iron-working event is narrated. |
+| 57:26–27 | Non-event / retrospective prophetic summary | Noah, Abraham, later messengers, Jesus, and monasticism are summarized collectively; no specific episode. |
+| 57:28–29 | Non-event | General instruction to believers and statement about divine grace. |
+
+### Surah 57 main/supporting verse decisions
+
+1. **“Before the Victory”:** 57:10 is a historical-context reference, but the exact event name is disputed in tafsir; keep the ambiguity.
+2. **Future light/barrier:** 57:12–15 is a bounded eschatological scene and should not be counted as a past event.
+3. **Worldly-life comparison:** 57:20 is a parable/analogy, not a historical event.
+4. **Noah/Abraham/Jesus:** 57:25–27 is a collective prophetic summary, not separate event narratives.
+
+**Surah 57 status:** all 29 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 58–60 are reviewed.
