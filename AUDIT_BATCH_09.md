@@ -124,3 +124,23 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Plotting:** 86:15–17 is general divine warning, not a named assassination or conspiracy.
 
 **Surah 86 status:** all 17 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 87–90 are reviewed.
+
+
+## Surah 87 — complete verse-by-verse disposition (19/19 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 87:1–5 | Non-event | Glorification, creation, guidance, vegetation, and dried pasture as general signs. |
+| 87:6–8 | Non-event | Revelation preservation and ease of the Prophet's mission; not a separate revelation episode. |
+| 87:9–11 | Non-event | General instruction to remind and description of those who accept/reject reminders. |
+| 87:12–13 | Eschatological punishment reference, not a bounded scene | General description of the Fire and its enduring punishment. |
+| 87:14–17 | Non-event / general moral instruction | Purification, remembrance, prayer, and preference for the Hereafter. |
+| 87:18–19 | Non-event / retrospective scripture reference | The message is found in earlier scriptures of Abraham and Moses; no specific revelation scene is narrated. |
+
+### Surah 87 main/supporting verse decisions
+
+1. **Fire:** 87:12–13 is a general punishment description, not a developed Hell dialogue.
+2. **Earlier scriptures:** 87:18–19 is a general reference, not a separate Abraham/Moses revelation event.
+3. **Creation/nature:** 87:1–5 is recurring signs, not one specific vegetation event.
+
+**Surah 87 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 88–90 are reviewed.
