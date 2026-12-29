@@ -165,3 +165,33 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 3. **Human greed:** 100:6–8 is general moral description, not one person's event.
 
 **Surah 100 status:** all 11 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 10 (Surahs 91–100; 156 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 10 — source-index reconciliation ledger (Surahs 91–100)
+
+Apply these corrections only to references from Surahs 91–100; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 33–34 | সামুদ উটনি / সামুদ ধ্বংস | Retain 91:11–13 as the she-camel warning/disobedience phase and 91:14–15 as the punishment phase; remove the repeated 91:13 duplicate. |
+| 142 | বক্ষ বিদারণ | Do not treat 94:1–4 alone as proof of a literal physical chest-splitting incident; the passage directly describes the Prophet's breast being expanded and burden removed, commonly read as spiritual/missional favour. A physical event needs external hadith evidence. |
+| 143 | এতিম শৈশব | Retain 93:6–8 as concise biographical references to the Prophet's orphanhood, shelter, guidance, and provision. |
+| 144 | ওহী বন্ধের সময় সূরা দুহায় সান্ত্বনা | Rename neutrally as “Surah Duha consolation”; retain 93:1–5 as reassurance, but do not assert a specific revelation-cessation chronology from these verses alone. |
+| 145 | প্রথম ওহী | Retain 96:1–5 as the direct first-revelation passage; remove 97:1–5 as supporting verses because Laylat al-Qadr is not explicitly identified here as the first revelation night. Treat 97:1–5 as its own sacred-night revelation/angelic descent scene. |
+| 146 | নামাযে বাধাদানকারী আবু জাহলের ঘটনা | Retain 96:9–14 as the direct prayer-prohibition confrontation; remove 96:6–8 and 96:15–19 as general warning/conditional threat. “Abu Jahl” is external asbab identification. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove 98:1–4; general Messenger/scripture description, not a named People-of-the-Book incident. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূল | Remove 100:1–5; these are oath images of charging horses, not a named campaign or question-answer incident. |
+| 204 | পৃথিবীর সাক্ষ্য | Retain 99:1–8 as the future scene of earth's convulsion, testimony, and disclosure of deeds. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 100:9–11 as a future grave-opening and disclosure scene; avoid duplicate counting with 99:1–8 unless the two passages are explicitly cross-referenced. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Remove 92:14–16; these are general Fire warnings, not a developed Hell dialogue. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Remove 92:17–21; general reward promise and description of a giver, not a Paradise-entry scene. |
+
+### Additional Batch 10 event entries required
+
+- **91:11–15 — Thamud's most wretched man kills the she-camel after Salih's warning and the people are destroyed.**
+- **93:6–8 — the Prophet's orphanhood, shelter, guidance, and provision:** biographical summary, not a detailed childhood scene.
+- **96:1–5 — first revelation command to recite:** direct Qur'anic passage; cave/circumstances require external source.
+- **96:9–14 — an opponent forbids the Prophet from praying:** opponent unnamed in the Qur'an; Abu Jahl is external identification.
+- **97:1–5 — Qur'an's descent on Laylat al-Qadr and angelic descent:** do not automatically conflate with the first revelation.
+
+**Reconciliation status:** this is the Batch 10 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 114-verse partition remain to be generated and validated.
