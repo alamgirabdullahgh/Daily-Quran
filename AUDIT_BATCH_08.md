@@ -88,3 +88,24 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 4. **Prophetic commission:** 74:1–7 is instruction, not a dated revelation event.
 
 **Surah 74 status:** all 56 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 75–80 are reviewed.
+
+
+## Surah 75 — complete verse-by-verse disposition (40/40 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 75:1–15 | Eschatological scene — resurrection, cosmic disruption, flight attempts, and disclosure of deeds | Future Day: eyes dazzle, moon darkens, sun/moon are joined, people seek escape, and deeds are disclosed. |
+| 75:16–19 | Non-event / revelation instruction | The Prophet is instructed not to hurry the recitation; preservation, recitation, and explanation belong to Allah. |
+| 75:20–25 | Eschatological scene — some faces shine toward their Lord while others expect calamity | Future division of people by their faces and their expectation of reward or punishment. |
+| 75:26–30 | Eschatological/after-death scene — soul reaches the collarbone and the final departure is recognized | Death agony and the transition to the Lord; the passage is general, not a named person's death. |
+| 75:31–35 | Event-linked scene — a denier rejects the message, does not pray, turns away, and returns arrogantly to his family | A specific opponent's behaviour is described; the person is unnamed in the Qur'an. Traditional identification (often Abu Jahl in tafsir) is external and should be caveated. |
+| 75:36–40 | Non-event | Human creation stages and proof that Allah can resurrect the dead; general doctrine, not a specific creation event. |
+
+### Surah 75 main/supporting verse decisions
+
+1. **Resurrection scene:** 75:1–15 is a connected future sequence of cosmic signs, human flight, and disclosure.
+2. **Faces and reward:** 75:20–25 is a distinct future outcome scene.
+3. **Death agony:** 75:26–30 is a general death/transition scene.
+4. **Unnamed denier:** 75:31–35 is a specific behaviour sequence, but the person's identity is not Qur'anic wording.
+
+**Surah 75 status:** all 40 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 76–80 are reviewed.
