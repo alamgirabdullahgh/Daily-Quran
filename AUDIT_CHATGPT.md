@@ -467,3 +467,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Separated the actual future scenes (6:22–24, 6:27–30, 6:128–130) from generic warnings and historical summaries.
 - Removed the prophetic list (6:84–90) and Moses' Book reference (6:154) from the generic destruction heading.
 - This is a first-pass review of currently cited verses, not yet a complete 165-verse Surah 6 sweep. Exact output-list edits and full partition validation remain pending.
+
+
+### 2026-12-29 continuation — Surah 7 first-pass event reconciliation saved
+- Compared all current Surah 7 event-index headings and references against the Bengali verse text.
+- Corrected the seventy-men heading (7:155–156 does not state they were revived), the nine-sign heading (7:130–136 does not enumerate nine), the magicians' execution claim (7:127–129 is a threat), and the Ahmad identification (7:157–158 does not name Ahmad).
+- Separated the Abraham? no: Adam/Iblis sequence, Nuh, 'Ad, Thamud, Lut, Madyan, Moses/Pharaoh, calf, Sabbath-breakers, raised mountain, and eschatological scenes.
+- Flagged 7:189–190 as a generic human pattern rather than Adam-Hawwa offspring history; 7:175–177 as an unnamed example with later Bal'am identification only in external tafsir.
+- Current-reference reconciliation saved; complete 206-verse sweep and source-list edits remain.
