@@ -23,3 +23,29 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 3. **Creation and unseen knowledge:** 31:20–30 and 31:34 are general doctrine/signs, not historical episodes.
 
 **Surah 31 status:** all 34 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 32–40 are reviewed.
+
+
+## Surah 32 — complete verse-by-verse disposition (30/30 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 32:1–3 | Non-event | Revelation and prophetic warning; no bounded episode. |
+| 32:4–9 | Non-event | Creation of heavens/earth, human creation, and signs; general doctrine, not a narrated creation scene. |
+| 32:10–14 | Non-event / resurrection warning | Denial of resurrection, angel of death, and future accountability are stated generally; no developed dialogue/action sequence. |
+| 32:15–17 | Non-event / general believer description | Believers prostrate, pray at night, and spend; recurring qualities, not one named prayer gathering. |
+| 32:18–20 | Eschatological scene — believers and wrongdoers receive different outcomes | Future division: believers receive Gardens, wrongdoers are returned to the Fire and told to taste punishment. Keep in the future register. |
+| 32:21–22 | Non-event / general warning | Lesser worldly punishment and the greatest punishment are stated as a general principle; no named community or event. |
+| 32:23 | Non-event / retrospective reference | Moses was given the Book; this is a general reminder, not a narrated Sinai event. |
+| 32:24 | Non-event / historical summary | Leaders were appointed among the Children of Israel because of patience and certainty; no specific appointment scene is narrated. |
+| 32:25 | Eschatological reference — Allah judges between disputing parties on the Day of Resurrection | Future judgment statement; keep in the eschatological register, though it is not a detailed dialogue scene. |
+| 32:26–27 | Non-event | Collective destruction of earlier generations and provision of water/crops as signs; no named episode. |
+| 32:28–30 | Eschatological expectation / warning | The deniers ask when the decisive judgment will come and are told to wait; future expectation, not a completed scene. |
+
+### Surah 32 main/supporting verse decisions
+
+1. **Moses' Book:** 32:23 is retrospective context, not a new revelation episode.
+2. **Israelite leaders:** 32:24 is a general historical summary, not a specific appointment event.
+3. **Future judgment:** 32:18–20 and 32:25 are future scenes/references; 32:28–30 is a future expectation/warning, not an action sequence.
+4. **Creation signs:** 32:4–9 and 32:26–27 are general signs, not separate events.
+
+**Surah 32 status:** all 30 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 33–40 are reviewed.
