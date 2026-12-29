@@ -252,3 +252,42 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 6. **Future scenes:** 38:51–64 is Paradise/Hell dialogue and must be separated from past history.
 
 **Surah 38 status:** all 88 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 39–40 are reviewed.
+
+
+## Surah 39 — complete verse-by-verse disposition (75/75 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 39:1–8 | Non-event | Revelation, sincerity, creation, and general human response to hardship. |
+| 39:9–10 | Non-event | Night worship, knowledge, patience, and general reward; no named worship scene. |
+| 39:11–20 | Non-event / general Paradise promise | Monotheism, sincerity, and general reward for the God-fearing; no specific entry scene. |
+| 39:21–23 | Non-event | Rain, crops, and the effect of Qur'anic recitation as general signs, not a particular rainfall/recitation event. |
+| 39:24 | Eschatological scene — a person tries to shield himself from punishment with his face | Future punishment image; keep in the judgment register. |
+| 39:25–28 | Non-event / retrospective warning | Earlier deniers were seized, but no specific community or episode is identified. |
+| 39:29 | Parable — one servant with conflicting masters versus one with a single master | Explicit example illustrating shirk/monotheism; keep in a separate parable register. |
+| 39:30–31 | Eschatological scene — the Prophet and deniers die and dispute before Allah | Death is affirmed for all, followed by future dispute before the Lord on the Day of Resurrection. Keep in the future register. |
+| 39:32–38 | Non-event | General truth/falsehood, prophetic mission, and divine protection. |
+| 39:39–40 | Non-event / warning | General instruction to opponents and warning of disgraceful punishment. |
+| 39:41 | Non-event | General revelation and individual responsibility. |
+| 39:42 | Non-event / general doctrine | Allah takes souls at death and during sleep; a recurring divine process, not one specific death. |
+| 39:43–45 | Non-event | General intercession and people's response to mention of Allah. |
+| 39:46 | Eschatological scene/reference — Allah judges between disputing servants | Future judgment statement; no detailed scene, but retain in the future register if the index includes judgment references. |
+| 39:47–48 | Eschatological scene — wrongdoers see unexpected punishment and their deeds surround them | Future punishment scene and exposure of their deeds. |
+| 39:49–52 | Non-event / retrospective warning | General human response to hardship and wealth; earlier wrongdoers' deeds harmed them, but no specific community is named. |
+| 39:53–59 | Non-event / hypothetical future regret dialogue | Calls sinners to repentance and describes what a soul may say when punishment comes; this is a warning/hypothetical speech, not a narrated completed episode. |
+| 39:60–61 | Eschatological scene — faces blackened and the God-fearing rescued | Future judgment and rescue; keep in the future register. |
+| 39:62–66 | Non-event | Divine creation/guardianship and instruction to worship Allah alone. |
+| 39:67 | Eschatological scene — earth in Allah's grasp and heavens folded | Future cosmic transformation; keep in the future register. |
+| 39:68–70 | Eschatological scene — trumpet, resurrection, records, prophets, and witnesses | Future blast, standing, illumination, records, testimony, and full recompense. |
+| 39:71–72 | Eschatological scene — disbelievers driven to Hell and its gates opened | Future Hell entry and questioning by its keepers. |
+| 39:73–75 | Eschatological scene — the God-fearing led to Paradise and angels greet them | Future Paradise entry, welcome, gratitude, and angelic glorification. |
+
+### Surah 39 main/supporting verse decisions
+
+1. **Death and dispute:** 39:30–31 is a future dispute reference; do not treat 39:42 as a named soul-taking event.
+2. **Parable:** 39:29 is an explicit analogy, not a historical event.
+3. **Future judgment:** 39:24, 39:30–31, 39:46–48, 39:60–61, and 39:67–75 belong in the eschatological register.
+4. **Repentance warning:** 39:53–59 uses hypothetical regret speeches; do not count them as a completed historical conversation.
+5. **Hell/Paradise entry:** 39:71–72 and 39:73–75 are separate future scenes.
+
+**Surah 39 status:** all 75 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 40 is reviewed.
