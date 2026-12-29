@@ -491,3 +491,40 @@ The existing event index was parsed using its original মূল আয়াত
 - **16:112–113 and 17:73–76 etc. belong to earlier batch ledgers, not this batch.**
 
 **Reconciliation status:** this is the Batch 03 reference correction ledger. The original 231-heading index remains unchanged; batch-specific final lists and the 1,010-verse partition are still to be generated and validated.
+
+
+## Batch 03 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_03_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_03_EVENTS_CHATGPT.md) — historical/terrestrial events and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_03_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_03_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_03_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_03_PARABLES_CHATGPT.md) — parables/analogies separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 21 | 112 | 52 | 60 | 112 |
+| 22 | 78 | 17 | 61 | 78 |
+| 23 | 118 | 30 | 88 | 118 |
+| 24 | 64 | 10 | 54 | 64 |
+| 25 | 77 | 24 | 53 | 77 |
+| 26 | 227 | 178 | 49 | 227 |
+| 27 | 93 | 61 | 32 | 93 |
+| 28 | 88 | 53 | 35 | 88 |
+| 29 | 69 | 27 | 42 | 69 |
+| 30 | 60 | 16 | 44 | 60 |
+| **Total** | **986** | **468** | **518** | **986** |
+
+### Validation results
+
+- Event references: 468 lines / 468 unique references; no duplicate event references.
+- Non-event references: 518 lines / 518 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 21–30: 0.
+- Out-of-range references: 0.
+- Parable-register references: 10; all are correctly included in the non-event complement.
+- Coverage equation: 468 + 518 = 986.
+
+**Batch 03 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 31–114 have been audited. The source-index correction ledger remains the guide for later global integration.
