@@ -189,3 +189,23 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 4. **Future scenes:** 69:13–18, 69:19–24, and 69:25–37 are separate cosmic judgment, Paradise, and Hell sequences.
 
 **Surah 69 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 70 is reviewed.
+
+
+## Surah 70 — complete verse-by-verse disposition (44/44 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 70:1–7 | Eschatological scene/reference — a denier asks for the inevitable punishment and is told it is near | Future punishment and the contrast between human estimation and divine timing. |
+| 70:8–18 | Eschatological scene — sky melts, mountains become wool, relatives cannot help, and Hell calls the deniers | Future cosmic transformation, abandonment, ransom attempts, and Hell's punishment. |
+| 70:19–35 | Non-event / general believer qualities | Human anxiety/greed and the qualities of those who pray, give, believe in judgment, guard chastity, honour trusts, and maintain prayer. |
+| 70:36–41 | Non-event | General rebuke of deniers who rush toward the Prophet and false hopes of entering Gardens. |
+| 70:42 | Eschatological warning, not a developed scene | Command to leave deniers until the promised Day; no action sequence yet. |
+| 70:43–44 | Eschatological scene — people emerge rapidly from graves and approach with humbled eyes | Future resurrection and gathering, with humiliation and lowered gaze. |
+
+### Surah 70 main/supporting verse decisions
+
+1. **Future punishment:** 70:1–18 is one connected future sequence: punishment announced, cosmic change, failed ransom, and Hell.
+2. **Resurrection:** 70:43–44 is a distinct grave-emergence/gathering scene.
+3. **Believer qualities:** 70:19–35 is a general moral profile, not one named group or event.
+
+**Surah 70 status:** all 44 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 07 (Surahs 61–70; 257 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
