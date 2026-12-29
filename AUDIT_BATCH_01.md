@@ -406,3 +406,26 @@ This section checks the current event-index references against the Bengali verse
 - **2:183–184 — transfer to non-event / legislation register.** Fasting is prescribed and its general exemptions are stated; these verses do not narrate the first revelation or a particular Ramadan event.
 
 **Open checks remaining in Surah 2:** 2:185–220 has prior partial adjudication but needs the same main-versus-supporting-reference review; 2:221–260 and any event-index references not yet covered must also be checked before Surah 2 can be marked complete. No final list counts are changed by this ledger alone; exact source-list edits must follow only after the whole surah is adjudicated.
+
+
+## Surah 2 — continued verse-level adjudication (2:185–220)
+
+- **2:185–187 — transfer to non-event / legislation register.** These verses set out Ramadan fasting and its concessions, prayer, and night-time fasting rules. The reference to Qur'an revelation in Ramadan does not narrate the first revelation episode; do not infer a specific date or scene from this legal passage.
+- **2:186 — transfer to non-event.** General statement about God's nearness and answering supplication, not a particular exchange.
+- **2:188 — transfer to non-event / legal-ethical instruction.** Prohibition of wrongful appropriation and bribery; no narrated case.
+- **2:189 — transfer to non-event / calendar and Hajj-practice register.** New moons as time markers and the instruction about entering houses through doors are general guidance, not a bounded episode.
+- **2:190–194 — do not assign to a named battle as direct Qur'anic fact.** These verses contain fighting rules, restraint, sacred-month reciprocity, and a response principle. The text supplies a conflict context but does not name a campaign or establish a complete event narrative. Keep in a legal/historical-context note; if an external sabab identifies a specific campaign, label that identification as sourced inference. Binary event list: non-event unless the project deliberately includes contextual legal verses in a separate supporting register.
+- **2:195 — transfer to non-event.** General spending and self-preservation instruction.
+- **2:196–203 — transfer to non-event / Hajj-ritual register.** These verses prescribe Hajj/Umrah rites, conditions, and remembrance at named locations. They may preserve ritual geography and practice, but are not themselves a narrated historical episode. Do not treat every ritual instruction as an event.
+- **2:204–206 — transfer to non-event.** A generic description of a person's persuasive speech, destructive conduct, and arrogance; no named individual or bounded incident.
+- **2:207–209 — transfer to non-event.** General description of a class of people and exhortation to enter Islam fully; no identified episode.
+- **2:210 — retain as an eschatological-scene verse.** It depicts the coming of God and angels in cloud/shade and the final resolution. Keep distinct from past historical chronology and from the “angels created” heading.
+- **2:211–212 — transfer to non-event.** 2:211 recalls signs given to Bani Israel in a generalized admonition but does not identify a particular sign or event; 2:212 describes worldly life and the Hereafter in general.
+- **2:213 — transfer to non-event / broad salvation-history statement.** It summarizes humanity's earlier unity, the sending of prophets, scripture, and later disagreement. This is a compressed general account, not a discrete episode with a defined set of principal/supporting verses.
+- **2:214 — transfer to non-event / thematic collective history.** It refers generally to earlier communities' hardship and the cry for divine help; no community, prophet, or particular trial is identified in this verse. Do not attach it to a named campaign without contextual evidence.
+- **2:215–216 — transfer to non-event.** General spending guidance and the obligation of fighting; not a narrated occurrence.
+- **2:217 — retain only as historical-context evidence, not as a self-sufficient named-event narrative.** It refers to a dispute about fighting in a sacred month, obstruction, and expulsion. The verse itself does not name the incident or participants. If the project links it to a specific expedition, that link needs a reliable external sabab source and an explicit “contextual identification” note. For the strict event/non-event partition, keep it in the non-event/contextual register unless that external identification is documented.
+- **2:218 — transfer to non-event / collective description.** It describes believers who have believed, emigrated, and striven in God's path as a class; it does not identify a single migration or battle.
+- **2:219–220 — transfer to non-event / legal and ethical guidance.** Questions about intoxicants, gambling, spending, and orphans receive general answers; no bounded episode.
+
+**Surah 2 status:** semantic review is still open. The sections above resolve 2:104–220 at verse level, but the complete event-index audit still needs a cross-check of 2:221–286, and then a final pass over all 286 verses to verify every event record's **মূল আয়াত** versus its genuinely related parenthetical/supporting verses. The source lists have not yet been edited, so no revised final counts are claimed.
