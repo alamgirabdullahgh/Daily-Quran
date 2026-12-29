@@ -148,3 +148,20 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 2. **Deeds displayed:** 99:6–8 is the outcome/accountability phase of the same future Day.
 
 **Surah 99 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 100 is reviewed.
+
+
+## Surah 100 — complete verse-by-verse disposition (11/11 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 100:1–5 | Non-event / oath imagery | Oaths by charging horses, sparks, dawn raid, dust, and penetration into a group; no battle or campaign is named. Do not assign Badr or another campaign without reliable external evidence. |
+| 100:6–8 | Non-event | General human ingratitude and love of wealth. |
+| 100:9–11 | Eschatological scene — graves are opened, inner contents disclosed, and Allah informs people of their deeds | Future resurrection and disclosure of inward intentions. |
+
+### Surah 100 main/supporting verse decisions
+
+1. **Charging horses:** 100:1–5 is oath imagery, not a named battle narrative; traditional campaign identifications require external evidence.
+2. **Graves and inner contents:** 100:9–11 is a future resurrection/accountability scene.
+3. **Human greed:** 100:6–8 is general moral description, not one person's event.
+
+**Surah 100 status:** all 11 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 10 (Surahs 91–100; 156 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
