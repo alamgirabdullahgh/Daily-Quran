@@ -16,3 +16,18 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 2. **Scales and outcomes:** 101:6–11 is the reward/punishment phase of the same future Day.
 
 **Surah 101 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 102–110 are reviewed.
+
+
+## Surah 102 — complete verse-by-verse disposition (8/8 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 102:1–5 | Non-event / general warning | Rivalry in abundance distracts people until death/graves; general moral admonition, not a named death event. |
+| 102:6–8 | Eschatological scene — people see Hell with certainty and are questioned about blessings | Future sight of Hell and questioning/accountability. |
+
+### Surah 102 main/supporting verse decisions
+
+1. **Graves:** 102:2 is a general statement about life's end, not a named burial scene.
+2. **Hell and blessings:** 102:6–8 is a future punishment/accountability scene.
+
+**Surah 102 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 103–110 are reviewed.
