@@ -158,3 +158,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 10. **110:1–3:** retain as a collective victory/entry scene; Makkah identification is contextual and should be labelled.
 
 **Status:** Surahs 101–110 have now received full verse-level semantic disposition (59/59 verses). Batch 11 source reconciliation, exact binary partition generation and mechanical validation remain to be done before certification.
+
+
+## Surah 109 — complete verse-by-verse disposition (6/6 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 109:1–6 | Non-event / doctrinal declaration | The Prophet is instructed to declare disassociation from the opponents' worship and affirm separate religious responsibility; no specific negotiation or named encounter is narrated. |
+
+### Surah 109 main/supporting verse decisions
+
+1. **Disavowal of worship:** 109:1–6 is a doctrinal declaration, not a recorded historical negotiation scene.
+
+**Surah 109 status:** all 6 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 110 is reviewed.
