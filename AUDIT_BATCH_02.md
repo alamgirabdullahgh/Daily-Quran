@@ -427,3 +427,112 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 8. **Future judgment:** 20:102–112 and 20:124–127 are separate eschatological scenes, not historical events.
 
 **Surah 20 status:** all 135 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 02 (Surahs 11–20; 1,010 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 02 — exact source-index reconciliation ledger (Surahs 11–20)
+
+The current source index was parsed using its own মূল আয়াত / সমপর্যায়ের আয়াত sections. The changes below apply only to references from Surahs 11–20; references outside this batch must be preserved for their own audit.
+
+| Event no. | Existing heading | Required correction for Batch 02 |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 11:7; general creation statement, not a bounded event. |
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 17:42 and 20:5; theological statements, not event scenes. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 13:11, 13:13, and 16:2; general angelic/creation references, not an angel-creation narrative. |
+| 5 | জিন জাতি সৃষ্টি | Retain 15:27 as principal; remove 15:16–25, which are general sky/creation/provision statements. |
+| 7 | আদম সৃষ্টি | Retain 15:26, 15:28–29; 15:27 belongs to jinn creation, not Adam. |
+| 9 | সেজদা-অস্বীকার | Retain 15:30–33, 17:61, 18:50, 20:116 as parallel accounts. |
+| 10 | ইবলিসের বহিষ্কার | Retain 15:34–35 as direct expulsion/cursing. |
+| 11 | ইবলিসের অবকাশ প্রার্থনা | Retain 15:36–38. |
+| 12 | শয়তানের অঙ্গীকার | Retain 15:39–42, 17:62–65, 18:51; remove 15:43–44, which describes Hell's gates, not the pledge. |
+| 13 | জান্নাতে বসবাস ও নিষিদ্ধ বৃক্ষ | Retain 20:115, 20:117–119 as the command/Garden context; keep 20:120–121 under temptation/eating. |
+| 15 | নিষিদ্ধ ফল ভক্ষণ | Retain 20:120–121 as principal. |
+| 16 | তওবা ও ক্ষমা প্রার্থনা | Retain 20:122 only as the turning/forgiveness phase if this heading includes the Adam episode's resolution. |
+| 18 | পৃথিবীতে অবতরণ | Retain 20:123 as the descent command. |
+| 24 | ইদরীসের নবুওয়াত ও উচ্চ মর্যাদা | Retain 19:56–57 only as a brief retrospective summary; do not add an invented ascent narrative. |
+| 25 | নূহের দাওয়াত | Retain 11:25–36 as the preaching/dispute phase; 11:37–39 belong under Ark construction (27). |
+| 27 | কিশতী নির্মাণ | Retain 11:37–39; 11:36 is the transition/context. |
+| 28 | মহাপ্লাবন | Retain 11:40–41 as the boarding/Flood onset. |
+| 29 | নূহের অবাধ্য ছেলের মৃত্যু | Retain 11:42–43 as principal. |
+| 30 | জুদী পাহাড়ে নৌকা স্থিত হওয়া | Retain 11:44 as principal and 11:45–48 as the post-Flood dialogue/landing aftermath. Do not create a separate event from 11:49. |
+| 32 | আদ ধ্বংস | Retain 11:50–60 as one connected Hud/'Ad narrative. |
+| 33 | সামুদ জাতির উটনি | Retain 11:61–64; 11:64 is the sign/warning. |
+| 34 | সামুদ ধ্বংস | Retain 11:65–68 as the killing, punishment, and aftermath. |
+| 35 | আসহাবুল হিজর (=সামুদ) | Retain 15:80–84, but label “Thamud” as cross-textual/contextual identification; the passage itself names al-Hijr. |
+| 37 | আযরের সাথে বিতর্ক | Retain 19:42–48 as the dispute and 19:49–50 as Abraham's withdrawal/descendants. |
+| 39 | মূর্তি ভাঙা | Remove 16:120–123; these verses describe Abraham's monotheism and later prophetic command, not idol-breaking. |
+| 44 | হাজেরা-ইসমাইল মক্কায় | Retain 14:37 as principal; 14:38–41 as supporting supplication. Hajar/Ismail are contextual identifications, not named in the passage. |
+| 45 | মক্কার নিরাপত্তা দোয়া | Retain 14:35–36 as the direct prayer. |
+| 48 | ইসহাকের সুসংবাদ | Retain 11:69–73 and 15:51–56; remove 11:74–76, which are Abraham's intercession concerning Lot, not the Isaac announcement. |
+| 49 | কওমে লূত | Retain 15:57–60 as the angels' mission/rescue announcement; keep distinct from the Lot-house visit and destruction. |
+| 50 | লূত জাতি ধ্বংস | Retain 11:77–83 and 15:61–74; 11:74–76 may be supporting context only if explicitly labelled Abraham's intercession, not Lot's destruction action. |
+| 51 | আসহাবুল আইকাহ | Separate 11:84–95 (Shu'ayb/Madyan) from 15:78–79 (people of the thicket). Do not assume the two labels are identical without a source-based note. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ | Remove all Batch 02 references from event chronology; this is a retrospective/theme collection, not one event. Reassign actual episode references (e.g. 19:41–50) to their proper headings. |
+| 54 | ইউসুফের স্বপ্ন | Retain 12:4–7; 12:4 is the dream, 12:5–7 the warning/interpretation and glad tidings. |
+| 55 | কূপে নিক্ষেপ | Retain 12:8–18; move 12:19 (caravan discovery) to the Egypt-sale/arrival phase (56). |
+| 56 | মিশরে বিক্রি | Retain 12:19–21; include 12:19 as discovery by the caravan, 12:20–21 as sale/arrival. |
+| 57 | জুলেখার প্ররোচনা | Retain 12:22–29; mark “Zulaykha” as a traditional external name, not Qur'anic wording. |
+| 58 | নারীদের হাত কাটা | Retain 12:30–32. |
+| 59 | কারাবাস | Retain 12:33–42 as the prison/dreams episode. |
+| 60 | বাদশাহর স্বপ্ন | Retain 12:43–49. |
+| 61 | মিশরের মন্ত্রী হওয়া | Retain 12:50–57; 12:50–53 establish innocence, 12:54–57 appointment. |
+| 62 | ভাইদের পুনর্মিলন | Retain 12:58–92 and 12:99–101; remove 12:93–98 to Jacob's sight-restoration heading (63). |
+| 63 | ইয়াকুবের দৃষ্টি ফিরে পাওয়া | Retain 12:93–98. |
+| 66 | মুসার জন্ম | Retain 20:37–39 as infancy/rescue; rename “মূসার শৈশব ও নদীতে ভাসিয়ে উদ্ধার”. |
+| 67 | আসিয়া কর্তৃক গ্রহণ | Remove 20:40 as proof of Asiya's identity; the verse mentions the sister's intervention, return to the mother, the killing, and Madyan, but does not name Asiya. |
+| 70 | তূরে নবুওয়াত | Retain 20:9–36, 20:41–42, and 19:51–53; distinguish the call/signs, Moses' supplication/Aaron's appointment, and the retrospective Mount-call parallel. |
+| 71 | ফেরাউনের দরবারে | Retain 20:43–64 and 11:96–97 as confrontation/context; remove 11:98–99, which refer to Pharaoh's future fate in the Fire. |
+| 74 | জাদুকরদের প্রতিযোগিতা | Retain 20:57–70 as the contest and the magicians' immediate prostration/belief; 20:70 begins the belief phase. |
+| 75 | জাদুকরদের শাস্তির হুমকি | Retain 20:71–73 as Pharaoh's threat and the magicians' refusal; remove 14:5–8 (Moses' retrospective reminder of Exodus) and do not treat 20:74–76 as an execution report. |
+| 77 | মিশরে ৯ নিদর্শন | Retain 17:101–103 as the direct nine-sign reference, 17:104 as aftermath; remove duplicate 17:101 and avoid treating the summary as a detailed plague sequence. |
+| 78 | লোহিত সাগর দ্বিখণ্ডিত | Retain 20:77–79 as the sea-crossing/drowning sequence; remove 20:81–82, which concern the Mount appointment/provision and repentance. |
+| 82 | তূরে ৪০ দিন | Remove 17:2–3; they concern Moses' Book and Noah's descendants, not the forty-night appointment. Preserve the actual Mount references already present from other batches; 20:83–84 is a separate “Moses arrives ahead of his people” context for the calf episode. |
+| 84 | বাছুর পূজা | Retain 20:83–98 as one connected Samiri/calf episode; distinguish Moses' early arrival (20:83–84), Samiri's misguidance (20:85–89), Aaron's response (20:90–94), and Samiri's punishment/calf destruction (20:95–98). |
+| 86 | মান্না সালোয়া | Retain 20:80–82 as the wilderness provision/appointment context. |
+| 93 | মুসা-খিজির | Retain 18:60–82 as one connected journey with the boat, boy, and wall phases; “Khidr” is traditional identification, not a Qur'anic name. |
+| 94 | বনী ইসরাইলের দুইবার বিপর্যয় | Retain 17:4–8; do not name the invading powers as Qur'anic fact. |
+| 113 | আসহাবে কাহাফ | Retain 18:9–26 as one connected narrative; preserve uncertainty about their number. |
+| 114 | যুলকারনাইন সফর | Retain 18:83–91 for westward/eastward journeys; his identity is not named in the Qur'an. |
+| 115 | ইয়াজুজ-মাজুজ প্রাচীর | Retain 18:92–98 for the barrier construction; move 18:99–101 to the future release/judgment scene. |
+| 117 | উপমায় বর্ণিত ঘটনা | Move 16:92, 18:45, 14:24–26, 16:75–76, 13:17, and 13:14 to the parable/analogy register, not historical events. |
+| 121 | দুই বাগান মালিক কাহফ | Remove 18:32–44 from historical-event totals; it is explicitly an illustrative parable. |
+| 129 | ইয়াহইয়ার জন্ম | Retitle “যাকারিয়ার দোয়া ও ইয়াহইয়ার সুসংবাদ”; retain 19:2–11 as the prayer/announcement/sign and 19:12–15 as Yahya's early-life description, not a detailed birth scene. |
+| 132 | মারিয়ামের গর্ভধারণ | Retain 19:16–22 for withdrawal, annunciation, and pregnancy. |
+| 133 | খেজুর গাছ জন্ম | Retain 19:23–26 for labour, palm-tree provision, and instruction. |
+| 134 | দোলনায় কথা বলা | Retain 19:27–33; 19:30–33 are principal for the cradle speech. |
+| 139 | আল্লাহ-ঈসা সংলাপ | Remove 19:88–91; these are a warning about the claim that Allah has a son and cosmic consequences, not a dialogue between Allah and Jesus. The actual dialogue belongs under the future scene in 5:116–119 (Batch 01). |
+| 140 | মৌমাছির ওহী | Remove 16:68–69 from historical events; this is a general natural sign, not a one-time event. |
+| 144 | ওহী বন্ধের সময় সূরা দুহায় সান্ত্বনা | Remove 19:64–65; they are not a revelation-pause report. |
+| 148 | মিরাজ/ইসরা | Retain 17:1 as principal and 17:60 only as a tafsir-based supporting reference with a clear caveat. |
+| 150 | নির্যাতিত মুমিনদের জবরদস্তির কুফরী কথা | Retain 16:106 only as a contextual legal/historical reference; “Ammar ibn Yasir” is an external sabab identification. Remove 16:107–109 as general doctrine. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 02 references from the event chronology as a thematic collection. Move 17:73–76 to a new “Prophet pressured/attempted expulsion” entry and 17:90–93 to a separate “demands for signs” dialogue only if its anonymous/recurring nature is labelled. |
+| 155 | মক্কা ছাড়ার দোয়া | Remove 17:80, 16:41–42, and 16:110 as direct proof of the Prophet's Hijrah; these are supplication/general emigrant descriptions. |
+| 160 | ওহুদ যুদ্ধ | Remove 16:127–128; general patience and retrospective destroyed-community warning, not Uhud action. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove 16:124 and 19:34–35 from event chronology; these are legal/theological statements, not one historical episode. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূলের ঘটনা | Remove 17:85; the question about the Spirit is not a historical event. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ | Remove 11:5; general concealment statement, not one incident. |
+| 191 | মক্কা বিজয় | Remove 17:81 as direct evidence; it is a general truth/falsehood proclamation and does not name the conquest. |
+| 196 | ইয়াজুজ-মাজুজ দেয়াল ভাঙা | Retain 18:99–101 only in a future eschatological register (release/gathering/trumpet), not as a past wall-breaking report. |
+| 207 | অন্ধ বোবা হাশর | Retain 20:124–126 as principal and 17:97 as a supporting parallel; keep future scene separate from historical events. |
+| 214 | হাশরের ময়দান ও হিসাব-নিকাশ | Retain future scenes: 11:103–108, 14:42–45 and 14:48–51, 16:84–89 and 16:111, 17:13–14 and 17:71–72, 18:47–49, 20:102–112. Remove 11:109–111, 14:46–47, 20:98–101, and 20:113–114 as general/contextual statements. |
+| 216 | পুলসিরাত | Retain 19:71–72 only with a note that “Sirat bridge” is an interpretive/traditional label; the verses say all will reach/pass by it and the righteous are saved. |
+| 223 | ইবলিসের ভাষণ | Retain 14:22 as principal for Satan's future disavowal speech. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain direct future scenes: 11:106–107, 14:21, 14:49–51, 17:98–99, 18:52–53. Remove general descriptions/promises 14:16–18, 11:15–16, 13:18, 13:25, and 18:29. Keep 14:22 under event 223 if the index avoids duplicate refs. |
+| 226 | জান্নাতে প্রবেশ | Retain 13:23–24 as the direct future entry/greeting scene; remove 13:20–22, which are qualities of the righteous, not the entry scene. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Retain future-scene descriptions 11:108, 15:45–48, 14:23, 11:23, 13:29, and 18:31 only with role labels: direct entry/greeting vs general Paradise description. Avoid duplicate refs with event 226. |
+
+### Additional Batch 02 entries required
+
+- **15:78–79 — people of the thicket:** separate from Madyan/Shu'ayb (11:84–95) unless a source explicitly supports identity equivalence.
+- **16:112–113 — unnamed secure town loses its security after rejecting its messenger:** may be retained as an event candidate only with the town unnamed; “Mecca” is a traditional contextual identification.
+- **17:73–76 — opponents pressure the Prophet to compromise revelation and attempt expulsion:** new bounded opposition/expulsion-context entry; participants unnamed in the verse.
+- **17:90–93 — opponents demand extraordinary signs:** optional bounded dialogue entry; the requests are not fulfilled, and the group is unnamed.
+- **18:99–102 — Gog and Magog released, trumpet, and gathering:** future scene, distinct from the barrier construction in 18:92–98.
+- **18:107–108 — believers welcomed into Firdaus:** future Paradise scene; add to the Paradise register.
+- **19:80–82 — false gods disavow worshippers:** future scene; add to the eschatological register.
+- **19:85–87 — righteous gathered as guests and criminals driven thirsty:** future scene; add to the eschatological register.
+- **19:88–95 — claim that Allah has a son and future cosmic/judgment consequences:** future warning/scene, not an Allah–Jesus dialogue.
+- **20:102–112 — trumpet, mountains removed, assembly, and restricted intercession:** add as a distinct future judgment scene.
+- **20:124–127 — those who turn away from remembrance raised blind:** retain as future scene with 17:97 parallel.
+- **20:40 — Moses' return to his mother, killing of a man, and years in Madyan:** add to Moses' biographical sequence; do not label the verse as proof of Asiya's identity.
+
+**Reconciliation status:** this is the reference-level correction plan. The repository's original 231-heading files remain unchanged; batch-specific final lists will be generated after all Batch 02 headings and the 1,010-verse partition are reconciled.
