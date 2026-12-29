@@ -358,3 +358,51 @@ The following decisions concern the *meaning and fit of current event headings*,
 
 
 **গণনার সংশোধনী:** উপরের টেবিলে ২:১৬৫-কে অঘটন বলা হয়েছে, কিন্তু ৩৩টির provisional স্থানান্তর-গণনায় এটি ভুলবশত বাদ পড়েছিল। ২:১৬৫ বর্তমান event refs-এর অন্তর্ভুক্ত; তাই এটি যোগ করলে এই ধাপের স্থানান্তর ৩৪টি এবং provisional binary count হবে **৯৭১ event / ৫০২ non-event**। ২:১৬৬–১৬৭ এখনো আলাদা eschatological adjudication-এর জন্য স্থগিত।
+
+## Surah 2 — continued verse-level adjudication (2:104–184)
+
+This section checks the current event-index references against the Bengali verse text. The decision below concerns whether the verse belongs in an event record; it does not automatically mean that every contextual verse should be promoted to a record's **মূল আয়াত**. Within each event record, the clearest direct account remains under **মূল আয়াত** and genuine parallel/contextual references remain in parentheses / the supporting-verse section.
+
+### 2:104–123
+- **2:104 — transfer to non-event.** Address etiquette (“রায়িনা” না বলে “উনযুরনা”) and listening instruction; no narrated episode.
+- **2:105 — transfer to non-event.** General statement about hostility/envy among disbelievers of the People of the Book and polytheists; no bounded incident.
+- **2:108 — transfer to non-event.** The comparison with questions put to Moses is a general admonition; the verse does not narrate a distinct Mosaic episode.
+- **2:109 — transfer to non-event.** General warning and instruction to pardon/overlook; no single incident.
+- **2:111 — transfer to non-event.** A generalized claim attributed to Jews/Christians in debate, not a bounded dialogue scene.
+- **2:113 — transfer to non-event.** Recurring reciprocal claims between Jewish and Christian communities; thematic statement, not one identifiable event. Keep only in a thematic register if desired.
+- **2:114 — do not retain as a named historical event without an external source.** The verse condemns preventing worship at mosques and seeking their destruction, but does not identify the perpetrator, mosque, date, or specific incident. If the index intends a particular historical episode, its identification must be sourced and labelled as contextual inference. Otherwise move it to a thematic/ruling register.
+- **2:116 — transfer to non-event.** General doctrinal statement rejecting divine offspring.
+- **2:118 — transfer to non-event.** General recurring objection by people who demand direct speech/signs; not one specific encounter.
+- **2:122 — transfer to non-event.** Reminder of divine favour to Bani Israel, without narrating a bounded occurrence.
+- **2:123 — transfer to non-event.** General warning about the Day of Judgment; it does not depict a staged scene.
+- **2:124 — retain as event-linked verse, but not necessarily the principal verse.** It explicitly refers to Abraham being tested and completing the tests, followed by the leadership covenant. The tests are not specified here; do not invent their content from this verse alone.
+- **2:125–126 — contextual verses, not all equal-strength main verses.** 2:125 records the sanctuary’s designation and the command to Abraham and Ishmael to purify the House; 2:126 contains Abraham’s supplication for the land and its people. Keep these only where the event entry is specifically the sanctuary/Meccan sanctuary tradition, and distinguish the command/history from the supplication.
+- **2:127 — retain as a principal event verse for the raising of the Kaaba’s foundations by Abraham and Ishmael.** The wording directly states the action.
+- **2:128–129 — supporting/contextual verses for the same Abraham–Ishmael scene.** These are their supplications during/around the sanctuary-building context; they are not independent construction actions. Place in parentheses/supporting references, not alongside 2:127 as equal direct action verses.
+- **2:130 — transfer to non-event.** General evaluation of Abraham’s religion and his selection; no new narrated occurrence.
+- **2:131 — retain as event-linked dialogue.** A concise narrated exchange: God commands Abraham to submit and Abraham responds. It is a distinct dialogue moment, though it should not be conflated with the Kaaba-building scene unless the event record explicitly covers Abraham’s broader life.
+- **2:133 — retain as a deathbed dialogue scene involving Jacob and his sons.** This is framed as a question about the moment Jacob’s death approached. 2:132 is a testament/legacy context and can be supporting only if the record covers the same final counsel; 2:134 is a general transition and not part of the dialogue itself.
+- **2:134 — transfer to non-event.** General reminder that the earlier community has passed and is accountable for its own deeds.
+
+### 2:135–150
+- **2:135–141 — non-event/thematic material.** These verses are a polemical/doctrinal exchange about Abraham’s faith and the religious identity claimed for earlier prophets. They do not establish a new bounded historical scene. (This reinforces the earlier Surah 2 ledger.)
+- **2:142–143 — retain as the lead/context verses for the qibla-change episode.** 2:142 records the objection; 2:143 explains the test and the former direction. These are contextual framing rather than the clearest command itself.
+- **2:144 — principal event verse for the change of qibla.** The command to turn toward al-Masjid al-Haram is explicit.
+- **2:145–150 — supporting verses only where the event entry covers the immediate qibla-change discourse.** They continue the instruction, objections, and repeated direction. Do not list all of them as separate events; 2:145–147 contain argumentative/theological material, while 2:149–150 repeat and reinforce the direction. Keep them as related/contextual references in parentheses, not as independent occurrences.
+- **2:148 — transfer to non-event if the event entry is strictly the qibla-change episode.** It states a general principle of differing directions and competing in good works; it is not a direct episode detail.
+
+### 2:151–184
+- **2:151–153 — transfer to non-event.** Prophetic mission/teaching and general remembrance, gratitude, patience, and prayer instructions; not a bounded episode.
+- **2:154 — transfer to non-event as a general statement.** It refers to those killed in God’s path collectively, without identifying a particular battle or group. It may be cross-referenced thematically to martyrdom but should not be assigned to a named campaign without evidence.
+- **2:155–157 — transfer to non-event.** General testing, patience, and the response to calamity; not one narrated calamity.
+- **2:158 — transfer to non-event / ritual-practice register.** Safa and Marwa are identified as divine signs and the verse gives a Hajj/Umrah practice ruling. It is not itself a narrated historical episode of the two hills.
+- **2:159–162 — non-event/thematic warning.** General statements about concealing revealed guidance, repentance, and the consequences of disbelief; no single bounded event.
+- **2:163–164 — transfer to non-event.** Doctrinal statement and signs in creation, not a narrated creation episode.
+- **2:165 — transfer to non-event.** General description of people taking rivals besides God and the severity of divine power; no staged occurrence.
+- **2:166–167 — retain in a separate eschatological-scene register.** These verses depict a future scene in which followed leaders disavow followers and followers express regret when punishment is seen. Do not classify as a past historical event; if the binary files must include every verse, place them in event with an explicit **future/eschatological** label, not in historical chronology.
+- **2:168–177 — transfer to non-event.** General dietary instruction, warning against Satan, criticism of blind ancestral imitation, and definition of righteousness. 2:171 is explicitly a parable; keep it in the separate parable register, with binary classification non-event.
+- **2:178–179 — transfer to non-event / legal-ruling register.** Qisas legislation and its rationale; the verses do not narrate a specific homicide or settlement.
+- **2:180–182 — transfer to non-event / legal-ruling register.** General rules concerning wills and their alteration/mediation, not a specific named testament episode.
+- **2:183–184 — transfer to non-event / legislation register.** Fasting is prescribed and its general exemptions are stated; these verses do not narrate the first revelation or a particular Ramadan event.
+
+**Open checks remaining in Surah 2:** 2:185–220 has prior partial adjudication but needs the same main-versus-supporting-reference review; 2:221–260 and any event-index references not yet covered must also be checked before Surah 2 can be marked complete. No final list counts are changed by this ledger alone; exact source-list edits must follow only after the whole surah is adjudicated.
