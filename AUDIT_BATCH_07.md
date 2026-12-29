@@ -117,3 +117,26 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Examples:** 66:10–12 are moral exemplars, not separate narrative events.
 
 **Surah 66 status:** all 12 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 67–70 are reviewed.
+
+
+## Surah 67 — complete verse-by-verse disposition (30/30 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 67:1–5 | Non-event | Divine sovereignty, life/death test, layered heavens, and stars as general signs. |
+| 67:6–11 | Eschatological scene — Hell roars, its keepers question the inhabitants, and they confess rejecting warners | Future Hell entry, dialogue, and regret. Keep in the future register. |
+| 67:12 | Non-event / general reward promise | Forgiveness and great reward for those who fear Allah unseen; no entry scene. |
+| 67:13–15 | Non-event | Divine knowledge and the earth made accessible for human livelihood. |
+| 67:16–18 | Non-event / hypothetical warning and retrospective summary | Possible swallowing/stone-rain are warnings, and earlier deniers were punished generally; no actual new event is narrated. |
+| 67:19–23 | Non-event | Birds, provision, human creation, and senses as general signs. |
+| 67:24–26 | Eschatological expectation, not a bounded scene | Humanity will be gathered and the Hour's timing is known only to Allah; no developed scene. |
+| 67:27 | Eschatological scene — deniers see the promised punishment approaching and their faces darken | Future arrival of the punishment and rebuke. |
+| 67:28–30 | Non-event | General warning, reliance on Allah, and water/provision sign. |
+
+### Surah 67 main/supporting verse decisions
+
+1. **Hell dialogue:** 67:6–11 is one future scene of entry, questioning, confession, and regret.
+2. **Punishment approaching:** 67:27 is a future scene/reference; 67:24–26 is general expectation.
+3. **Natural signs:** 67:19–23 and 67:30 are recurring signs, not specific bird/water events.
+
+**Surah 67 status:** all 30 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 68–70 are reviewed.
