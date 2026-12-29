@@ -208,3 +208,47 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 5. **Natural signs:** 25:45–50 and 25:53–54 are general signs, not individual rain/shadow/sea events.
 
 **Surah 25 status:** all 77 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 26–30 are reviewed.
+
+
+## Surah 26 — complete verse-by-verse disposition (227/227 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 26:1–9 | Non-event | Revelation, opposition, creation signs, and general warning. |
+| 26:10–17 | Event — Moses is commissioned to go to Pharaoh with Aaron | Divine call, Moses' concern about denial/speech and the earlier accusation, and the command that both brothers go to Pharaoh and demand release of Israel. |
+| 26:18–22 | Event — Pharaoh confronts Moses about his upbringing and the killing of an Egyptian | Pharaoh recalls Moses' upbringing and accusation; Moses responds and mentions his flight and prophethood. |
+| 26:23–33 | Event — Moses debates Pharaoh and presents the staff/hand signs | A connected dialogue about the Lord of the worlds, followed by the staff becoming a serpent and the hand appearing bright. |
+| 26:34–40 | Event — Pharaoh consults his chiefs and summons the magicians | Pharaoh's accusation, council, decision to gather skilled magicians, and public assembly. |
+| 26:41–51 | Event — contest with the magicians and their conversion | The magicians negotiate reward, cast their ropes/staffs, Moses' staff swallows their devices, and they prostrate in belief; Pharaoh threatens them. |
+| 26:52–68 | Event — Exodus, sea crossing, and Pharaoh's drowning | Moses is commanded to leave at night; Pharaoh mobilizes and pursues; the two forces meet, the sea parts, Israelites are saved, and Pharaoh's forces drown. |
+| 26:69–82 | Event — Abraham challenges his father and people about idol worship | Abraham asks what they worship, challenges the idols' inability to hear/help/harm, rejects ancestral imitation, and declares devotion to the Creator. |
+| 26:83–89 | Event-linked prayer — Abraham's supplication and concern for the Hereafter | Abraham asks for wisdom, righteous company, lasting good mention, Paradise, forgiveness for his father, and safety on the Day of Resurrection. This is a prayer within the narrative, not a separate historical action. |
+| 26:90–102 | Eschatological scene — Paradise, Hell, and the disavowal of false gods | Paradise is brought near, Hell exposed, false gods and their worshippers thrown in, and the inhabitants dispute and regret. Keep as a future scene. |
+| 26:103–104 | Non-event | General concluding lesson about Abraham's story. |
+| 26:105–122 | Event — Noah's call, rejection, prayer, Ark rescue, and drowning | Noah warns his people, disputes with leaders, prays for judgment, is rescued with believers in the loaded Ark, and the rest are drowned. |
+| 26:123–140 | Event — Hud and the people of 'Ad | Hud's warning, the people's arrogance and building practices, rejection, and destruction. |
+| 26:141–159 | Event — Salih and Thamud; the she-camel sign and killing | Salih warns Thamud, presents the she-camel as a sign, they are warned not to harm it, they kill it, and punishment follows. |
+| 26:160–175 | Event — Lot and his people | Lot's warning, the people's response, his prayer for rescue, his family saved except the old woman, and the town destroyed by a rain of stones. |
+| 26:176–191 | Event — Shu'ayb and the people of al-Aykah | Shu'ayb warns against cheating in measure/weight and corruption; they reject him and demand a piece of the sky; the punishment of the day of shade overtakes them. Keep distinct from the Madyan account unless external evidence supports identity. |
+| 26:192–197 | Non-event | General revelation provenance and earlier scripture references; not a narrated revelation episode. |
+| 26:198–203 | Non-event | Hypothetical foreign-language recitation and the general refusal of deniers until painful punishment is seen. |
+| 26:204–209 | Eschatological warning, not a bounded historical scene | Questions whether punishment is being hastened, then warns that long enjoyment will not help when the promised punishment arrives. No named episode. |
+| 26:210–213 | Non-event | The Qur'an is not brought by devils; general warning against shirk. |
+| 26:214–220 | Non-event | Instruction to warn close relatives, kindness to believers, disavowal of disobedient opponents, reliance on Allah, and general divine knowledge. |
+| 26:221–223 | Non-event | General statement about the devils descending upon sinful liars and transmitting hearsay. |
+| 26:224–227 | Non-event | General description of poets and the exception for believing poets; no named poetic encounter. |
+
+### Surah 26 main/supporting verse decisions
+
+1. **Moses/Pharaoh:** 26:10–17 is the commission; 18–22 the past accusation/upbringing; 23–33 the debate/signs; 34–40 the council and summons; 41–51 the contest; 52–68 the Exodus and drowning. Keep these as linked phases.
+2. **Abraham:** 26:69–82 is the idol-worship challenge; 26:83–89 is his supplication, not a new historical incident.
+3. **Noah:** 26:105–122 is one complete narrative; 26:117–120 are the prayer/rescue/drowning outcome.
+4. **Hud/'Ad:** 26:123–140 is one connected event.
+5. **Salih/Thamud:** 26:141–159 is one connected event; the she-camel and punishment are distinct phases.
+6. **Lot:** 26:160–175 is one connected event.
+7. **Shu'ayb/al-Aykah:** 26:176–191 is separate from Madyan/Shu'ayb unless the relationship is supported by a reliable tafsir source.
+8. **Future scene:** 26:90–102 is a future judgment dialogue and must not be counted as past history.
+
+**Surah 26 status:** all 227 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 27–30 are reviewed.
