@@ -61,3 +61,26 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 4. **Future reversal:** 83:34–36 is a future scene of believers observing the deniers' outcome.
 
 **Surah 83 status:** all 36 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 84–90 are reviewed.
+
+
+## Surah 84 — complete verse-by-verse disposition (25/25 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 84:1–5 | Eschatological scene — sky splits, earth is spread out and expels its contents, and both obey their Lord | Future cosmic transformation and resurrection. |
+| 84:6 | Non-event / general human condition | Human beings labour toward their Lord and will meet Him; general principle. |
+| 84:7–9 | Eschatological scene — record given in the right hand, easy reckoning, and joyful return to family | Future judgment and reward. |
+| 84:10–15 | Eschatological scene — record given behind the back, despair, and entry into Hell | Future judgment and punishment; includes the denier's worldly complacency. |
+| 84:16–19 | Non-event | Oaths by twilight, night, and moon and the stages of human life; not specific astronomical events. |
+| 84:20–23 | Non-event | General criticism of disbelief and denial of revelation. |
+| 84:24 | Eschatological warning, not a developed scene | General promise of painful punishment for deniers. |
+| 84:25 | Eschatological promise, not a developed scene | General promise of unfailing reward for believers. |
+
+### Surah 84 main/supporting verse decisions
+
+1. **Cosmic transformation:** 84:1–5 is one future scene.
+2. **Right-hand record:** 84:7–9 is a distinct reward sequence.
+3. **Record behind the back:** 84:10–15 is a distinct punishment sequence.
+4. **Oaths/stages:** 84:16–19 is rhetorical oath and general life stages, not a named event.
+
+**Surah 84 status:** all 25 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 85–90 are reviewed.
