@@ -400,3 +400,94 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 6. **Future dialogue:** 30:55–57 is a distinct judgment scene.
 
 **Surah 30 status:** all 60 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 03 (Surahs 21–30; 1,010 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 03 — source-index reconciliation ledger (Surahs 21–30)
+
+The existing event index was parsed using its original মূল আয়াত / সমপর্যায়ের আয়াত labels. Apply only the following corrections to Surah 21–30 references; preserve all references outside this batch for their own audits.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 25:59; general creation statement. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 21:19–20; these describe angelic worship, not angel creation. |
+| 7 | আদম সৃষ্টি | Remove 22:5 and 23:12–14; general creation/development signs, not a narrated Adam creation episode. |
+| 25 | নূহের দাওয়াত | Retain 26:105–122, 23:23–30, 29:14–15 as parallel Noah accounts; 26:105–122 is the fuller call/rescue narrative. |
+| 27 | কিশতী নির্মাণ | Retain 23:27–29 as the Ark instruction/boarding sequence. |
+| 28 | মহাপ্লাবন | Retain 21:76–77, 23:30, 29:15, 25:37 as supporting summaries; distinguish these from the detailed Flood narrative. |
+| 31–32 | আদ জাতি / আদ ধ্বংস | Retain 26:123–140 as the detailed Hud/'Ad account; remove 29:38–40, which is a collective retrospective list, not an 'Ad narrative. |
+| 33–34 | সামুদ উটনি / সামুদ ধ্বংস | Retain 26:141–159 and 27:45–53 with phase labels: Salih's call/sign, she-camel warning/killing, conspiracy, and punishment. Remove 23:31–41 from Thamud; that passage is an unnamed later community. |
+| 39 | মূর্তি ভাঙা | Retain 21:51–67 as principal and 26:69–82, 29:16–25 as supporting parallel. Do not include 26:83–102 as part of the idol-breaking action; Abraham's prayer and future judgment are separate. |
+| 40 | অগ্নিকুণ্ডে নিক্ষেপ | Retain 21:68–70 and 29:24; remove 21:71–73, which concern Abraham/Lot rescue and descendants, not the fire. |
+| 41 | লূতের ঈমান আনা ও হিজরত | Retain 29:26 as principal; remove 21:74–75, which are Lot-rescue summaries, not Lot's belief or Abraham's migration. |
+| 47 | কাবা নির্মাণ | Retain 22:26 as principal for the House/site instruction; 22:27–29 are the Hajj proclamation and rites, not construction itself. |
+| 48 | ইসহাকের সুসংবাদ | Remove 29:27 and 29:33–35; they are Abraham's descendants and Lot's angelic rescue/destruction, not Isaac's announcement. |
+| 49 | কওমে লূত | Retain 26:165–166, 29:28–30, 27:54–56 as warning/confrontation references. |
+| 50 | লূত জাতি ধ্বংস | Retain 26:167–173, 29:31–35, 27:57–58; 25:40 may remain only as a contextual reference to the unnamed town traditionally identified with Lot's town. |
+| 51–52 | আসহাবুল আইকাহ / মেঘমালার ছায়ার আযাব | Keep 26:176–191 as one Shu'ayb/al-Aykah event; 26:189 is the punishment climax, not a separate event. Remove 29:36–37, which names Madyan/Shu'ayb and is not automatically the same group as al-Aykah. Remove 26:174–175, which is the preceding Thamud conclusion. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ | Remove all Batch 03 references from the event chronology; this is a retrospective/theme collection. Reassign direct narratives to their own headings. |
+| 65 | আইয়ুবের রোগ ও সবর | Retain 21:83–84 as principal. |
+| 66 | মুসার জন্ম | Retain 28:7 as principal; 28:3–6 are oppression/prophecy context. |
+| 67 | আসিয়া কর্তৃক গ্রহণ | Retitle neutrally as “ফেরাউনের পরিবারের হাতে মূসা; মায়ের কাছে প্রত্যাবর্তন”; retain 28:8–13. The wife is unnamed in the Qur'an; “Asiya” is traditional identification. |
+| 68 | কিবতী হত্যা ও হিজরত | Retain 28:14–21 as one episode: killing, repentance, warning, and escape. |
+| 69 | মাদইয়ানে বিবাহ | Retain 28:22–28 as the well encounter and marriage/work agreement. |
+| 70 | তূরে নবুওয়াত | Retain 28:29–35 and 27:7–12; 26:10–15 may be used only as a parallel summary of Moses' commission/signs, not as the same precise fire encounter. |
+| 71 | ফেরাউনের দরবারে | Retain 26:16–37, 28:36–39, 23:45–49, 25:35–36, 27:13–14 with role labels. These are confrontation, rejection, and council context; 25:35–36 and 23:45–49 are retrospective summaries. |
+| 74 | জাদুকরদের প্রতিযোগিতা | Retain 26:38–48 as the contest. |
+| 75 | জাদুকরদের শাস্তির হুমকি | Retain 26:49–51 as the magicians' belief and Pharaoh's threat; 26:49 is the threat, 50–51 their response. |
+| 76 | হামানের টাওয়ার | Retain 28:38 as the direct reference; the verse describes Pharaoh's command to build a high structure, but the later label “tower” should not imply that it was completed. |
+| 78 | লোহিত সাগর দ্বিখণ্ডিত | Retain 26:52–66 as the Exodus/sea-crossing sequence; remove 26:67–68, which are general concluding signs. |
+| 79 | ফেরাউনের ডুবে মরা | Retain 28:40 as principal and 26:66 as parallel; 28:39 is context for Pharaoh's arrogance. |
+| 82 | তূরে ৪০ দিন | Remove 21:48–50, 23:49, and 28:43; these are references to scripture/summary, not the forty-night appointment. |
+| 95 | কারুনের ধ্বংস | Retain 28:76–82 as principal. |
+| 101 | দাউদের লোহা | Retain 21:80 only; remove 27:15–17, which concern Solomon's inheritance/army, not David's armour. |
+| 102 | ছাগল চড়ার বিচার | Retain 21:78–79 as principal. |
+| 103 | পিঁপড়ার উপত্যকা | Retain 27:18–19 as principal; 27:15–17 are Solomon's knowledge/army context. |
+| 106 | বাতাস ও জিনের সেবা | Retain 21:81–82 as principal. |
+| 108 | হুদহুদ ও বিলকিস | Retain 27:20–28 for the hoopoe's absence/report and Solomon's letter. |
+| 109 | সিংহাসন আনয়ন | Retain 27:29–44 for the Queen's consultation, gift, throne transfer, and submission; do not present “Bilqis” as a Qur'anic name. |
+| 112 | যুলকিফলের ধৈর্য | Remove 21:85–86 from an event heading; these are a prophetic character list, not a narrated episode. |
+| 117 | উপমায় বর্ণিত ঘটনা | Move 24:35, 24:39–40, 29:41–43, 30:28, 22:73, and 22:31 (if retained as analogy) to the separate parable register. |
+| 122 | আসহাবুর রাস | Remove 25:38; it is a list of destroyed communities, not a detailed people-of-al-Rass episode. |
+| 125 | ইউনুস মাছের পেটে | Retain 21:87–88 as principal. |
+| 129 | ইয়াহইয়ার জন্ম | Retain 21:89–90 as a concise prayer/answer parallel; do not treat every phrase as a detailed birth scene. |
+| 132 | মারিয়ামের গর্ভধারণ | Retain 21:91 and 23:50 only as short summary parallels; the detailed Maryam/Jesus scenes are in Surah 19. |
+| 145 | প্রথম ওহী | Remove 26:192–212; these are revelation provenance and general warnings, not the first-revelation scene. |
+| 147 | নিকটাত্মীয়দের সতর্ক করার আদেশ | 26:214–216 is an instruction, not a narrated public gathering. Keep only as event-context if the index includes the historical start of public warning and label the external sirah setting. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 03 references as a thematic collection. Keep the direct Moses/Pharaoh and other bounded narratives in their own headings. |
+| 155 | মক্কা ছাড়ার দোয়া | Retain 28:85 only as a prophecy of return to the “place of return”; Mecca is contextual identification. Remove 28:86–88 as general instruction/doctrine. |
+| 158 | যুদ্ধের অনুমতি | Remove 22:38–41 from a named event; these are general protection/permission and community principles, not a specific battle. 22:39–40 may be recorded as historical context for wronged/exiled believers. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove 28:52–55 and 27:76 from the event chronology; these are general response/prophetic discourse. |
+| 167 | লিআন | Remove 24:6–9 from historical events; these are legal procedure, not a named couple's case. |
+| 170 | ইফক | Retain 24:11–20 as the principal passage; remove 24:10, 24:22, and 24:24–26 as broader legal/moral rules. The accused woman's identity is not stated in the Qur'an; Aisha is external asbab identification. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূল | Remove 22:52–54 and 23:93–98; these are general revelation/petition passages, not a verified specific incident. |
+| 183 | মুমিনদের দোয়া ও উক্তি | Remove the listed Batch 03 supplication/quality verses from historical-event totals; they are thematic/liturgical collections. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ | Remove 24:47–50 and 24:62–63 as recurring community rules/behaviour, not one named incident. |
+| 192 | রোমের পরাজয় | Retain 30:1–5 as principal; remove 30:6–8 as general promise/worldly knowledge/creation context. |
+| 196 | ইয়াজুজ-মাজুজ দেয়াল ভাঙা | Retain 21:95–97 as the future release/approach scene; distinguish from the historical barrier construction in 18:92–98 (Batch 02). |
+| 197 | দাব্বাতুল আরদ | Retain 27:82 as principal; clearly label as a future sign. |
+| 199 | রূহ ছিনিয়ে নেওয়া | Remove 23:99–100 from soul-taking; these verses describe a dying person's request to return and the barrier until resurrection, not angels taking the soul. Move to the after-death/escheatological register. |
+| 211 | মিজান | Retain 21:47 as principal for future scales. |
+| 212 | হাত কামড়ানো | Retain 25:27–29 as the future regret dialogue. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য ও আতঙ্ক | Retain 22:1–2 as principal; remove 23:15–16, 22:55–60, 22:66–69, and 22:71 as general doctrine/law or non-scene references. |
+| 214 | হাশরের ময়দান ও হিসাব-নিকাশ | Retain direct future scenes: 21:104, 23:101–114, 25:17–19 and 25:22–26, 27:83–90, 28:61–67 and 28:74–75, 30:12–16 and 30:55–57. Keep 30:43–45 as future expectation/context only if needed. |
+| 219 | জাহান্নামের গর্জন | Retain 25:12 as principal. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain direct future scenes: 21:98–102, 22:19–22, 23:105–114, 25:11–14, 26:90–102, 28:41–42. Remove general warning passages such as 23:63–67, 26:201–207, and 24:57. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Retain actual future welcome/entry scenes: 21:101–103, 22:14 and 22:23–24, 25:15–16 and 25:75–76, and 30:15. Remove general believer qualities/promises such as 21:105, 23:10–11, and 29:58 unless clearly labelled as non-scene promises. |
+
+### Additional Batch 03 event entries required
+
+- **27:15–19 — Solomon's army and the ant's warning:** a distinct narrated scene.
+- **27:20–44 — hoopoe, Queen of Sheba, letter, throne, and submission:** one connected narrative; “Bilqis” is traditional identification.
+- **27:45–53 — Salih/Thamud conspiracy against Salih:** retain as the plot/rescue/punishment phase of the Thamud narrative.
+- **27:54–58 — Lot warns his people and is rescued:** a concise independent narrative parallel.
+- **28:7–13 — Moses' infancy and return to his mother:** separate from his adult escape.
+- **28:14–21 — Moses kills an Egyptian and flees:** separate from Madyan.
+- **28:22–28 — Moses at the well and marriage/work agreement:** keep the women/father unnamed.
+- **28:29–35 — Moses' call at the Mount and Aaron's appointment.**
+- **28:36–42 — Pharaoh rejects Moses and is destroyed.**
+- **28:76–82 — Qarun's wealth, arrogance, and destruction.**
+- **24:11–20 — Ifk/slander incident:** add as a bounded event with external identity caveat.
+- **30:1–5 — Roman defeat and promised victory:** a historical prophecy; exact conflict/date requires external historical sourcing.
+- **16:112–113 and 17:73–76 etc. belong to earlier batch ledgers, not this batch.**
+
+**Reconciliation status:** this is the Batch 03 reference correction ledger. The original 231-heading index remains unchanged; batch-specific final lists and the 1,010-verse partition are still to be generated and validated.
