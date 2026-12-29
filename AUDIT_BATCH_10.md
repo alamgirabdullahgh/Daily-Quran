@@ -15,3 +15,23 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 2. **Oaths and soul:** 91:1–10 are general signs and moral teaching, not historical episodes.
 
 **Surah 91 status:** all 15 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 92–100 are reviewed.
+
+
+## Surah 92 — complete verse-by-verse disposition (21/21 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 92:1–4 | Non-event | Oaths by night/day and human creation as male/female, followed by the general diversity of human efforts. |
+| 92:5–7 | Non-event | General promise that generosity, piety, and belief lead to ease. |
+| 92:8–11 | Non-event | General warning about miserliness, denial, and the uselessness of wealth at decline. |
+| 92:12–13 | Non-event | General statement that guidance belongs to Allah and He owns this life and the Hereafter. |
+| 92:14–16 | Eschatological warning, not a bounded scene | General warning of the blazing Fire for the most wretched denier. |
+| 92:17–21 | Non-event / general reward promise | Description of a purified giver who seeks Allah's pleasure and will be satisfied; no named person or specific charity event. |
+
+### Surah 92 main/supporting verse decisions
+
+1. **Giving wealth:** 92:17–21 is a general moral profile, not a named person's donation.
+2. **Fire:** 92:14–16 is a general warning, not a developed Hell scene.
+3. **Night/day:** 92:1–4 are rhetorical oaths and general creation, not specific events.
+
+**Surah 92 status:** all 21 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 93–100 are reviewed.
