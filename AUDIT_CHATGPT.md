@@ -525,3 +525,15 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Compared the original `quran_event_verses.md` with the independent event list: original 4,583 reference lines / 4,576 unique; 7 repeated lines; 2,012 original references not retained as events; 45 independent event references newly added.
 - Saved the comparison and the 45 additions / 7 original duplicate references in `GLOBAL_SOURCE_INDEX_RECONCILIATION.md`.
 - **Clarification:** older entries below/above this note that say integrated lists or global validation are still pending are superseded by the dated global-consolidation record and the current verification certificate. The original 231-heading source index remains intentionally unchanged. Heading-by-heading integration of the 2,012 removals and 45 additions is still a separate pending phase.
+
+
+### 2026-12-29 — Original 231-heading source index review continued
+
+- Compared original headings **1–150** against the integrated independent event list, saving four sequential ledgers:
+  - `GLOBAL_SOURCE_INDEX_RECONCILIATION_A.md` — headings 1–35, with semantic notes on major category/label problems and likely false negatives.
+  - `GLOBAL_SOURCE_INDEX_RECONCILIATION_B.md` — headings 36–70.
+  - `GLOBAL_SOURCE_INDEX_RECONCILIATION_C.md` — headings 71–110.
+  - `GLOBAL_SOURCE_INDEX_RECONCILIATION_D.md` — headings 111–150.
+- First-pass findings include: broad creation/doctrinal descriptions incorrectly framed as discrete episodes; angel worship verses not describing angel creation; 7:189–190 not explicitly identifying Adam/Hawwa; Qur'an does not name the two sons in 5:27–31 as Habil/Qabil; some Nuh/Ad/Thamud headings include general summaries or other peoples; and several Adam narrative verses may be false negatives in the current integrated event list.
+- The comparison is not a permission to bulk-remove every non-retained reference. Some need semantic re-adjudication, and parenthetical supporting/time verses must retain their distinct role.
+- **Progress:** 150 of 231 original event headings compared; headings 151–231 remain. Original source index is still unchanged.
