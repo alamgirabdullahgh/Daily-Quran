@@ -139,3 +139,12 @@
 - Recorded main/supporting placement for the Tu'ma-related legal dispute (4:105–113), with the name treated as external sabab identification rather than Qur'anic wording.
 - Distinguished the death/angel scene (4:97–99) from general death rulings, and removed legal/thematic descriptions from named battle or staged-dialogue headings.
 - Surah 4 first pass is in progress; all 176 verses and full event-list reconciliation remain to be completed. Batch 01 remains OPEN.
+
+
+### 2026-12-29 continuation — Surahs 4–10 full first-pass sweep recorded
+- Completed and saved full verse-by-verse semantic dispositions for Surah 4 (176 verses), Surah 5 (120), Surah 6 (165), Surah 7 (206), Surah 8 (75), Surah 9 (129), and Surah 10 (109).
+- Batch 01 now has first-pass coverage of all 1,473 verses across Surahs 1–10.
+- Preserved the source index's exact distinction between মূল আয়াত and সমপর্যায়ের আয়াত in the adjudication plan; direct scene verses are not to be flattened together with supporting/contextual verses.
+- Key distinctions recorded: Surah 4 anonymous judgment dispute, angel interrogation, theft case, Sinai retrospective material, and Jesus raising; Surah 5 covenant, Holy Land refusal, two sons of Adam, Christians hearing revelation, heavenly table, and future Jesus dialogue; Surah 6 Abraham's episode and future scenes; Surah 7 separate prophetic narratives, Moses episodes, parable and primordial covenant; Surah 8 Badr phases and Meccan plot; Surah 9 treaty proclamation, Hunayn, Hijrah cave, Tabuk contexts, Masjid al-Dirar, and three left behind; Surah 10 Noah, Moses/Pharaoh, Yunus, and future judgment scenes.
+- External identifications (e.g. Thawr cave, Tu'ma, named Christian delegation, unnamed groups/individuals) are marked as contextual/traditional rather than Qur'anic wording.
+- **Batch 01 remains OPEN and is not certified final.** Next work: reconcile every existing source event heading and its exact মূল আয়াত / সমপর্যায়ের আয়াত references, apply corrections, generate the final event and non-event lists, and validate exact coverage and no overlap across all 1,473 verses.
