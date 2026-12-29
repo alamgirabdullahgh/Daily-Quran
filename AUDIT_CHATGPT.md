@@ -168,3 +168,23 @@
 | 9 | 129 | 39 | 90 | 129 |
 | 10 | 109 | 28 | 81 | 109 |
 - Next: begin Batch 02 (Surahs 11–20) with the same full verse-by-verse method.
+
+
+### 2026-12-29 — Batch 02 finalized as independent batch lists
+- Completed full verse-by-verse review of Surahs 11–20 (1,010 verses).
+- Generated BATCH_02_EVENTS_CHATGPT.md, BATCH_02_NON_EVENTS_CHATGPT.md, and BATCH_02_PARABLES_CHATGPT.md.
+- Mechanical validation: 1,010 canonical verses; 519 unique event verses; 491 unique non-event verses; zero overlap; zero missing; zero out-of-range; zero duplicate event refs.
+- The 25 parable/analogy references are all included in the non-event complement.
+- **Batch 02 (Surahs 11–20) COMPLETE.** Original repository-wide 231-heading index remains unchanged; batch-specific lists and exact source-index reconciliation ledger are saved.
+- Per-surah counts:
+| 11 | 123 | 79 | 44 | 123 |
+| 12 | 111 | 98 | 13 | 111 |
+| 13 | 43 | 0 | 43 | 43 |
+| 14 | 52 | 22 | 30 | 52 |
+| 15 | 99 | 35 | 64 | 99 |
+| 16 | 128 | 15 | 113 | 128 |
+| 17 | 111 | 29 | 82 | 111 |
+| 18 | 110 | 68 | 42 | 110 |
+| 19 | 98 | 71 | 27 | 98 |
+| 20 | 135 | 102 | 33 | 135 |
+- Next: begin Batch 03 (Surahs 21–30) with the same full verse-by-verse method.
