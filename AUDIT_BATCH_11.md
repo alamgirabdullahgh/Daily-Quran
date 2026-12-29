@@ -98,3 +98,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Orphan/poor and prayer:** 107:1–7 is a general ethical profile, not a named orphan incident or prayer gathering.
 
 **Surah 107 status:** all 7 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 108–110 are reviewed.
+
+
+## Surah 108 — complete verse-by-verse disposition (3/3 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 108:1–3 | Non-event | General promise of al-Kawthar, instruction to pray/sacrifice, and reassurance about the Prophet's opponent; no named sacrifice or specific hostile incident is narrated. |
+
+### Surah 108 main/supporting verse decisions
+
+1. **Al-Kawthar:** 108:1–3 is promise and instruction, not a narrated river-entry or sacrifice event.
+
+**Surah 108 status:** all 3 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 109–110 are reviewed.
