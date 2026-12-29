@@ -316,3 +316,40 @@ Apply these corrections only to references from Surahs 51–60; preserve all ref
 - **60:10–11 — emigrant women and treaty-related legal context, not a named individual migration.**
 
 **Reconciliation status:** this is the Batch 06 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 441-verse partition remain to be generated and validated.
+
+
+## Batch 06 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_06_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_06_EVENTS_CHATGPT.md) — historical/terrestrial events and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_06_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_06_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_06_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_06_PARABLES_CHATGPT.md) — parables/analogies separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 51 | 60 | 31 | 29 | 60 |
+| 52 | 49 | 22 | 27 | 49 |
+| 53 | 62 | 14 | 48 | 62 |
+| 54 | 55 | 48 | 7 | 55 |
+| 55 | 78 | 46 | 32 | 78 |
+| 56 | 96 | 68 | 28 | 96 |
+| 57 | 29 | 5 | 24 | 29 |
+| 58 | 22 | 6 | 16 | 22 |
+| 59 | 24 | 10 | 14 | 24 |
+| 60 | 13 | 8 | 5 | 13 |
+| **Total** | **488** | **258** | **230** | **488** |
+
+### Validation results
+
+- Event references: 258 lines / 258 unique references; no duplicate event references.
+- Non-event references: 230 lines / 230 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 51–60: 0.
+- Out-of-range references: 0.
+- Parable/analogy register: 5 references; all are correctly included in the non-event complement.
+- Coverage equation: 258 + 230 = 488.
+
+**Batch 06 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 61–114 have been audited. The source-index correction ledger remains the guide for later global integration.
