@@ -103,3 +103,17 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 3. **Conditional threat:** 96:15–19 is warning/instruction, not an enacted punishment.
 
 **Surah 96 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 97–100 are reviewed.
+
+
+## Surah 97 — complete verse-by-verse disposition (5/5 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 97:1–5 | Event — the Qur'an is sent down on Laylat al-Qadr and angels/the Spirit descend by their Lord's command | A specific sacred-night revelation/angelic descent scene, with peace continuing until dawn. Do not automatically equate this with the first revelation of 96:1–5; the relation and chronology require source-based explanation. |
+
+### Surah 97 main/supporting verse decisions
+
+1. **Laylat al-Qadr:** 97:1–5 is one connected revelation/angelic descent scene.
+2. **Chronology:** this passage does not by itself establish whether the night is the first revelation night or a recurring annual decree night; avoid conflating it with 96:1–5 without evidence.
+
+**Surah 97 status:** all 5 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 98–100 are reviewed.
