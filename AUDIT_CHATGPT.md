@@ -372,3 +372,23 @@ Files:
 
 Latest batch audit commit: `38df15242c70c290135c3866eaf832f56d8d38bd`.
 Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20), using the same rules and saving a separate batch ledger; the global source index remains unchanged until all ten-surah batches are complete.
+
+
+### 2026-12-29 — Batch 10 finalized as independent batch lists
+- Completed full verse-by-verse review of Surahs 91–100 (114 verses; initial 156 count corrected after canonical recount).
+- Generated BATCH_10_EVENTS_CHATGPT.md, BATCH_10_NON_EVENTS_CHATGPT.md, and BATCH_10_PARABLES_CHATGPT.md.
+- Mechanical validation: 114 canonical verses; 35 unique event references; 79 unique non-event references; zero overlap; zero missing; zero out-of-range; zero duplicate event refs.
+- No standalone parable entries were assigned in this batch.
+- **Batch 10 (Surahs 91–100) COMPLETE.** Original 231-heading source index remains unchanged; batch-specific lists and exact source-index reconciliation ledger are saved.
+- Per-surah counts:
+| 91 | 15 | 5 | 10 | 15 |
+| 92 | 21 | 0 | 21 | 21 |
+| 93 | 11 | 3 | 8 | 11 |
+| 94 | 8 | 0 | 8 | 8 |
+| 95 | 8 | 0 | 8 | 8 |
+| 96 | 19 | 11 | 8 | 19 |
+| 97 | 5 | 5 | 0 | 5 |
+| 98 | 8 | 0 | 8 | 8 |
+| 99 | 8 | 8 | 0 | 8 |
+| 100 | 11 | 3 | 8 | 11 |
+- Next: begin Batch 11 (Surahs 101–110) with the same full verse-by-verse method.
