@@ -536,3 +536,40 @@ The current source index was parsed using its own মূল আয়াত / �
 - **20:40 — Moses' return to his mother, killing of a man, and years in Madyan:** add to Moses' biographical sequence; do not label the verse as proof of Asiya's identity.
 
 **Reconciliation status:** this is the reference-level correction plan. The repository's original 231-heading files remain unchanged; batch-specific final lists will be generated after all Batch 02 headings and the 1,010-verse partition are reconciled.
+
+
+## Batch 02 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_02_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_02_EVENTS_CHATGPT.md) — historical/terrestrial events and a separate future/eschatological-scene section, preserving মূল আয়াত and সমপর্যায়ের আয়াত.
+- [BATCH_02_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_02_NON_EVENTS_CHATGPT.md) — complementary non-event verses, by surah.
+- [BATCH_02_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_02_PARABLES_CHATGPT.md) — parables/analogies separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 11 | 123 | 79 | 44 | 123 |
+| 12 | 111 | 98 | 13 | 111 |
+| 13 | 43 | 0 | 43 | 43 |
+| 14 | 52 | 22 | 30 | 52 |
+| 15 | 99 | 35 | 64 | 99 |
+| 16 | 128 | 15 | 113 | 128 |
+| 17 | 111 | 29 | 82 | 111 |
+| 18 | 110 | 68 | 42 | 110 |
+| 19 | 98 | 71 | 27 | 98 |
+| 20 | 135 | 102 | 33 | 135 |
+| **Total** | **1,010** | **519** | **491** | **1,010** |
+
+### Validation results
+
+- Event references: 519 lines / 519 unique references; no duplicate event references.
+- Non-event references: 491 lines / 491 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 11–20: 0.
+- Out-of-range references: 0.
+- Parable-register references: 25; all are correctly included in the non-event complement.
+- Coverage equation: 519 + 491 = 1,010.
+
+**Batch 02 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 21–114 have been audited. The source-index correction ledger remains the guide for a later global integration pass.
