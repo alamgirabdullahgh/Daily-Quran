@@ -110,3 +110,26 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 7. **Future scenes:** 54:6–8, 54:47–48, and 54:54–55 are eschatological.
 
 **Surah 54 status:** all 55 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 55–60 are reviewed.
+
+
+## Surah 55 — complete verse-by-verse disposition (78/78 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 55:1–13 | Non-event | Qur'an teaching, human creation, celestial order, plants, balance, earth, and provision as general signs. |
+| 55:14–18 | Non-event | Human and jinn creation and the two east/west horizons are stated generally; not a narrated creation episode. |
+| 55:19–25 | Non-event | Two seas, barrier, pearls/coral, and ships as recurring natural signs. |
+| 55:26–30 | Non-event | Mortality of creation and divine sovereignty. |
+| 55:31–36 | Eschatological scene — humans and jinn challenged, then fire/flame and smoke are sent | Future confrontation and inability to escape the bounds of the heavens/earth without authority; keep in the future register. |
+| 55:37–45 | Eschatological scene — sky splits, criminals are recognized and dragged between Hell and boiling water | Future cosmic change, judgment, and punishment. |
+| 55:46–60 | Eschatological scene — first pair of Gardens and their rewards | Future Paradise scene with springs, fruit, couches, companions, and reward for good deeds. |
+| 55:61–76 | Eschatological scene — second pair of Gardens and their rewards | Further future Paradise description, with dark-green gardens, springs, fruit, and companions. |
+| 55:77–78 | Non-event | Closing praise of the Lord's majestic and generous name. |
+
+### Surah 55 main/supporting verse decisions
+
+1. **Future judgment:** 55:31–45 is a connected challenge, cosmic transformation, and punishment sequence.
+2. **Paradise:** 55:46–60 and 55:61–76 are two distinct future Garden descriptions; keep separate.
+3. **Natural signs:** 55:14–25 are recurring creation/sea signs, not one specific human/jinn creation or sea-journey event.
+
+**Surah 55 status:** all 78 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 56–60 are reviewed.
