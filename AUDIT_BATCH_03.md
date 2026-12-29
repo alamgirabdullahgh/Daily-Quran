@@ -252,3 +252,40 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 8. **Future scene:** 26:90–102 is a future judgment dialogue and must not be counted as past history.
 
 **Surah 26 status:** all 227 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 27–30 are reviewed.
+
+
+## Surah 27 — complete verse-by-verse disposition (93/93 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 27:1–6 | Non-event | Revelation and general descriptions of believers/disbelievers. |
+| 27:7–14 | Event — Moses sees the fire, receives the call/signs, and Pharaoh's people reject them | Moses approaches the fire, hears the divine call, sees the staff and hand signs, and Pharaoh's people reject them in arrogance. Keep as one connected call/sign/rejection episode. |
+| 27:15–19 | Event — Solomon inherits David's knowledge, gathers his forces, and hears the ant | Solomon's knowledge and speech, army of jinn/humans/birds, arrival at the ant valley, the ant's warning, and Solomon's prayer. Keep as one connected episode. |
+| 27:20–28 | Event — hoopoe missing, brings news of Sheba, and Solomon sends a letter | Solomon notices the hoopoe's absence, threatens discipline, hears its report about the Queen of Sheba and sun worship, and sends a letter through the bird. |
+| 27:29–35 | Event — Queen of Sheba consults her council and considers Solomon's letter | The Queen reads the letter, consults her chiefs, and decides to send a gift. |
+| 27:36–37 | Event — Solomon rejects the gift and warns of his power | The envoy returns with the gift; Solomon refuses it and threatens to come with an army. |
+| 27:38–40 | Event — Solomon asks for the Queen's throne and it is brought | A jinn and a person with knowledge offer to bring the throne; it appears before Solomon. |
+| 27:41–44 | Event — the throne is altered, the palace floor is mistaken for water, and the Queen submits | The Queen recognizes the throne, enters the crystal/polished palace, and declares submission to Allah. |
+| 27:45–53 | Event — Salih and Thamud, conspiracy against Salih, and destruction | Salih calls his people, they divide and dispute, nine men plot to kill him and his family, Allah's counter-plan prevails, and the plotters/their people are destroyed. Believers are rescued. |
+| 27:54–58 | Event — Lot warns his people and his household is rescued | Lot rebukes his people, they demand his expulsion, he prays for rescue, and he and his family are saved except his wife; punishment rains upon the people. |
+| 27:59–64 | Non-event | General praise and rhetorical questions about creation, provision, rain, and divine response. |
+| 27:65–75 | Non-event | General knowledge of the unseen, resurrection denial, and warning. |
+| 27:76–81 | Non-event | Qur'an clarifies disputes; general guidance, reliance, and limits of warning. |
+| 27:82 | Eschatological scene — the Beast emerges and speaks to people | Future sign near the Hour. Keep in a future register, not historical chronology. |
+| 27:83–85 | Eschatological scene — groups gathered and questioned | Future gathering of deniers, questioning about rejecting signs, and punishment becoming due. |
+| 27:86 | Non-event | Night/day as general signs. |
+| 27:87–90 | Eschatological scene — trumpet, mountains moving, and recompense | Future trumpet blast, universal fear, mountains moving, and reward/punishment according to deeds. |
+| 27:91–93 | Non-event | General mission to worship the Lord of the sacred city, recitation, and warning. |
+
+### Surah 27 main/supporting verse decisions
+
+1. **Moses:** 27:7–14 is one connected call/sign/rejection scene; do not split the staff and hand signs into separate historical events.
+2. **Solomon and the ant:** 27:15–19 is one scene; 27:18 is the ant's warning and 27:19 Solomon's response.
+3. **Queen of Sheba:** 27:20–44 is one connected diplomatic narrative with phases: hoopoe report/letter, consultation/gift, throne transfer, and submission. The Queen's personal name “Bilqis” is not stated in the Qur'an; mark it as traditional identification.
+4. **Salih/Thamud:** 27:45–53 is one episode; the nine plotters and their conspiracy are explicitly described, but their names are not.
+5. **Lot:** 27:54–58 is a concise warning/rescue/punishment account.
+6. **Future scenes:** 27:82–85 and 27:87–90 are eschatological; keep distinct from historical events.
+
+**Surah 27 status:** all 93 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 28–30 are reviewed.
