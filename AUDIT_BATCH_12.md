@@ -40,3 +40,18 @@
 4. Keep any identification of Abu Lahab's wife or the sorcery report explicitly marked as external tradition/tafsir, not direct Qur'anic wording.
 
 **Status:** all 20 verses in Surahs 111–114 have been adjudicated. This completes the 12-batch semantic pass; global consolidation and whole-Qur'an mechanical validation are now required.
+
+
+## Batch 12 — final mechanical validation (2026-12-29)
+
+- Canonical verses in Surahs 111–114: 20.
+- Event/future-scene references: 3 (111:3–5).
+- Non-event references: 17 (111:1–2, 112:1–4, 113:1–5, 114:1–6).
+- Event/non-event overlap: 0.
+- Missing references: 0.
+- Out-of-range references: 0.
+- Duplicate event references: 0.
+- Parable register: 0 standalone references.
+- Coverage equation: 3 + 17 = 20.
+
+**Batch 12 status: COMPLETE.** This finishes the verse-by-verse audit of all 114 surahs. Next step is whole-Qur'an consolidation and global mechanical validation across all twelve batch files; the original source index remains unchanged pending that integration.
