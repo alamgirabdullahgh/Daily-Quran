@@ -2021,3 +2021,50 @@ Compared the current Surah 8 event headings and references with the Bengali text
 - 8:55–60 and 8:61–64 are general instructions, not evidence for named tribal or reconciliation episodes.
 
 **Surah 8 status:** current event-index references have received a first-pass reconciliation. A complete verse-by-verse sweep of all 75 verses and exact source-list edits remain pending.
+
+
+## Surah 9 — first-pass event-index reconciliation
+
+Compared the current Surah 9 event headings and their references with the Bengali text. This surah contains specific historical episodes (Tabuk, Hunayn, Masjid al-Dirar, the three who stayed behind) alongside treaty declarations, legal instructions and broad descriptions of hypocrites. Do not merge these categories.
+
+### Direct historical episodes
+- **9:1–6 — proclamation concerning treaties and the four-month period:** this is a public declaration and policy concerning treaty-breaking polytheists, with a protection/safe-conduct clause in 9:6. It is not one battle. Keep as a proclamation/treaty event only if the chronology includes public declarations; 9:5 is a legal instruction in its historical context, not a self-contained battle report.
+- **9:25–27 — Hunayn:** 9:25 directly names Hunayn and describes the believers' confidence in their numbers and subsequent retreat; 9:26 describes divine reassurance and unseen forces; 9:27 the possibility of repentance. Keep as one battle episode. 9:27 is aftermath/mercy, not a separate battle.
+- **9:38–57 and 9:81–87 — Tabuk mobilisation and hypocrites' excuses:** these passages contain exhortations, excuses, and descriptions related to the Tabuk expedition. They are not all direct battle action. Use 9:38–41 for the call to mobilise; 9:42–52 and 9:81–87 for excuses and non-participation; 9:117 for the difficult expedition context; 9:120–121 for hardship and recorded deeds. Do not claim a battlefield engagement at Tabuk from these verses.
+- **9:40 — Cave during the Hijrah:** direct reference to the Prophet and his companion in the cave during expulsion. Keep as the Qur'anic reference for the cave episode; it does not name Abu Bakr in the verse, so identify the companion by traditional historical context, not as a name stated in the Qur'an.
+- **9:107–110 — Masjid al-Dirar:** direct description of the mosque built to cause harm, disbelief, division and as an outpost for an opponent. 9:107 is the principal verse; 9:108–110 give the command not to stand there, contrast with the mosque founded on piety, and the parable of foundations. Keep one connected event.
+- **9:114 — Abraham's prayer for his father:** this is a retrospective explanation that Abraham's seeking forgiveness was due to a promise, then he dissociated when the enmity became clear. It is not a new standalone prayer event; connect only as context to Abraham's father episode elsewhere.
+- **9:117 — Allah's mercy to the Prophet, Muhajirun and Ansar in the difficult hour:** general reference to the expedition of hardship, often contextualised as Tabuk. It is a supporting contextual verse, not a separate event.
+- **9:118 — the three whose case was deferred:** direct event-bearing account of the three believers whose repentance was deferred until the earth felt constricted. Keep as a distinct episode; the verse does not name them. Traditional names should be marked as external historical identification.
+- **9:25–27 and 9:117–118 are different episodes:** do not combine Hunayn with the three who stayed behind or the difficult expedition.
+
+### Thematic/legal and retrospective passages
+- **9:7–24 — treaty relations, sacred mosque, fighting and loyalty:** mainly legal/political exhortation and argument. Not one named event.
+- **9:28 — polytheists barred from the Sacred Mosque:** policy/legal declaration, not a scene of one expulsion.
+- **9:30–37 — doctrinal polemic and calendar practice:** not a single chronological incident.
+- **9:58–80, 9:88–106, 9:111–116, 9:119–129 — recurring descriptions, exhortations and general doctrine:** do not bundle these as one bounded “hypocrites' statements” event. Separate the specific historical references from thematic discourse.
+- **9:53–55, 9:69–70, 9:75–80, 9:97–99, 9:101, 9:124–127 — descriptions of hypocrites/Bedouin and recurring conduct:** thematic corpus, not one named scene.
+- **9:129 — Allah as Lord of the Throne:** general doctrinal conclusion, not a narrated event involving the Throne. Remove from “Arsh-Kursi-Lawh” as an event.
+- **9:114 — remove from “previous nations' destruction”:** it concerns Abraham's father and his seeking forgiveness, not destruction of an earlier nation.
+- **9:1–6 and 9:28 are not “Farewell Hajj” itself:** the declaration is associated with the pilgrimage context, but these verses do not narrate the Farewell Hajj journey. The event title should be “Barā'ah proclamation / treaty declaration” rather than “Farewell Hajj” if the entry is based on these verses.
+- **9:40 is the cave episode; 9:25–27 is Hunayn; 9:107–110 is Masjid al-Dirar; 9:118 is the three whose repentance was deferred.** Keep each distinct.
+
+### Existing-heading corrections
+1. **“আরশ-কুরসি-লওহে মাহফুজ” (9:129): remove.** 9:129 states Allah is sufficient and Lord of the Mighty Throne; it is a doctrinal closing statement, not an event.
+2. **“পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ” (9:114): remove.** This verse is about Abraham's seeking forgiveness for his father and later dissociation, not a destruction episode.
+3. **“সওর গুহা” (9:40): retain.** This is the direct Qur'anic cave reference; label the companion's name as external historical identification if supplied.
+4. **“মসজিদে দিরার” (9:107–110): retain.** 9:107 is the principal verse; 9:108–110 are connected supporting/contextual verses.
+5. **“হুনাইন” (9:25–27): retain.** 9:25–26 are the main battle and divine support; 9:27 is aftermath/repentance context.
+6. **“তাবুক” (9:38–57, 9:81–87, 9:117, 9:120–121): retain as an expedition-context cluster, but do not imply an actual battle took place at Tabuk.** Separate mobilisation, excuses, hardship and post-expedition repentance.
+7. **“৯ হিজরির হজে মুশরিকদের সাথে সম্পর্কচ্ছেদের ঘোষণা (বারাআত)” (9:1–6, 9:28): rename as the Barā'ah/treaty proclamation.** The verses do not narrate the whole Hajj journey.
+8. **“তিন সাহাবী” (9:118): retain as “তিন ব্যক্তির তওবা বিলম্বিত হওয়া” or equivalent neutral title.** The verse itself does not name them; the traditional names are external.
+9. **“মুনাফিকদের উক্তি ও আচরণ” (large Surah 9 ranges): do not treat as one event.** Split the genuinely bounded episodes (e.g., Masjid al-Dirar and excuses around Tabuk) from recurring thematic descriptions.
+
+### Main/supporting verse placement
+- Hunayn: 9:25 is the principal battle description; 9:26 is direct divine support; 9:27 is aftermath.
+- Masjid al-Dirar: 9:107 is the principal description; 9:108–110 are supporting and explanatory.
+- Cave: 9:40 is the direct Qur'anic verse; avoid inventing additional parenthetical references based only on shared Hijrah context.
+- Three whose repentance was deferred: 9:118 is the principal verse; related expedition references may be contextual, but must not be represented as direct parallel accounts.
+- Tabuk: keep mobilisation and excuses separate from battle-action claims; no battle at Tabuk is narrated in these cited verses.
+
+**Surah 9 status:** all current Surah 9 event-index references have received a first-pass reconciliation. A full verse-by-verse sweep of all 129 verses and exact source-list edits remain pending.
