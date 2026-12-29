@@ -133,3 +133,37 @@ Scope: Surahs 21–30. Classification remains strict: bounded narrated scenes ar
 5. **Future scenes:** 23:99–114 are eschatological and must be kept separate from past historical events.
 
 **Surah 23 status:** all 118 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 24–30 are reviewed.
+
+
+## Surah 24 — complete verse-by-verse disposition (64/64 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 24:1–5 | Non-event / legal rulings | Surah opening and rules concerning zina/false accusation; general legislation, not a named case. |
+| 24:6–10 | Non-event / legal procedure | Li'an procedure for spouses; no specific named couple or narrated case. |
+| 24:11–20 | Event — the slander/Ifk incident and divine exoneration | A specific accusation circulated by a group, followed by the believers' response, warning, and divine declaration of innocence. The Qur'an does not name the accused woman or accusers; the identification with Aisha and the historical details are external asbab/sirah context and must be labelled as such. |
+| 24:21–26 | Non-event | General moral warning, false accusation rules, and purity/impurity principles. |
+| 24:27–29 | Non-event / legal etiquette | Rules for entering homes and greeting; not a narrated visit. |
+| 24:30–31 | Non-event / legal instruction | Modesty and gaze instructions. |
+| 24:32–33 | Non-event / legal instruction | Marriage, chastity, and emancipation guidance. |
+| 24:34 | Non-event | General revealed signs and lessons from earlier peoples. |
+| 24:35 | Parable — Light Verse | Explicit analogy of divine light; keep in the parable register, not historical events. |
+| 24:36–38 | Non-event | General praise of worshippers and their devotion. |
+| 24:39–40 | Parable / analogy | Mirage and layered darkness analogies; not historical scenes. |
+| 24:41–45 | Non-event | Creation signs and universal glorification. |
+| 24:46–54 | Non-event | Guidance, obedience, and general community conduct. |
+| 24:55 | Eschatological promise, not a bounded scene | Promise of succession, security, and establishment for believers; future promise without a narrated action/dialogue sequence. |
+| 24:56–58 | Non-event / legal instruction | Prayer, obedience, and household privacy rules. |
+| 24:59–61 | Non-event / legal etiquette | Household entry and food/social permissions. |
+| 24:62–64 | Non-event | Community protocol and divine knowledge; no specific gathering or incident. |
+
+### Surah 24 main/supporting verse decisions
+
+1. **Ifk/slander incident:** 24:11–20 is the direct passage. Keep it as one event, with 24:11–16 as the accusation/response and 24:17–20 as warning and moral conclusion. The names and full chronology come from external asbab sources, not the Qur'anic wording.
+2. **Legal rulings:** 24:1–10 and 24:27–33 are laws, not individual cases.
+3. **Parables:** 24:35 and 24:39–40 belong in the parable register.
+4. **Succession promise:** 24:55 is a promise, not a discrete historical succession event.
+
+**Surah 24 status:** all 64 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 25–30 are reviewed.
