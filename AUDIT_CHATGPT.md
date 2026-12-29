@@ -459,3 +459,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Recorded the brothers' offerings/murder/burial narrative (5:27–31), Moses and the Holy Land (5:20–26), testament witness dispute (5:106–108), disciples' request for the heavenly table (5:112–115), and the future Jesus dialogue (5:116–119).
 - Flagged important false associations: 5:12 is not the raised-mountain episode; 5:11 does not identify Hamra al-Asad; 5:3 does not itself narrate the Farewell Hajj; 5:110 is a separate retrospective address, not the future questioning scene.
 - Surah 5 first-pass review is saved in `AUDIT_BATCH_01.md`; exact event/non-event output edits and the final mechanical partition check remain pending.
+
+
+### 2026-12-29 continuation — Surah 6 existing-event review saved
+- Compared every current Surah 6 event-index reference against the Bengali verse text.
+- Corrected the Adam-creation association (6:2), separated the Abrahamic celestial demonstration from the generic “search” label (6:74–83), and flagged the overlap between the Abraham and Azar headings.
+- Separated the actual future scenes (6:22–24, 6:27–30, 6:128–130) from generic warnings and historical summaries.
+- Removed the prophetic list (6:84–90) and Moses' Book reference (6:154) from the generic destruction heading.
+- This is a first-pass review of currently cited verses, not yet a complete 165-verse Surah 6 sweep. Exact output-list edits and full partition validation remain pending.
