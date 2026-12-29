@@ -491,3 +491,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Corrected 9:114: it concerns Abraham's seeking forgiveness for his father, not a previous-nations destruction episode.
 - Clarified that the Barā'ah verses are a treaty/proclamation passage, not a narration of the full Farewell Hajj; Tabuk passages do not narrate a battle at Tabuk.
 - Current-reference review saved; full 129-verse sweep and exact output-list edits remain.
+
+
+### 2026-12-29 continuation — Surah 10 first-pass reconciliation saved
+- Reviewed the current Surah 10 event-index references and compared them with the Bengali text.
+- Confirmed the Nuh narrative (10:71–73), Moses/Pharaoh confrontation and magicians (10:75–82), Moses' supplication (10:88–89), Pharaoh's drowning (10:90–92), and Yunus' people (10:98) as separate connected narrative clusters.
+- Corrected 10:83–87: these verses concern believers' fear/trust and the instruction about houses/prayer, not a magicians' execution threat or an enumeration of nine signs.
+- Removed 10:24 from historical events as a parable; separated future gathering scenes from general judgment doctrine; flagged 10:3 and 10:129 as doctrinal statements rather than detailed events.
+- Current-reference review saved. Complete verse-by-verse sweeps and exact source-list edits for Surahs 6–10 remain pending; Batch 01 is not certified final.
