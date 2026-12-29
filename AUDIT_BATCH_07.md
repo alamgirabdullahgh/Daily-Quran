@@ -21,3 +21,22 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 4. **General victory promise:** 61:10–13 is exhortation/promise, not a named battle.
 
 **Surah 61 status:** all 14 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 62–70 are reviewed.
+
+
+## Surah 62 — complete verse-by-verse disposition (11/11 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 62:1–4 | Non-event | Divine glorification, the Prophet's teaching mission, and general divine favour. |
+| 62:5 | Parable — those who were given the Torah but did not bear its responsibility are compared to a donkey carrying books | Explicit analogy; keep in the parable register, not historical events. |
+| 62:6–8 | Non-event / general challenge and death doctrine | General challenge to those claiming exclusive divine friendship and reminder that death cannot be escaped; no named death scene. |
+| 62:9–10 | Non-event / legal instruction | General Friday prayer and post-prayer livelihood instructions. |
+| 62:11 | Event — some people leave the Prophet standing during the sermon when a trade caravan/entertainment arrives | A specific incident of people dispersing toward commerce/entertainment while the Prophet is standing; keep as one event. The exact caravan details and date require external sirah sourcing. |
+
+### Surah 62 main/supporting verse decisions
+
+1. **Friday sermon interruption:** 62:11 is the direct event verse; 62:9–10 are the general Friday prayer rules, not the same incident.
+2. **Torah-bearer analogy:** 62:5 is a parable, not a historical event.
+3. **Death challenge:** 62:6–8 is general doctrine, not an individual death event.
+
+**Surah 62 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 63–70 are reviewed.
