@@ -392,3 +392,13 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 | 99 | 8 | 8 | 0 | 8 |
 | 100 | 11 | 3 | 8 | 11 |
 - Next: begin Batch 11 (Surahs 101–110) with the same full verse-by-verse method.
+
+
+### 2026-12-29 — Batch 11 finalized as independent batch lists
+- **Batch 11 (Surahs 101–110) COMPLETE.** All 59 verses were adjudicated, with historical and eschatological scenes separated.
+- Batch 11 event list: 28 unique refs; non-event list: 31 unique refs; overlap 0; missing 0; total 28+31=59.
+- Corrections include removing 106:1–4 from Ashab al-Fil, moving 107:1–7 and 109:1–6 out of event categories, removing 108:1–3 as a standalone event, and adding 101:1–11 / 102:6–8 / 104:4–9 as future scenes.
+- 110:1–3 retained as the victory and mass-entry scene; identifying it specifically with the conquest of Makkah is labelled contextual, not explicit Qur'anic wording.
+- Saved files: `AUDIT_BATCH_11.md`, `BATCH_11_EVENTS_CHATGPT.md`, `BATCH_11_NON_EVENTS_CHATGPT.md`.
+- Latest audit checkpoint commit: `370f720a796bc24f68829c64f9251279682888e1`.
+- **Next: Batch 12 (Surahs 111–114)**. This final batch is shorter; after it, consolidate all 12 batch outputs, rerun global validation and prepare the integrated final lists. Do not rewrite the original 231-heading source index until global reconciliation is complete.
