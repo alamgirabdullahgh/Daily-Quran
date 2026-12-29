@@ -1564,3 +1564,71 @@ All 206 verses of Al-A'raf were checked against the Bengali source text. The nar
 20. Keep 7:187–188 as a warning/question about the Hour, not an actual staged arrival.
 
 **Status after this sweep:** all 206 verses of Surah 7 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
+
+
+## Surah 8 — complete verse-by-verse semantic disposition (second sweep)
+
+All 75 verses were checked against the Bengali source text. This surah is strongly connected to Badr, but not every legal, ethical or doctrinal verse is itself a battle action. Historical identification with Badr is explicit or strongly contextual in the surah; finer sirah details still require external sourcing.
+
+| Verse(s) | Disposition | Reason / boundary |
+|---|---|---|
+| 8:1 | Event-linked, Badr context | Dispute over spoils is tied to the aftermath of the battle; it is a direct contextual verse for the Badr episode, though its main function is the ruling on spoils. |
+| 8:2–4 | Non-event | General description of believers. |
+| 8:5–8 | Event, Badr departure/context | The Prophet is brought out from his home for the truth, and the two groups are discussed; these verses frame the Badr campaign and the intended encounter. |
+| 8:9–10 | Event, Badr divine aid | Supplication and promise of angelic reinforcement; 8:9 is the direct prayer/aid verse, 8:10 explains its purpose. |
+| 8:11 | Event, Badr battlefield preparation | Sleep, rain, purification and strengthening of feet are described in the battle context. |
+| 8:12–14 | Event, Badr battle scene | Angelic encouragement/command and punishment of opposing fighters; retain as the battle scene, not as a generic angel-creation event. |
+| 8:15–16 | Non-event / general battle rule | Address to believers about not fleeing when facing an enemy; normative instruction. |
+| 8:17–18 | Event, Badr | The throwing of dust/handful and attribution of the outcome to Allah are explicitly tied to the battle; 8:17 is principal, 8:18 is its explanatory continuation. |
+| 8:19 | Event-linked conclusion / general warning | Addresses the opposing side after the decisive encounter; related to Badr outcome but phrased as warning and invitation to desist. |
+| 8:20–25 | Non-event | General obedience, moral exhortation and warning against discord/tribulation. |
+| 8:26 | Retrospective community reminder | Recalls the believers' former weakness, fear and Allah's protection/provision; not a distinct named migration or battle. |
+| 8:27–29 | Non-event | Trust, wealth/children as test, and general guidance. |
+| 8:30 | Event | A specific plot by disbelievers to detain, kill or expel the Prophet; a bounded Meccan conspiracy. The detailed identification with Dar al-Nadwa/sirah accounts is external context and should be labelled as such. |
+| 8:31–32 | Event-linked response / polemic | The opponents' dismissal of revelation and challenge for punishment are connected to the conspiracy/discourse setting, but do not independently narrate the plot's mechanics. |
+| 8:33 | Non-event / general condition | General statement that punishment is withheld while the Prophet is among them and they seek forgiveness. |
+| 8:34–35 | Non-event / thematic | Obstruction at the Sacred Mosque and pagan ritual of whistling/clapping; not a single time-specific event. |
+| 8:36–37 | Non-event / general opposition | General spending to obstruct Allah's path and sorting of pure/impure; no named funding episode. |
+| 8:38–40 | Non-event / general instruction | General invitation to desist and fighting instruction; not a report of one named campaign. |
+| 8:41 | Event, Badr reference | Explicitly mentions the “Day of Furqan” when the two forces met; principal direct cross-reference to Badr and the spoils ruling. |
+| 8:42–44 | Event, Badr battlefield arrangement | Location of the two forces/c caravan, divine determination and how each side saw the other; direct battle context. |
+| 8:45–46 | Non-event / battle instruction | General rules for steadfastness, remembrance and avoiding dispute when facing a force; not a unique event. |
+| 8:47 | Event-linked, Badr march | Describes those who went out boastfully and to show off, in the Badr context; retain as contextual conduct, not a separate battle. |
+| 8:48 | Event, Badr | Satan's encouragement and withdrawal when the two forces meet; direct Badr scene. |
+| 8:49 | Event-linked, Badr reaction | Hypocrites and diseased hearts comment on the believers; related reaction in the battle context, not a separate campaign. |
+| 8:50–51 | General death/angel scene | Angels striking disbelievers as they take their souls; the wording is a general punishment scene and does not explicitly identify only Badr casualties. Do not force it into Badr as a unique battlefield event without source support. |
+| 8:52–54 | Retrospective historical comparison | Pharaoh's people and earlier rejecters; not a new Exodus event. |
+| 8:55 | Non-event / general group description | General description of those who disbelieve; not a Banu Nadir or Banu Qurayza event. |
+| 8:56–58 | Non-event / treaty rule with contextual application | Repeated covenant-breaking and how to respond to feared betrayal; no tribe or specific treaty is named in the verses. External identification requires a source note. |
+| 8:59–64 | Non-event | General military preparedness, peace, trust and divine/communal support. |
+| 8:65–66 | Non-event / general military instruction | Numerical encouragement and easing of the burden; not an account of a specific battle action. |
+| 8:67–71 | Event-linked, Badr prisoners | Captives and ransom are directly discussed in the Badr aftermath context. 8:67 is the principal correction concerning taking captives before the battle had sufficiently weakened the enemy; 8:68–71 discuss the ruling and captives' future. |
+| 8:72–75 | Non-event / community law | General relations among emigrants, helpers and later believers; not one migration episode. |
+
+### Surah 8 — main verse vs “সমপর্যায়ের আয়াত” boundaries
+
+- **Badr:** 8:5–19 and 8:41–49 are the main battle narrative/context. 8:1 and 8:67–71 are important Badr aftermath/spoils/captives references but belong to distinct phases. Do not mix every military instruction in 8:15–16, 8:45–46, 8:59–66 into the battle action as if each narrates an event.
+- **Badr aid:** 8:9 is the prayer/angelic aid core; 8:10 is explanatory; 8:11–14 describe preparation and battle support. 8:17–18 is the throwing/outcome passage.
+- **Badr forces meeting:** 8:42–44 are direct scene details; 8:47–49 are related march/opponent reaction, not independent battles.
+- **Meccan conspiracy:** 8:30 is the principal verse. 8:31–32 may be contextual, but do not turn the whole passage into a detailed plot chronology.
+- **Prisoners:** 8:67 is the central verse on taking captives; 8:68–71 are legal/contextual consequences. Keep this as a Badr-after-battle phase, not a separate war.
+- **Treaty violation:** 8:56–58 is general covenant policy; do not name Banu Nadir/Qurayza without an external source. 8:55 is plainly generic and should be removed from any named tribe heading.
+
+### Surah 8 — correction ledger for later source-list editing
+
+1. Keep 8:1 as Badr spoils context, not as a standalone battle action.
+2. Group 8:5–19 and 8:41–49 under Badr with clear phase distinctions.
+3. Keep 8:15–16 and 8:45–46 as general battle instructions, not separate historical incidents.
+4. Keep 8:30 as the Meccan plot episode; label Dar al-Nadwa details as external sirah identification.
+5. Do not turn 8:31–32 into a fully narrated conspiracy sequence.
+6. Keep 8:33–35 as general sanctuary/pagan-practice discourse.
+7. Keep 8:42–44 as direct Badr battlefield arrangement references.
+8. Keep 8:47–49 as contextual Badr conduct/reaction, not separate battle episodes.
+9. Do not assign 8:50–51 exclusively to Badr without an explicit source; the wording is general.
+10. Remove 8:55 from Banu Nadir/Qurayza; it is a generic description.
+11. Keep 8:56–58 anonymous treaty-breaker guidance unless a reliable source establishes the historical group.
+12. Keep 8:59–66 as general military policy, not named campaigns.
+13. Keep 8:67–71 as Badr captives/aftermath; distinguish 8:67 core from subsequent legal discussion.
+14. Keep 8:72–75 as community law and migration relations, not a single Hijrah event.
+
+**Status after this sweep:** all 75 verses of Surah 8 have an explicit provisional semantic disposition above. Exact source-list edits and cross-reference deduplication remain pending for Batch 01.
