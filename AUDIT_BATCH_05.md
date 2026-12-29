@@ -84,3 +84,29 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 4. **Future scenes:** 43:67–73 and 43:74–77 are separate Paradise and Hell scenes.
 
 **Surah 43 status:** all 89 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 44–50 are reviewed.
+
+
+## Surah 44 — complete verse-by-verse disposition (59/59 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 44:1–9 | Non-event / revelation context | Qur'an's revelation on a blessed night and the decree of affairs are stated generally; no narrated first-revelation scene or named night episode. |
+| 44:10–16 | Ambiguous event / smoke-punishment episode | A coming smoke, people's plea for relief, temporary removal of punishment, and return to denial are described. Tafsir differs over whether this refers to a historical Meccan famine/smoke or an eschatological sign. Keep as an explicitly disputed/ambiguous event reference; do not assert one identification as certain. |
+| 44:17–21 | Event — Moses is sent to Pharaoh and demands release of Allah's servants | Moses is sent to Pharaoh, identifies himself as a trustworthy messenger, demands that the Israelites be released, and warns against arrogance and violence. |
+| 44:22–24 | Event — Moses prays against Pharaoh's people and leads the Israelites out at night | Moses supplicates against the guilty people, receives the command to travel at night, and is told to leave the sea in its parted state as Pharaoh's forces will drown. |
+| 44:25–29 | Event aftermath — Pharaoh's people leave gardens/wealth and are destroyed | Their possessions are left behind, another people inherit them, and the sky/earth do not mourn them. Keep as the aftermath of the Exodus/drowning event. |
+| 44:30–33 | Event-linked summary — Israelites are rescued from humiliating punishment and given signs | Direct summary of rescue and favour; keep as a supporting reference to the Exodus, not a separate event. |
+| 44:34–39 | Non-event | Resurrection denial and general creation-purpose discourse. |
+| 44:40–42 | Eschatological scene — Day of Decision and no friend can help another | Future judgment and exception for those shown mercy. |
+| 44:43–50 | Eschatological scene — Zaqqum, boiling liquid, and punishment of the sinner | Future Hell food/drink and punishment; keep in the future register. |
+| 44:51–57 | Eschatological scene — the God-fearing dwell in Gardens with security and companions | Future Paradise scene with silk clothing, fruit, and safety from Hell. |
+| 44:58–59 | Non-event | Qur'an made easy for the Prophet's language and instruction to wait; not a historical event. |
+
+### Surah 44 main/supporting verse decisions
+
+1. **Smoke:** 44:10–16 is textually a connected episode, but its historical/eschatological identification is disputed. Preserve that uncertainty in the title and notes.
+2. **Moses/Pharaoh:** 44:17–24 is the mission and Exodus command; 44:25–33 is aftermath/rescue context. Do not treat each stage as unrelated events.
+3. **Future scenes:** 44:40–42, 44:43–50, and 44:51–57 are eschatological judgment, Hell, and Paradise scenes.
+4. **Revelation night:** 44:3–6 is a revelation context statement, not a detailed first-revelation episode.
+
+**Surah 44 status:** all 59 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 45–50 are reviewed.
