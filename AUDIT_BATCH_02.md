@@ -46,3 +46,44 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 8. **Future judgment:** 11:98 and 11:103–108 belong in a distinct eschatological register.
 
 **Surah 11 status:** all 123 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition are pending until Surahs 12–20 are reviewed.
+
+
+## Surah 12 — complete verse-by-verse disposition (111/111 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 12:1–3 | Non-event / introduction | Revelation and introduction to the best of stories; not part of a narrated episode. |
+| 12:4–6 | Event — Joseph's dream and Jacob's interpretation | Joseph reports the dream of eleven stars, sun, and moon; Jacob warns him and gives the meaning/prophetic context. 12:4 is the principal dream; 12:5–6 are the response and interpretation. |
+| 12:7–18 | Event — brothers' plot, Joseph cast into the well, and false report | One connected episode: jealousy and plot (12:8–10), request to take Joseph out (12:11–14), well and divine reassurance (12:15), brothers' false report (12:16–17), Jacob's response to the bloodied shirt (12:18). |
+| 12:19–21 | Event — caravan finds Joseph and he is sold in Egypt | The water-drawer finds Joseph, the caravan conceals him as merchandise, he is sold for a low price, and the Egyptian purchaser takes him into his household. |
+| 12:22 | Event-context — Joseph reaches maturity and receives wisdom | A brief transition in the story; retain as a supporting milestone, not a separate independent episode. |
+| 12:23–29 | Event — the Aziz's wife attempts to seduce Joseph and the shirt evidence | A connected scene: doors are closed and the invitation is made (12:23), Joseph resists (12:24), both rush to the door and the shirt is torn from behind (12:25), testimony and evidence establish the truth (12:26–28), and the Aziz responds (12:29). |
+| 12:30–35 | Event — women see Joseph, cut their hands, and Joseph is imprisoned | The Aziz's wife invites the women and they cut their hands (12:30–32); Joseph prays for protection (12:33–34); the authorities decide to imprison him (12:35). |
+| 12:36–42 | Event — two prisoners' dreams and their interpretations | Two prisoners enter, describe their dreams, Joseph explains them and calls them to monotheism, predicts one man's release and the other's execution, and asks the released man to mention him to the king. |
+| 12:43–49 | Event — king's dream and Joseph's interpretation of the years of plenty/famine | The king's dream, court's inability, the released prisoner's recollection, and Joseph's interpretation/plan form one connected episode. |
+| 12:50–57 | Event — Joseph's innocence established and appointment to the storehouses | Joseph asks for the women's account, the Aziz's wife admits the truth, Joseph's integrity is affirmed, the king summons him, and he is appointed to the country's storehouses. |
+| 12:58–68 | Event — Joseph's brothers return and Benjamin is brought to Egypt | Joseph recognizes his brothers, arranges their provisions, asks them to bring Benjamin, they return to Jacob, Jacob initially hesitates and takes their covenant, and they enter by separate gates. |
+| 12:69 | Event — Joseph privately reveals himself to Benjamin | Joseph takes Benjamin aside and identifies himself. |
+| 12:70–79 | Event — the cup is placed in Benjamin's bag and the brothers are detained | The cup is placed, the caravan is stopped, the search finds the cup, the brothers plead, and Joseph retains Benjamin. |
+| 12:80–87 | Event — the eldest brother remains behind and Jacob grieves/searches | The brothers confer, the eldest remains in Egypt, they report to Jacob, Jacob grieves for Joseph and sends them to search for Joseph and Benjamin. |
+| 12:88–98 | Event — Joseph reveals himself, forgives his brothers, and Jacob's sight returns | The brothers seek provisions, Joseph reveals his identity, they confess, Joseph forgives, sends his shirt, and Jacob's sight is restored when the shirt is placed on his face. |
+| 12:99–101 | Event — family reunion in Egypt and Joseph's dream fulfilled | Joseph welcomes his parents/family, they bow before him, the childhood dream is fulfilled, and Joseph prays for a faithful end. |
+| 12:102 | Non-event / retrospective note | States that the Prophet was not present when the brothers plotted; it is a framing statement, not part of the historical action. |
+| 12:103–106 | Non-event | General rejection, signs, and mixed belief/shirk. |
+| 12:107–108 | Non-event / warning | General warning about sudden punishment and the Prophet's call. |
+| 12:109–110 | Non-event / general prophetic-history summary | General statements about previous messengers and divine rescue; not one specific messenger's episode. |
+| 12:111 | Non-event / concluding principle | General lesson from the stories of the messengers and confirmation/guidance. |
+
+### Surah 12 main/supporting verse decisions
+
+1. **Joseph's dream:** 12:4 is principal; 12:5–6 are Jacob's warning and interpretation.
+2. **Brothers' plot and well:** 12:8–15 are the core plot/well scene; 12:16–18 are the false report and Jacob's response.
+3. **Egyptian household and accusation:** 12:19–21 are the sale/arrival; 12:23–29 are the seduction/evidence scene; keep separate.
+4. **Prison and dreams:** 12:36–42 is one prison episode; the two dreams and their outcomes are not separate historical events.
+5. **King's dream and appointment:** 12:43–57 is a connected royal-court sequence; 12:50–53 establish Joseph's innocence, 12:54–57 his appointment.
+6. **Benjamin and the cup:** 12:58–79 is one connected return/cup episode, with the cup incident (12:70–79) distinguishable as a phase.
+7. **Reunion:** 12:80–101 is the final reconciliation and dream-fulfilment sequence. 12:102 is retrospective framing, not an event verse.
+
+**Surah 12 status:** all 111 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition are pending until Surahs 13–20 are reviewed.
