@@ -128,3 +128,25 @@ Scope: Surahs 71–80. Bounded narrated episodes are events; general doctrine, l
 3. **Revelation:** 76:23–26 is instruction, not a new revelation-occasion narrative.
 
 **Surah 76 status:** all 31 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 77–80 are reviewed.
+
+
+## Surah 77 — complete verse-by-verse disposition (50/50 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 77:1–7 | Non-event / oath and promise | Oaths by winds/angels and affirmation that the promised event will occur; no specific wind or angelic episode. |
+| 77:8–15 | Eschatological scene — stars extinguished, sky split, mountains blown away, messengers gathered, and judgment begins | Future cosmic transformation and gathering for the Day of Decision. |
+| 77:16–19 | Non-event / retrospective warning | Earlier generations were destroyed and later generations follow; no specific community or episode is named. |
+| 77:20–24 | Non-event | Human creation from fluid and development in a protected place as general signs. |
+| 77:25–28 | Non-event | Earth as container for living/dead, mountains, and water as general signs. |
+| 77:29–40 | Eschatological scene — deniers are driven toward the Fire, its sparks rise, and they cannot speak or offer a plan | Future Hell and judgment sequence. |
+| 77:41–44 | Eschatological scene — the God-fearing rest in shade and springs and are told to eat and drink | Future Paradise reward scene. |
+| 77:45–50 | Eschatological warning/reference — deniers are told to enjoy briefly, refuse to bow, and are challenged about what they will believe | Future warning and final rebuke; not a past historical episode. |
+
+### Surah 77 main/supporting verse decisions
+
+1. **Future judgment:** 77:8–15 is the cosmic/judgment opening; 77:29–40 is the Hell sequence; 77:41–44 is the Paradise scene.
+2. **Past generations:** 77:16–19 is a general retrospective pattern, not a named event.
+3. **Creation signs:** 77:20–28 is general doctrine, not a specific creation or rainfall event.
+
+**Surah 77 status:** all 50 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 78–80 are reviewed.
