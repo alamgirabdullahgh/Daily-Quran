@@ -146,3 +146,33 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 4. **Natural signs:** 35:9 and 35:27 are recurring signs, not one rainfall or revival event.
 
 **Surah 35 status:** all 45 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 36–40 are reviewed.
+
+
+## Surah 36 — complete verse-by-verse disposition (83/83 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 36:1–12 | Non-event | Revelation, prophetic mission, rejection, and general accountability/recording. |
+| 36:13–19 | Event — an unnamed town receives two messengers, then a third; its people reject them | The Qur'an presents a specific town and a three-messenger mission, the people's rejection, and threats against the messengers. The town and messengers are unnamed; “Antioch” and the name “Habib al-Najjar” are traditional external identifications and must not be stated as Qur'anic fact. |
+| 36:20–25 | Event — a man from the far side of the city urges his people to follow the messengers | The man runs from the city's edge, argues for following the messengers, and declares his own belief. His personal name is not given in the Qur'an. |
+| 36:26–29 | Event — the believing man is told to enter Paradise and the town is struck by a single blast | The man is honoured after death and wishes his people knew; the people are then seized by a single blast. Keep as the climax of the same town/messengers episode. |
+| 36:30–32 | Non-event / retrospective warning | General lament about people mocking messengers and the gathering of all communities. |
+| 36:33–44 | Non-event | Dead land, crops, night/day, sun/moon, ships, and transport as recurring signs; not specific natural events. |
+| 36:45–48 | Non-event | General warning and deniers' question about the promised time. |
+| 36:49–53 | Eschatological scene — sudden blast, trumpet, resurrection, and gathering | Future blast interrupts people, they cannot return home or make a will, the trumpet is blown, and all are brought before Allah. Keep in the future register. |
+| 36:54 | Eschatological judgment reference | Recompense without injustice on that Day; a future judgment statement, not a separate scene. |
+| 36:55–58 | Eschatological scene — Paradise dwellers rest and receive greeting | Future scene of joy, spouses, shade, fruit, and greeting of peace. |
+| 36:59–65 | Eschatological scene — criminals separated, Hell shown, and body parts testify | Future address to the children of Adam, entry into Hell, and testimony of hands/feet. |
+| 36:66–68 | Non-event / hypothetical warning and general life principle | Hypothetical loss of sight/mobility and the general effect of long life; no actual punishment is narrated. |
+| 36:69–70 | Non-event | General clarification that the Prophet was not taught poetry and that revelation is a warning. |
+| 36:71–76 | Non-event | Livestock and false gods as general signs/polemics; no named event. |
+| 36:77–83 | Non-event | General argument for resurrection and divine creative power; no specific resurrection scene. |
+
+### Surah 36 main/supporting verse decisions
+
+1. **Town of the messengers:** 36:13–29 is one connected event: messengers sent (13–19), the believing man speaks (20–25), he is honoured and the town punished (26–29).
+2. **Unnamed identities:** the town, messengers, and believing man are unnamed in the Qur'an. “Antioch” and “Habib al-Najjar” require external tafsir/history sourcing and confidence labels.
+3. **Future scenes:** 36:49–53, 36:55–58, and 36:59–65 are separate eschatological scenes.
+4. **Natural signs:** 36:33–44 are recurring creation signs, not a specific ship journey or harvest.
+
+**Surah 36 status:** all 83 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 37–40 are reviewed.
