@@ -221,3 +221,24 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 4. **Spoils:** 48:19–20 mention spoils and future victories; do not assign a named campaign without reliable external evidence.
 
 **Surah 48 status:** all 29 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 49–50 are reviewed.
+
+
+## Surah 49 — complete verse-by-verse disposition (18/18 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 49:1–3 | Non-event / prophetic etiquette | General instruction not to precede Allah and His Messenger or raise voices above the Prophet's voice; no named incident. |
+| 49:4–5 | Event — a group calls the Prophet from behind the private chambers | Directly describes people calling the Prophet loudly from outside his chambers and the instruction that waiting patiently would have been better. The callers are unnamed in the Qur'an; traditional identification as a delegation of Bedouins requires external sourcing. |
+| 49:6–8 | Non-event / legal and ethical principle | Command to verify reports from an unreliable/fasiq source and general reminder about the Prophet's presence and believers' love of faith; the verse does not name the report or tribe. |
+| 49:9–10 | Non-event / general conflict-resolution rule | Conditional instruction for two groups of believers who fight and the duty to reconcile them; no named dispute is narrated. |
+| 49:11–12 | Non-event | General prohibitions on mockery, insult, suspicion, spying, and backbiting. |
+| 49:13 | Non-event | General statement about human creation from male/female and diversity of peoples/tribes. |
+| 49:14–18 | Non-event / general Bedouin faith distinction | Bedouins' claim of belief and the distinction between outward submission and settled faith are described generally; no particular delegation scene is narrated here. |
+
+### Surah 49 main/supporting verse decisions
+
+1. **Calling from behind chambers:** 49:4–5 is the only bounded scene in the surah; keep the callers unnamed unless external historical sources are cited.
+2. **Report verification:** 49:6 is a general legal/ethical rule; do not assign a specific Banu Mustaliq/Walid incident as Qur'anic fact without external sabab evidence.
+3. **Two groups fighting:** 49:9–10 is a conditional community rule, not a specific civil conflict.
+
+**Surah 49 status:** all 18 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 50 is reviewed.
