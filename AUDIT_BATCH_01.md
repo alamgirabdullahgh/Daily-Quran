@@ -502,3 +502,66 @@ Where an event is retained, do not flatten all references into one undifferentia
 3. Exclude general doctrine, broad moral instruction, unrelated retrospective references, and mere thematic similarity.
 
 This reconciliation is a proposed correction ledger; the source event files have not yet been modified. The next step is to apply only verified changes to the branch, then recompute counts and inspect every remaining Surah 2 event record for omissions and false associations.
+
+
+## Surah 3 — independent semantic and main/supporting-reference review (first pass)
+
+The Bengali text of Surah 3 was checked against every existing event-index heading containing Surah 3 references. This is a first adjudication pass; the complete verse-by-verse non-event sweep and final source-list edits remain pending.
+
+### Creation / primordial covenant / Jacob
+- **3:59 under “Adam creation”: remove from the Adam creation event.** The verse is a theological comparison between Jesus and Adam; it is not a direct account of Adam's creation. The direct creation account is in other passages (e.g. 7:11–12, 15:28–30, 38:71–76).
+- **3:81–82 under “Ruh/primordial covenant”: remove from a specific primordial-world scene unless the entry explicitly defines it as the prophets' covenant.** 3:81 describes a covenant taken from prophets concerning a confirming messenger; it is a narrated covenant but not the primordial covenant of all human souls. Rename the event accurately; do not conflate it with the “Alastu” covenant.
+- **3:93 under “Jacob's testament”: remove.** It is a dietary statement about what Israel/Jacob made unlawful for himself before the Torah, not his deathbed testament. The relevant testament scene is 2:132–133; 3:93 does not belong there.
+
+### Maryam, Zakariya, Yahya, and Jesus
+- **3:33–34 — lineage/selection preface, not the actual birth event.** Keep only as contextual references if the event entry covers the chosen family background.
+- **3:35–36 — principal verses for Maryam's mother's vow and Maryam's birth.** 3:35 is the vow before birth; 3:36 records the birth and naming. If the index separates “vow” and “birth”, split these actions rather than making both verses equal main references for one narrowly defined event.
+- **3:37 — principal verse for Maryam's guardianship/provision and Zakariya's discovery of her provision.** It is not the birth of Yahya.
+- **3:38–41 — principal verses for Zakariya's supplication, glad tidings of Yahya, and the sign.** They narrate the annunciation, not Yahya's actual birth. The actual birth story is in 19:2–15; do not label 3:38–41 “Yahya's birth.”
+- **3:42–43 — Maryam's selection and worship instruction; not conception.** These should not be included as direct conception verses.
+- **3:44 — principal contextual verse for the dispute/selection process over Maryam's care.** It is a narrator's disclosure that the Prophet was not present when they cast lots/argued; it supports the guardianship event, not an independent lottery unless the event entry is explicitly titled that way.
+- **3:45–47 — principal annunciation/conception dialogue.** These are the glad tidings of the Messiah and Maryam's response; conception is announced, not narrated as a completed birth.
+- **3:48–51 — supporting teaching/mission and signs material.** 3:49 contains Jesus' list of signs/miracles and is the strongest principal verse for the miracle catalogue; 3:50–51 continue his message, not additional miracle episodes.
+- **3:52–53 — principal verses for Jesus' call for helpers and the disciples' response.** 3:53 is their supplication/affirmation, not a separate event.
+- **3:54 — retain as the plot/plan of the opponents and God's counter-plan, but do not treat it as a complete arrest/crucifixion narrative.**
+- **3:55 — principal verse for Jesus being taken/raised and the promise concerning his followers.** 3:56–58 are consequences and concluding signs/recitation, not additional acts of raising.
+- **3:59 — remove from “Jesus' miracle” and from “Adam creation” as an event reference; it is a doctrinal analogy.
+- **3:60 — general affirmation of truth, not event.
+- **3:61 — retain as the Mubahala challenge scene.** It is the principal verse for the invitation to mutual invocation; any identification of the participants beyond the Qur'anic wording should be separately sourced.
+- **3:46 — prophetic prediction that Jesus will speak in the cradle, not the actual cradle speech.** Remove it from the actual cradle-speech event. The actual speech is narrated in 19:27–33.
+- **3:42–48 and 3:59–60 should not be bundled as one continuous event without separating selection, annunciation, doctrinal comparison, and response.**
+
+### Madinan community, Badr, Uhud, and Hamra al-Asad
+- **3:11 — remove from Badr as a principal verse.** It is a general warning by comparison with Pharaoh's people, not a direct account of Badr.
+- **3:12–13 — retain for the two-groups encounter, with 3:13 as the clearest direct sign of the encounter.** The identification as Badr is contextual/historical; label it as such rather than claiming the verse names Badr.
+- **3:103 — remove from a named Aws–Khazraj reconciliation event unless external historical context is explicitly cited.** It commands holding together and recalls prior enmity/Allah's joining hearts, but does not name Aws or Khazraj.
+- **3:121–129 — retain as Uhud/Badr context only with care.** 3:121 explicitly recalls the Prophet leaving his family early to position believers for battle; 3:122–123 refer to the two groups and Badr support. These are not all the same battle. Keep Badr references separate from Uhud.
+- **3:124–125 — retain as the angelic-aid promise in the battle context.** The verses are direct promise/support, but should not be mistaken for a second separate battle.
+- **3:126–127 — supporting explanation of divine aid and cutting down a portion of disbelievers; not an independent event.**
+- **3:128–129 — remove from the battle's action sequence if the event title is narrowly the battle itself.** They are admonition/sovereignty statements, not a discrete battlefield action.
+- **3:139–143 — retain as Uhud aftermath, steadfastness, and the earlier desire to face death.** 3:140 directly refers to the alternating fortunes and injuries; 3:142–143 are exhortation and recollection of the believers' earlier wish to meet death. Use 3:121 and 3:139–143 as separate context clusters, not as undifferentiated “main verses.”
+- **3:144 — retain as the crisis statement after the report/rumour concerning the Messenger; the verse itself gives the principle about a messenger's death, not a complete account of his death.**
+- **3:145–148 — general instruction and earlier believers' response; not a single specific battle episode unless the event entry is explicitly a collective exhortation.
+- **3:149–155 — retain for the Uhud setback and the retreat/forgiveness context.** 3:152 is the most direct account of the failure, dispute, and turning away; 3:153 depicts the retreat/uphill flight; 3:154 describes the aftermath and reassurance. Keep the principal verses centered on these direct descriptions.
+- **3:156–158 — general warning about death and martyrdom; not a direct record of a named battle action.
+- **3:159 — instruction about consultation and gentleness; not itself the Uhud battle event.
+- **3:160–164 — general principles, divine favour, and the Prophet's mission; do not automatically classify as battle narrative.
+- **3:165–168 — direct Uhud aftermath and hypocrites' statements.** 3:165 asks why the believers suffered after inflicting twice as much; 3:166 links the encounter to divine permission; 3:167 records the hypocrites' response; 3:168 records their post-event remarks. These are contextual/aftermath references, not all main action verses.
+- **3:169–171 — general doctrine about martyrs' life and joy; not a distinct scene on the battlefield. Keep as thematic/martyrdom register unless the event definition is a post-Uhud reassurance passage.
+- **3:172–174 — principal references for the believers' response after being wounded and their return in response to the warning of another gathering.** This is the Hamra al-Asad context by historical identification; label that identification as contextual/sirah-based, not as a name stated in the verses.
+- **3:175 — general warning about Satan and fear; supporting admonition, not the expedition's central action.
+- **3:176–180 — general warnings concerning disbelief and miserliness; not part of the Hamra al-Asad episode.
+
+### Thematic and eschatological headings
+- **3:8–9, 3:16–17, 3:26–27, 3:84, 3:191–194 — transfer from “believers' supplications/statements” to a thematic prayer/doctrine register.** These are general supplications/affirmations, not one historical event.
+- **3:20–24, 3:64–80, 3:86–101, 3:111–118, 3:181–184, 3:199 — move from a chronological event heading about People of the Book to a thematic dialogue/statement register.** They contain polemic, recurring conduct, doctrine, or general admonition, not one bounded incident.
+- **3:119–120 — general description of hostility and distress, not a named incident; do not assign as a specific hypocrite event without a source.
+- **3:188 — general warning about self-congratulation and praise-seeking; not a bounded hypocrite scene.
+- **3:25, 3:30, 3:106–107, 3:180, 3:185 — broad judgment warnings/descriptions.** These are not necessarily staged dialogue scenes. Retain as eschatological events only where the verse actually depicts a scene/action; otherwise move to doctrine/warning register.
+- **3:10 — generic warning about disbelievers' wealth/children and Hell, not a narrated fuel scene.
+- **3:15 and 3:198 — general descriptions of Paradise, not a staged conversation of its inhabitants.
+- **3:117 — agricultural comparison/parabolic example; remove from historical event list and place in the parable register.
+- **3:195 — general divine response to believers' supplication and promise to those who emigrated/struggled; it summarizes classes of deeds and recompense, not one named migration/battle.
+
+### Surah 3 first-pass conclusion
+The existing index contains both genuine narrative references and many thematic/legal/doctrinal references under broad event headings. The strongest direct event clusters in Surah 3 include the Maryam family narrative (3:35–37), Zakariya's annunciation (3:38–41), Maryam's annunciation (3:45–47), Jesus' signs (3:49), disciples' response (3:52–53), Jesus' raising (3:54–55), Mubahala (3:61), Badr-context passages (3:12–13, 3:123–127), Uhud (3:121–122 and 3:139–154, 3:165–168), and Hamra al-Asad context (3:172–174). This is a candidate list, not final: main/supporting placement, all 200 verses, and exact source-list changes still require a complete reconciliation.
