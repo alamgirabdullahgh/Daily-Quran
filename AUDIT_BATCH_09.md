@@ -144,3 +144,24 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Creation/nature:** 87:1–5 is recurring signs, not one specific vegetation event.
 
 **Surah 87 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 88–90 are reviewed.
+
+
+## Surah 88 — complete verse-by-verse disposition (26/26 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 88:1–7 | Eschatological scene — humbled faces enter scorching Fire and receive boiling drink and thorny food | Future Hell punishment and deprivation. |
+| 88:8–16 | Eschatological scene — radiant faces enjoy the lofty Garden, springs, couches, cups, cushions, and carpets | Future Paradise reward scene. |
+| 88:17–20 | Non-event | Camel, sky, mountains, and earth as general creation signs; not individual creation episodes. |
+| 88:21–22 | Non-event | General prophetic instruction and limitation of the Messenger's role. |
+| 88:23–24 | Eschatological warning/reference — those who turn away and disbelieve will receive the great punishment | General future punishment statement, not a developed scene. |
+| 88:25–26 | Eschatological reference — all return to Allah and their reckoning is His responsibility | Future accountability statement. |
+
+### Surah 88 main/supporting verse decisions
+
+1. **Hell:** 88:1–7 is a future punishment scene.
+2. **Paradise:** 88:8–16 is a future reward scene.
+3. **Creation signs:** 88:17–20 is general observation, not a camel/sky/mountain event.
+4. **Final return:** 88:25–26 is a general judgment statement.
+
+**Surah 88 status:** all 26 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 89–90 are reviewed.
