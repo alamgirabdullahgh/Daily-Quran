@@ -171,3 +171,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Disavowal of worship:** 109:1–6 is a doctrinal declaration, not a recorded historical negotiation scene.
 
 **Surah 109 status:** all 6 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surah 110 is reviewed.
+
+
+## Surah 110 — complete verse-by-verse disposition (3/3 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 110:1–3 | Event-linked prophecy/fulfilment — Allah's help and victory arrive, people enter the religion in groups, and the Prophet is instructed to glorify and seek forgiveness | A specific historical prophecy widely associated with the conquest of Mecca and subsequent mass entry into Islam. The surah itself does not name Mecca or give a date; retain the historical identification as contextual interpretation. |
+
+### Surah 110 main/supporting verse decisions
+
+1. **Help and victory:** 110:1–3 is one connected prophecy/fulfilment reference; “conquest of Mecca” is historical context, not explicit wording.
+
+**Surah 110 status:** all 3 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 11 (Surahs 101–110; 59 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
