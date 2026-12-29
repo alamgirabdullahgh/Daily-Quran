@@ -329,3 +329,87 @@ Scope: Surahs 31–40. Classification standard remains strict: bounded narrated 
 5. **Future scenes:** 40:10–12, 40:16–20, 40:46–52, 40:71–76, and 40:84–85 belong in the eschatological register.
 
 **Surah 40 status:** all 85 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 04 (Surahs 31–40; 630 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 04 — source-index reconciliation ledger (Surahs 31–40)
+
+Apply these corrections only to references from Surahs 31–40; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 1 | আসমান-জমিন সৃষ্টি | Remove 32:4; it is a general creation statement, not a discrete event. |
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 39:75 and 40:7–9 from a historical event; these are future/angelic scenes or general doctrine. |
+| 3 | আদি আমানত চুক্তি | Remove 33:72; the Trust is an allegorical/theological statement, not a narrated historical contract. |
+| 4 | ফেরেশতা সৃষ্টি | Remove 35:1 and 37:161–166; these are general angelic attributes/ranks, not an angel-creation episode. |
+| 5 | জিন জাতি সৃষ্টি | Remove 37:6–10; these describe the sky and shooting stars, not jinn creation. |
+| 6 | খলিফা সৃষ্টি ও ফেরেশতাদের সংলাপ | Remove 38:69–70; these are a revelation/upper-assembly statement, not Adam's creation scene. |
+| 7 | আদম সৃষ্টি | Retain 38:71–72 as the creation/command context; remove 32:7–9 and 37:11, which are general creation/resurrection arguments. |
+| 9 | সেজদা-অস্বীকার | Retain 38:71–76 as the creation/command/refusal dialogue; include 38:75–76 here rather than treating them as expulsion. |
+| 10 | ইবলিসের বহিষ্কার | Retain 38:77–78. |
+| 11 | ইবলিসের অবকাশ প্রার্থনা | Retain 38:79–81. |
+| 12 | শয়তানের অঙ্গীকার | Retain 38:82–85; 38:84–85 are the divine response/future consequence. |
+| 19 | রূহের জগতে মিছাক | Retain 33:7–8 only as a primordial prophetic covenant scene; do not describe it as the universal covenant of all human souls. |
+| 28 | নূহের প্লাবন | Retain 37:75–82 as a concise parallel; remove 36:41–42, which describe ships generally. |
+| 37 | আযরের সাথে বিতর্ক | Retain 37:83–87 as the introductory Abraham/father-and-people context; do not overstate the father's name from these verses. |
+| 39 | মূর্তি ভাঙা | Retain 37:88–96 as the idol-breaking sequence; 37:97–98 belong under the fire/rescue event (40). |
+| 40 | অগ্নিকুণ্ডে নিক্ষেপ | Retain 37:97–98. |
+| 41 | লূতের ঈমান আনা ও হিজরত | Retain 37:99–101 as Abraham's migration/prayer/glad tidings; the verses do not name the son. |
+| 46 | কোরবানির স্বপ্ন | Retain 37:102–107 as the sacrifice test; the son is unnamed in the passage. |
+| 48 | ইসহাকের সুসংবাদ | Retain 37:112–113; remove 38:45–47, which is a general prophetic list, not the announcement. |
+| 50 | লূত জাতি ধ্বংস | Retain 37:133–138. |
+| 51 | আসহাবুল আইকাহ | Remove 38:13; it is a collective list of previous peoples, not a direct Aykah episode. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয়-উল্লেখ | Remove all Batch 04 references from the event chronology; this is a retrospective collection, not one event. |
+| 65 | আইয়ুবের রোগ ও সবর | Retain 38:41–44. |
+| 71 | ফেরাউনের দরবারে | Retain 40:23–27 as the direct mission/threat scene. |
+| 72 | মুমিন আলে ফেরাউন | Retain 40:28–45 as the believer's defence and rescue; the believer is unnamed in the Qur'an. |
+| 76 | হামানের টাওয়ার | Retain 40:36–37 as a quotation within the Pharaoh confrontation; do not imply the structure was completed. |
+| 79 | ফেরাউনের ডুবে মরা | Remove 40:46; this describes Pharaoh's people being exposed to the Fire after death, not the historical drowning. No direct drowning account occurs in 40:46. |
+| 82 | তূরে 40 দিন | Remove 32:23–24, 33:69, 37:114–122, and 40:53–54; these are general/retrospective Moses references, not the forty-night appointment. |
+| 100 | দুই ভাইয়ের বিচার | Retain 38:21–26 as the disputants' ewe case and David's judgment. |
+| 101 | দাউদের লোহা | Retain 34:10–11 as principal and 38:17–20 as supporting David/glorification context; remove duplicate 38:18–19 entries. |
+| 104 | ঘোড়া উৎসর্গ | Retain 38:31–33 as the horses presented to Solomon and his response; avoid asserting disputed details about slaughtering. |
+| 105 | সিংহাসনে কঙ্কাল | Retain 38:34–35 as the test/body-on-throne and Solomon's supplication; the identity of the body is not given. |
+| 106 | বাতাস ও জিনের সেবা | Retain 34:12–14 and 38:36–40; distinguish wind/copper/jinn service and the death disclosure. |
+| 110 | সুলাইমানের মৃত্যু | Retain 34:14 as principal. |
+| 111 | ইলিয়াস বা'ল | Retain 37:123–132. |
+| 112 | যুলকিফলের ধৈর্য | Remove 38:48; it is a list/description, not a narrated event. |
+| 116 | লোকমানের উপদেশ | Retain 31:13–19; remove 31:12 as the introductory mention of wisdom, not the counsel itself. |
+| 117 | উপমায় বর্ণিত ঘটনা | Retain 39:29 as a parable; 33:72 is an allegorical trust passage and 31:32 a generic sea-danger illustration, not historical events. |
+| 123 | সাবা বাঁধ | Retain 34:15–19; remove 34:20–21, which are a general Satan/faith principle, not the garden/flood narrative. |
+| 124 | আসহাবুল কারয়াহ | Retain 36:13–29 as one connected episode; the town, messengers, and believing man are unnamed. “Antioch” and “Habib al-Najjar” are external identifications. |
+| 125 | ইউনুস মাছের পেটে | Retain 37:139–148. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 04 references; it is a thematic collection, not a single event. |
+| 153 | হত্যা ষড়যন্ত্র নস্যাৎ | Remove 36:9; this is a metaphorical barrier image, not a specific assassination plot. |
+| 164 | খন্দক যুদ্ধ | Retain 33:9–25; 33:26–27 are the distinct post-siege fortification episode and should not be included in the battle itself. |
+| 172 | যায়েদ-জয়নব | Retain 33:37 as principal and 33:38–40 as explanation; remove 33:50–52 as general marriage provisions. |
+| 174 | নবী-পত্নীদের ইখতিয়ার (তাখয়ীর) | Retain 33:28–29 only; 33:30–34 are general household conduct instructions. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূল | Remove 33:53; it is household etiquette, not a named incident. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ (মদীনা) | Remove 33:57–61; these are general warnings/instructions, not one bounded incident. |
+| 200 | প্রথম ফুৎকার | Retain 39:68 as principal. |
+| 206 | দ্বিতীয় ফুৎকার | Retain 36:51 as principal. |
+| 210 | অঙ্গপ্রত্যঙ্গের সাক্ষ্য | Retain 36:65 as principal. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য ও আতঙ্ক | Retain 34:51–54 and 36:49–54 as future fear/trumpet scenes. |
+| 214 | হাশরের ময়দান ও হিসাব-নিকাশ | Retain direct scenes 34:40–42, 39:46–48 and 39:60–70, 40:16–20 and 40:51–52. Remove general doctrine references 31:33, 35:14, 35:18, and 36:75. |
+| 220 | যাক্কুম-হামিম | Retain 37:62–68. |
+| 222 | মালেকের কাছে প্রার্থনা | Retain 40:49–50. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain direct future scenes 32:18–20, 33:66–68, 35:36–37, 36:59–64, 37:19–39, 38:55–64, 39:15–16 and 39:71–72, 40:10–12, 40:47–50, 40:71–76. Keep non-dialogue/general punishment references out. |
+| 226 | জান্নাতে প্রবেশ | Retain 39:73 as the direct Paradise entry scene. |
+| 229 | আল্লাহর দিদার-সালাম | Retain 36:58 and 33:44 as future greeting/salutation references. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Retain direct future scenes 35:33–35, 37:40–60, 38:51–54, 36:55–57. Remove general promise passages 31:8–9, 32:18–19, 39:20, and 39:34 if not labelled as scene descriptions. |
+| 231 | জান্নাতিদের শেষ ডাক | Retain 39:74–75 as the concluding praise/glorification scene. |
+
+### Additional Batch 04 entries required
+
+- **33:26–27 — post-Ahzab fortification episode:** separate from the Trench battle; traditional “Banu Qurayza” identification needs a source label.
+- **33:28–29 — the Prophet's wives are given a choice:** retain as a bounded household dialogue/choice scene if the index includes it.
+- **33:7–8 — covenant taken from the prophets:** primordial covenant register, distinct from 7:172 and any universal human-souls covenant.
+- **34:12–14 — Solomon's wind, copper, jinn service, and death disclosure:** distinct from the horses in 38:31–33.
+- **34:15–19 — people of Sheba's gardens, flood, and dispersal:** a separate historical narrative from the Queen of Sheba episode.
+- **37:102–107 — Abraham's sacrifice test:** add as a separate event; the son is unnamed in the Qur'anic passage.
+- **37:114–122 — Moses and Aaron's rescue and the clear Book:** add as a concise retrospective event summary, not the Sinai forty-night scene.
+- **38:31–33 — Solomon's horses:** add as a distinct episode.
+- **38:34–40 — Solomon's test, supplication, and wind/jinn authority:** add as a connected episode.
+- **38:41–44 — Ayyub's affliction, healing, and oath resolution:** add as a connected episode.
+- **40:28–45 — believer from Pharaoh's family defends Moses and is rescued:** retain as a distinct phase of the Moses/Pharaoh confrontation; his personal name is not given in the Qur'an.
+
+**Reconciliation status:** this is the Batch 04 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 749-verse partition remain to be generated and validated.
