@@ -165,3 +165,33 @@ Scope: Surahs 41–50. Bounded narrated episodes are events; general doctrine, l
 4. **Future scenes:** 46:5–6, 46:20, and 46:34 are eschatological.
 
 **Surah 46 status:** all 35 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 47–50 are reviewed.
+
+
+## Surah 47 — complete verse-by-verse disposition (38/38 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 47:1–3 | Non-event | General distinction between disbelievers and believers and the truth revealed to Muhammad. |
+| 47:4–6 | Non-event / general fighting rule and promise | Instructions for combat, prisoners, release/ransom, and reward for those killed in Allah's cause; no named battle or action sequence. |
+| 47:7–11 | Non-event / general promise and retrospective warning | Divine support for believers and destruction of earlier deniers in general. |
+| 47:12 | Eschatological description, not a bounded scene | General promise that believers enter Gardens and disbelievers' destination is the Fire. |
+| 47:13 | Event-linked historical reference — the town that expelled the Prophet | A direct reference to the town that drove the Prophet out, traditionally identified as Mecca. The verse does not narrate the Hijrah journey; keep as contextual evidence with an external identification caveat. |
+| 47:14 | Non-event | General comparison between guidance and following desire. |
+| 47:15 | Eschatological description, not a bounded scene | General description of Paradise's rivers and contrast with boiling water in Hell; no action/dialogue sequence. |
+| 47:16–17 | Non-event | General description of listeners and those guided by revelation. |
+| 47:18 | Eschatological expectation, not a bounded scene | The Hour's signs and sudden arrival are mentioned generally. |
+| 47:19 | Non-event | Command to affirm monotheism and seek forgiveness. |
+| 47:20–23 | Non-event / general community response | Believers ask for a surah and some people fear when fighting is mentioned; the wording describes a recurring group response, not one named battle. |
+| 47:24–26 | Non-event | General criticism of heedlessness and secret consultation. |
+| 47:27–28 | Eschatological scene — angels take the souls of those who turned away | A future/at-death scene of angels striking faces and backs as they take souls; keep in the death/judgment register. |
+| 47:29–31 | Non-event | General exposure of inner malice and testing of believers. |
+| 47:32–35 | Non-event | General warning against opposing the Messenger and instruction not to weaken or seek a truce. |
+| 47:36–38 | Non-event | General worldly-life comparison, spending instruction, and warning against miserliness. |
+
+### Surah 47 main/supporting verse decisions
+
+1. **Prophet's expulsion:** 47:13 is a contextual reference to the town that expelled him; “Mecca” is traditional identification. It does not narrate the Hijrah journey.
+2. **Combat:** 47:4–6 and 47:20–23 are general instructions/reactions, not a named battle.
+3. **Angel taking souls:** 47:27–28 is a death/judgment scene, not a named historical execution.
+
+**Surah 47 status:** all 38 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 48–50 are reviewed.
