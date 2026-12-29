@@ -200,3 +200,48 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 7. **Future scenes:** 15:43–48 are eschatological and must not be counted as past historical events.
 
 **Surah 15 status:** all 99 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 16–20 are reviewed.
+
+
+## Surah 16 — complete verse-by-verse disposition (128/128 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 16:1–3 | Non-event | Opening declaration, revelation through angels in general, and general creation/sovereignty. |
+| 16:4–18 | Non-event | Creation and natural signs (human, animals, rain, crops, celestial bodies, mountains, routes, sea); no narrated specific creation episode. |
+| 16:19–24 | Non-event | General knowledge, shirk, and denial discourse. |
+| 16:25 | Eschatological consequence, not a bounded scene | General future burden of sins; no dialogue/action sequence. |
+| 16:26 | Non-event / retrospective unnamed example | Earlier plotters' structure collapses and punishment comes, but the people/place are unnamed and the passage is a general warning. Do not identify it as a named tower or ruler without external evidence. |
+| 16:27–29 | Eschatological scene — wrongdoers questioned at death and enter Hell | Angels take the souls of wrongdoers, they submit, and are told to enter Hell. Keep in the death/judgment register. |
+| 16:30–32 | Eschatological scene — the righteous are welcomed and enter Paradise | 16:30–31 describe the response and promised Gardens; 16:32 depicts angels taking the righteous in purity and greeting them. Keep as a future/death-to-Paradise scene, not earthly history. |
+| 16:33–34 | Non-event / general warning | General expectation of angels or divine command and the consequences of wrongdoing; no named episode. |
+| 16:35–40 | Non-event | General shirk debate, messenger responsibility, and resurrection doctrine. |
+| 16:41–42 | Non-event / general migration principle | Describes those who emigrated after being wronged and remained patient; no named migration group or bounded journey is identified. |
+| 16:43–44 | Non-event | General principle that messengers were human and the Prophet's role in explaining revelation. |
+| 16:45–47 | Non-event | General warning about plots and punishment. |
+| 16:48–50 | Non-event | Shadows and created beings' prostration are recurring signs, not one historical scene. |
+| 16:51–64 | Non-event | Monotheism, divine blessings, and recurring pagan practices. |
+| 16:65–70 | Non-event | Rain, milk, fruit, bees, honey, and human aging as general signs; no particular rainfall or beehive episode. |
+| 16:71–83 | Non-event | Provision, family, examples, divine blessings, and human ingratitude. |
+| 16:84–89 | Eschatological scene — witnesses, false gods, and judgment | Future gathering of witnesses, punishment, the alleged partners' disavowal, and the Prophet's testimony. Keep in the future-judgment register. |
+| 16:90–100 | Non-event | General justice/charity commands, covenant and oath rules, patience, and moral exhortation. |
+| 16:101–105 | Non-event | Revelation substitution debate, objections, and general accusations. |
+| 16:106–109 | Non-event | General rule concerning coerced disbelief and the condition of those who reject faith. |
+| 16:110 | Non-event / general historical summary | Emigration after persecution, striving, and patience are described collectively; no single named expedition or migration scene. |
+| 16:111 | Eschatological scene — each soul argues for itself and receives full recompense | Future individual accountability and complete recompense. Keep in the judgment register. |
+| 16:112–113 | Event candidate — an unnamed town loses security and provision after rejecting its messenger | The passage depicts a town that had security and abundant provision, then denied a messenger and suffered hunger/fear. The town is not named in the verse; Mecca is a traditional contextual identification, not explicit Qur'anic wording. Keep only with an “unnamed town / traditional Meccan identification” caveat. |
+| 16:114–119 | Non-event | Dietary rules, gratitude, prohibition, and retrospective legal summary concerning Jews. |
+| 16:120–123 | Non-event / description of Abraham | Abraham is described as an exemplary monotheist and grateful servant; no bounded action sequence is narrated. |
+| 16:124 | Non-event / legal-historical summary | Sabbath observance is summarized as a rule for those who disputed it; not a new Sabbath-violation episode. |
+| 16:125–128 | Non-event | General preaching, debate, retaliation/patience, and divine support for the righteous. |
+
+### Surah 16 main/supporting verse decisions
+
+1. **Death/judgment scenes:** 16:27–29 depicts the wrongdoers' death and entry into Hell; 16:30–32 depicts the righteous' welcome/entry into Paradise. Keep them distinct.
+2. **Future gathering:** 16:84–89 and 16:111 are future judgment scenes, not past historical events.
+3. **Unnamed town:** 16:112–113 may be retained as an event-context entry only with an explicit note that the town is unnamed in the Qur'an. “Mecca” is an external traditional identification.
+4. **Hijrah:** 16:41–42 is a general description of wronged emigrants and patience; it does not by itself identify the Prophet's Hijrah or a specific expedition.
+5. **Creation/natural signs:** 16:3–18 and 16:65–70 are general signs, not individual events.
+
+**Surah 16 status:** all 128 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 17–20 are reviewed.
