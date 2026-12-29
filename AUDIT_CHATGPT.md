@@ -507,3 +507,12 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Working partition: 82 event-related references and 41 non-event references; no final certification until the partition is mechanically checked and event heading/main-supporting placement is reconciled.
 - Important distinctions: 11:89 is a retrospective warning, not a new event; 11:100–102 is a general historical summary; 11:110 is not a narrative of the Torah's delivery; 11:103–108 is future eschatology.
 - Saved on branch `audit/chatgpt-independent-review`; next sequential work: Surah 12, with the same full-text method.
+
+
+### 2026-12-29 continuation — Surah 12 full semantic sweep saved
+- Read all 111 Bengali verse entries in `data/quran-chunks/b/12.json` and recorded the Yusuf narrative and non-event disposition in `AUDIT_BATCH_02.md`.
+- Working event disposition: 97 references (12:4–6 and 12:8–101); non-event: 14 (12:1–3, 12:7, 12:102–111).
+- Main episode boundaries recorded: dream; brothers' plot/well; sale in Egypt; official's wife and shirt evidence; city women/prison; prisoners' dreams; king's dream/release; Benjamin retained; Ya'qub's grief/reconciliation; family reunion and dream fulfilment.
+- Safeguards: 12:7 and 12:111 are meta-narrative; 12:102 describes the unseen source of the account; unnamed witness in 12:26–28 not identified as explicit Qur'anic wording.
+- Mechanical validation and exact reconciliation with the original event index remain pending; Batch 02 is not yet certified complete.
+- Next sequential work: Surah 13.
