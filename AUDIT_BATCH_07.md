@@ -209,3 +209,59 @@ Scope: Surahs 61–70. Bounded narrated episodes are events; general doctrine, l
 3. **Believer qualities:** 70:19–35 is a general moral profile, not one named group or event.
 
 **Surah 70 status:** all 44 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 07 (Surahs 61–70; 257 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 07 — source-index reconciliation ledger (Surahs 61–70)
+
+Apply these corrections only to references from Surahs 61–70; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 2 | আরশ-কুরসি-লওহে মাহফুজ | Remove 69:13–17; these describe the future cosmic judgment/Throne scene, not the Throne as a general doctrine. |
+| 5 | জিন জাতি সৃষ্টি | Remove 67:5; this concerns stars/projectiles and punishment, not jinn creation. |
+| 25 | নূহের দাওয়াত | Remove 66:10; Noah's wife is a moral example, not a Noah narrative. Retain 69:11–12 only as a concise Flood/Ark summary. |
+| 28 | মহাপ্লাবন | Retain 69:11–12 as supporting summary; do not treat it as a new detailed Flood event. |
+| 32 | আদ ধ্বংস | Retain 69:6–8 as a concise wind/destruction summary. |
+| 34 | সামুদ ধ্বংস | Retain 69:4–5 as a concise destruction summary. |
+| 53 | পূর্ববর্তী জাতিদের সংক্ষিপ্ত বিপর্যয় | Remove 64:5–6, 65:8–10, 67:18, and 69:9–10 from a single event heading; they are collective retrospective warnings. Reassign only direct named summaries to their relevant events. |
+| 73 | আসিয়ার দোয়া | Remove 66:11 from a historical event; it is a moral example/prayer of Pharaoh's wife, whose name is not stated in the Qur'an. |
+| 82 | তূরে 40 দিন | Remove 61:5; it is a concise statement that Moses was harmed, not the forty-night appointment. |
+| 117 | উপমায় বর্ণিত ঘটনা | Move 62:5 and 68:17–32 to the parable/example register; 66:10–12 are moral exemplars, not event narratives. |
+| 120 | বাগান মালিক কলম | Move 68:17–32 out of historical events and into the parable/example register; the garden owners are unnamed. |
+| 125 | ইউনুস মাছের পেটে | Retain 68:48–50 only as a supporting reminder of Yunus's prayer/rescue; it does not narrate the fish episode in detail. |
+| 132 | মারিয়ামের গর্ভধারণ | Remove 66:12; Maryam is a moral exemplar here, not a conception narrative. |
+| 137 | ঈসাকে তুলে নেওয়া | Remove 61:14; it describes Jesus' disciples and their support, not Jesus' ascension. |
+| 138 | আহমদের সুসংবাদ | Retain 61:6 as principal for Jesus' announcement of a messenger after him; remove 61:7–9, which are general polemic/promises. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove all Batch 07 references; thematic collection, not one bounded event. |
+| 158 | যুদ্ধের অনুমতি | Remove 61:4 and 61:10–13 and 66:9; these are general exhortations/promises and not a named battle. |
+| 163 | আহলে কিতাবের উক্তি ও আচরণ | Remove 62:6–8; general challenge about death, not a named People-of-the-Book incident. |
+| 168 | তাহরীম | Retain 66:1–5 as one connected Prophet-household incident; 66:3–4 are the direct confidential-conversation/disclosure phase. The wives' identities are external tafsir/asbab context. |
+| 182 | সাহাবীদের প্রশ্নোত্তর ও শানে নুযূল | Retitle/add a distinct event “Jumu'ah sermon interrupted by a trade caravan”; retain 62:11 only. |
+| 186 | বনু মুস্তালিক | Retain 63:7–8 only as a specific hypocritical threat/utterance; rename neutrally and note “Abdullah ibn Ubayy/Banu Mustaliq” as external asbab identification, not Qur'anic wording. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ (মদীনা) | Remove 63:1–5; these are general hypocrite traits and conduct, not one bounded incident. |
+| 188 | ওয়ালিদের কুরআন-অস্বীকার | Remove 68:10–16; these verses describe a wealthy denier without naming al-Walid. Do not assert his identity as Qur'anic fact. |
+| 203 | পাহাড় উড়া | Remove 70:8–9 from a past event; these are future cosmic/judgment imagery. |
+| 208 | প্রিয়জন বিনিময় | Retain 70:10–14 as the future scene of a sinner wishing to ransom himself with family/kin and all on earth. |
+| 209 | আমলনামা বণ্টন | Retain 69:18–35 as the right-hand/left-hand record and reward/punishment sequence. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য | Retain 70:1–7 as the approaching punishment warning; remove 63:10–11, which are general death/charity exhortations. |
+| 214 | হাশরের ময়দান ও হিসাব | Retain 64:9–10, 68:42–43, and 70:43–44 as future gathering/prostration scenes. |
+| 216 | পুলসিরাত | Remove 66:8; this is the believers' light and prayer, not an explicit Sirat bridge. |
+| 218 | জাহান্নামের জ্বালানি | Remove 66:6; this is a general warning/instruction, not a narrated Hell scene. |
+| 219 | জাহান্নামের গর্জন | Retain 67:6–11 as the direct Hell roar, questioning, confession, and regret scene. |
+| 220 | যাক্কুম হামিম | Remove 69:36–37; these describe pus-like food, not the Zaqqum tree. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain 66:7, 67:6–11, and 70:15–18 as direct future address/punishment scenes; do not add general ethical warnings. |
+| 230 | জান্নাতবাসীদের সংলাপ ও জান্নাতের বর্ণনা | Remove 67:12 and 70:35; these are general reward promises/qualities, not entry dialogue. |
+| 231 | জান্নাতিদের শেষ ডাক | No new Batch 07 reference; keep earlier validated material only. |
+
+### Additional Batch 07 event entries required
+
+- **61:5 — Moses' people are reminded that they harmed him:** concise historical reference; the specific harm is not named.
+- **61:6 — Jesus announces a messenger after him named Ahmad:** a prophetic announcement/rejection reference.
+- **61:14 — Jesus asks his disciples for helpers and they respond:** one connected discipleship episode.
+- **62:11 — people leave the Prophet standing during the Friday sermon when a caravan/trade opportunity arrives.**
+- **63:7–8 — hypocrites threaten to withhold support and expel the weaker believers from Medina:** keep speaker unnamed; traditional identification is external.
+- **66:1–5 — Prophet-household abstention/oath and confidential statement disclosure:** one connected incident; wives' identities require external sourcing.
+- **68:48–50 — Yunus's distress/prayer/rescue:** supporting cross-reference only.
+- **69:4–12 — concise historical summaries of Thamud, 'Ad, Pharaoh/Lot, and Noah:** assign each verse to the corresponding distinct event; do not retain as one combined event.
+
+**Reconciliation status:** this is the Batch 07 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 256-verse partition remain to be generated and validated.
