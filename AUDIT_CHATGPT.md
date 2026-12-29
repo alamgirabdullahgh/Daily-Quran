@@ -475,3 +475,11 @@ Batch 01 binary partition is revalidated. Next work is Batch 02 (Surahs 11–20)
 - Separated the Abraham? no: Adam/Iblis sequence, Nuh, 'Ad, Thamud, Lut, Madyan, Moses/Pharaoh, calf, Sabbath-breakers, raised mountain, and eschatological scenes.
 - Flagged 7:189–190 as a generic human pattern rather than Adam-Hawwa offspring history; 7:175–177 as an unnamed example with later Bal'am identification only in external tafsir.
 - Current-reference reconciliation saved; complete 206-verse sweep and source-list edits remain.
+
+
+### 2026-12-29 continuation — Surah 8 first-pass review saved
+- Reconciled the Badr references, the Meccan plot (8:30), and post-battle captives/ransom (8:67–71).
+- Corrected 8:26: it is a retrospective reminder of vulnerability and divine support, not a “dua to leave Makkah.”
+- Removed the unsupported Banu Nadir/Qurayza identification from 8:55–58 and the Aws–Khazraj reconciliation association from 8:61–64.
+- Separated Badr action from legal instructions, treaty policy, and the Pharaoh comparison in 8:52–54.
+- Current-reference review saved; complete 75-verse sweep and exact output-list edits remain.
