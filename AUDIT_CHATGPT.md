@@ -308,3 +308,11 @@
 | 79 | 46 | 28 | 18 | 46 |
 | 80 | 42 | 20 | 22 | 42 |
 - Next: begin Batch 09 (Surahs 81–90) with the same full verse-by-verse method.
+
+
+## Latest continuation checkpoint — Batch 01
+
+- Surah 4: complete 4:1–176 verse-by-verse semantic disposition recorded in `AUDIT_BATCH_01.md`; includes anonymous judicial dispute, eschatological classification, main/supporting verse boundaries and a 16-point correction ledger.
+- Surah 5: complete 5:1–120 verse-by-verse semantic disposition recorded in `AUDIT_BATCH_01.md`; includes the Holy Land refusal, Adam's two sons, judicial dispute, disciples/table episode, future Jesus dialogues, and source-caution notes for traditional identifications.
+- Latest saved audit commit: `93aac621afef1484157e617c7d6fc02a6a39774e`.
+- Batch 01 remains OPEN: Surahs 6–10 still require the same full verse-by-verse reconciliation, followed by exact source-list edits, main/সমপর্যায়ের separation, deduplication and mechanical revalidation. Do not mark the batch complete until these steps are actually done.
