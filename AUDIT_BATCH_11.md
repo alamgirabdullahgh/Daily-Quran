@@ -72,3 +72,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **People of the Elephant:** 105:1–5 is one connected event; do not add the commander's name/date as Qur'anic wording.
 
 **Surah 105 status:** all 5 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 106–110 are reviewed.
+
+
+## Surah 106 — complete verse-by-verse disposition (4/4 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 106:1–4 | Non-event / historical-context reminder | Quraysh's customary winter and summer journeys and Allah's provision/security are recalled collectively; no single caravan journey or named incident is narrated. |
+
+### Surah 106 main/supporting verse decisions
+
+1. **Quraysh journeys:** 106:1–4 describes a recurring trade pattern and divine favour, not one specific expedition.
+
+**Surah 106 status:** all 4 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 107–110 are reviewed.
