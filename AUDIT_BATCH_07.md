@@ -265,3 +265,42 @@ Apply these corrections only to references from Surahs 61–70; preserve referen
 - **69:4–12 — concise historical summaries of Thamud, 'Ad, Pharaoh/Lot, and Noah:** assign each verse to the corresponding distinct event; do not retain as one combined event.
 
 **Reconciliation status:** this is the Batch 07 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 256-verse partition remain to be generated and validated.
+
+
+## Batch 07 — final batch-specific lists and mechanical validation (2026-12-29)
+
+Created three standalone files on the independent-review branch:
+
+- [BATCH_07_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_07_EVENTS_CHATGPT.md) — historical/terrestrial event references and separate future/eschatological scenes, preserving মূল আয়াত and সমপর্যায়ের/সহায়ক আয়াত.
+- [BATCH_07_NON_EVENTS_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_07_NON_EVENTS_CHATGPT.md) — complementary non-event verses by surah.
+- [BATCH_07_PARABLES_CHATGPT.md](https://github.com/alamgirabdullahgh/Daily-Quran/blob/audit/chatgpt-independent-review/BATCH_07_PARABLES_CHATGPT.md) — parables and moral examples separately registered and included in the non-event complement.
+
+### Mechanical coverage by surah
+
+| Surah | Canonical verses | Event | Non-event | Total |
+|---:|---:|---:|---:|---:|
+| 61 | 14 | 3 | 11 | 14 |
+| 62 | 11 | 1 | 10 | 11 |
+| 63 | 11 | 2 | 9 | 11 |
+| 64 | 18 | 2 | 16 | 18 |
+| 65 | 12 | 0 | 12 | 12 |
+| 66 | 12 | 7 | 5 | 12 |
+| 67 | 30 | 7 | 23 | 30 |
+| 68 | 52 | 5 | 47 | 52 |
+| 69 | 52 | 32 | 20 | 52 |
+| 70 | 44 | 20 | 24 | 44 |
+| **Total** | **256** | **79** | **177** | **256** |
+
+### Validation results
+
+- Event references: 79 lines / 79 unique references; no duplicate event references.
+- Non-event references: 177 lines / 177 unique references.
+- Event/non-event overlap: 0.
+- Missing references from Surahs 61–70: 0.
+- Out-of-range references: 0.
+- Parable/example register: 20 verse references; all are correctly included in the non-event complement.
+- Coverage equation: 79 + 177 = 256.
+
+**Count correction:** the initial first-pass note said 257 verses. Recalculation from the canonical surah lengths gives **256**; the final files and validation use 256.
+
+**Batch 07 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 71–114 have been audited. The source-index correction ledger remains the guide for later global integration.
