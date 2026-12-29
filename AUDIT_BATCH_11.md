@@ -184,3 +184,28 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Help and victory:** 110:1–3 is one connected prophecy/fulfilment reference; “conquest of Mecca” is historical context, not explicit wording.
 
 **Surah 110 status:** all 3 verses have received a provisional semantic disposition. This completes the first full verse-by-verse sweep for Batch 11 (Surahs 101–110; 59 verses). Source-index reconciliation, batch event/non-event lists, and mechanical validation are still pending.
+
+
+## Batch 11 — source-index reconciliation ledger (Surahs 101–110)
+
+Apply these corrections only to references from Surahs 101–110; preserve references outside this batch for their own audit.
+
+| Event no. | Existing heading | Required correction |
+|---:|---|---|
+| 141 | আসহাবুল ফীল | Retain 105:1–5 as the direct Elephant Army narrative; remove 106:1–4, which describe Quraysh's recurring trade journeys and divine provision/security. |
+| 151 | মক্কার কাফেরদের আপত্তি, উক্তি ও বিদ্রূপ | Remove 104:1–3, 107:1–3, and 109:1–6; these are general moral/doctrinal passages, not one bounded incident. |
+| 187 | মুনাফিকদের উক্তি ও আচরণ (মদীনা) | Remove 107:4–7; these are a general profile of heedless/showy prayer and withholding necessities, not a named Madinan hypocrite incident. |
+| 191 | মক্কা বিজয় | Retain 110:1–3 as a prophecy/fulfilment reference widely associated with the conquest of Mecca; note that the surah itself does not name the city/date. |
+| 203 | পাহাড় উড়া | Move 101:5 to the future cosmic judgment register; mountains becoming carded wool is eschatological imagery, not a past event. |
+| 211 | মিজান | Retain 101:6–11 as the future scales and outcomes sequence; 101:6–7 and 101:8–11 are the two outcomes. |
+| 213 | কিয়ামতের ভয়াবহ দৃশ্য | Retain 101:1–5 as the future cosmic upheaval/gathering scene. |
+| 215 | কাওসার | Remove 108:1–3 from historical events; it is a promise/instruction and not a narrated river-entry or sacrifice event. |
+| 225 | জাহান্নামীদের সংলাপ ও শাস্তির দৃশ্য | Retain 101:10–11, 102:6–8, and 104:4–9 as future Hell/punishment scenes, but do not label them all as dialogue; 104:4–9 is imagery, 102:6–8 includes questioning/accountability. |
+
+### Additional Batch 11 event entries required
+
+- **105:1–5 — People of the Elephant:** one connected historical episode; the commander/date are external historical details.
+- **110:1–3 — help/victory and people entering Islam in groups:** prophecy/fulfilment context associated with the conquest of Mecca; name/date are not explicit in the surah.
+- **101:1–11, 102:6–8, 104:4–9 — future judgment and Hell scenes:** keep separate from historical events.
+
+**Reconciliation status:** this is the Batch 11 correction ledger. The original 231-heading source index remains unchanged; batch-specific final lists and the 59-verse partition remain to be generated and validated.
