@@ -565,3 +565,49 @@ The Bengali text of Surah 3 was checked against every existing event-index headi
 
 ### Surah 3 first-pass conclusion
 The existing index contains both genuine narrative references and many thematic/legal/doctrinal references under broad event headings. The strongest direct event clusters in Surah 3 include the Maryam family narrative (3:35–37), Zakariya's annunciation (3:38–41), Maryam's annunciation (3:45–47), Jesus' signs (3:49), disciples' response (3:52–53), Jesus' raising (3:54–55), Mubahala (3:61), Badr-context passages (3:12–13, 3:123–127), Uhud (3:121–122 and 3:139–154, 3:165–168), and Hamra al-Asad context (3:172–174). This is a candidate list, not final: main/supporting placement, all 200 verses, and exact source-list changes still require a complete reconciliation.
+
+
+## Surah 3 — remaining non-event and mixed-passage sweep (1–200)
+
+The remaining verse ranges were checked to distinguish bounded narrative from doctrine, legal instruction, general warning, prayer, and thematic dialogue.
+
+- **3:1–7 — non-event.** Opening letters, divine attributes, revelation, and the distinction between clear and allegorical verses; no narrated episode.
+- **3:8–9 — non-event / general supplication and resurrection affirmation.** The prayer and promise of gathering humanity are not a narrated gathering scene.
+- **3:10–12 — non-event except 3:13.** 3:10–11 are general warning and historical analogy to Pharaoh's people; 3:12 is a warning directed to disbelievers. 3:13 explicitly recalls the encounter of two groups and is event-bearing (contextually identified with Badr).
+- **3:14–19 — non-event.** Worldly attractions, Paradise description, believer characteristics, divine testimony, and general doctrine.
+- **3:20–25 — non-event / thematic dispute and general Judgment warning.** 3:23 depicts a recurring response to scripture arbitration, but no named single case; 3:25 is a general gathering/recompense warning, not a staged scene.
+- **3:26–32 — non-event.** General divine sovereignty, signs, loyalty instruction, and obedience exhortation.
+- **3:33–36 — event-bearing family narrative.** Selection/lineage in 3:33–34 is contextual; 3:35–36 directly narrate the mother's vow and Maryam's birth.
+- **3:37–61 — event-bearing passages already adjudicated above, with separate scenes for Maryam's guardianship, Zakariya's annunciation, Maryam's annunciation, Jesus' signs, disciples' response, Jesus' raising, and Mubahala.**
+- **3:62–63 — non-event / conclusion to the preceding argument.** These verses affirm the truth and state that rejection is known to God; they do not narrate a new episode.
+- **3:64–80 — non-event / thematic People-of-the-Book dialogue and doctrinal correction.** The direct-address form does not by itself establish a unique historical debate. Do not treat the whole block as one event.
+- **3:81–82 — event-bearing covenant of the prophets, but not the primordial covenant of all human souls.** Keep only under an accurately named prophets' covenant entry; 3:82 records the consequence of turning away.
+- **3:83–85 — non-event / general doctrine.** Universal submission and the rule concerning accepted religion, not a bounded event.
+- **3:86–91 — non-event / general warning and repentance ruling.** No single named occurrence.
+- **3:92 — non-event / general charity principle.**
+- **3:93 — non-event / historical-legal statement about Jacob/Israel's dietary restriction.** It is not Jacob's testament or a narrated scene.
+- **3:94–101 — non-event / thematic argument and warning.** Abraham's religious identity and People-of-the-Book dispute are discussed; no new bounded episode.
+- **3:102–104 — non-event / general community exhortation.** 3:103 recalls former enmity and divine joining of hearts but does not identify Aws and Khazraj; do not assign to a named reconciliation episode without sourced context.
+- **3:105–110 — non-event / general warning and community address.** 3:106–107 describe faces on the Day of Judgment in a general way, not a developed dialogue scene.
+- **3:111–118 — non-event / thematic People-of-the-Book conduct and warning.** The passages describe recurring conduct and general advice, not one bounded incident.
+- **3:119–120 — non-event / general description of hostility and distress.** No specific hypocrite or incident is named.
+- **3:121–129 — mixed battle-context material.** 3:121 is direct preparation/positioning for Uhud; 3:122 records two groups' wavering; 3:123 recalls Badr and divine aid; 3:124–127 are battle-support promises and explanation. Keep Badr and Uhud as separate event entries; do not place all 3:121–129 under one battle.
+- **3:130–138 — non-event / legal and moral exhortation.** Usury prohibition, obedience, Paradise, and general lessons; not the battlefield sequence.
+- **3:139–154 — Uhud aftermath and battle scene.** 3:139–143 are exhortation and recollection; 3:144 addresses the crisis surrounding the Messenger's reported death; 3:145–148 are general instruction and earlier believers' response; 3:149–150 are warning and reassurance; 3:152–154 are the clearest direct account of the setback, retreat, and aftermath.
+- **3:155 — event-context verse for Uhud retreat.** Keep as supporting detail to the 3:152–154 scene, not a separate event.
+- **3:156–160 — non-event / general death, martyrdom, leadership, consultation, and reliance principles.** 3:159 may refer to the Prophet's consultation after Uhud, but the verse states a general leadership instruction; retain as contextual only if a sourced historical record explicitly links it.
+- **3:161–164 — non-event / general doctrine and prophetic mission.**
+- **3:165–168 — event-context / Uhud aftermath and hypocrites' response.** Keep as supporting references to the Uhud aftermath; do not create a second battle from these verses.
+- **3:169–171 — non-event / general doctrine concerning martyrs.** Not a staged scene located at the battle.
+- **3:172–174 — event-bearing expedition-after-Uhud response.** The wounded believers' response to the warning of another gathering is narrated; the specific label “Hamra al-Asad” is historical contextual identification, not named in the verses. Use these as the principal passage for that entry.
+- **3:175–180 — non-event / general warning and moral instruction.**
+- **3:181–184 — non-event / thematic dispute and general warning.** 3:181–183 report recurring statements and a challenge concerning sacrifice; they do not identify one single incident unless independently sourced.
+- **3:185 — non-event / general death and recompense principle.**
+- **3:186–188 — non-event / general trial, patience, and warning.**
+- **3:189–194 — non-event / divine sovereignty, creation signs, and general supplication.** 3:190–194 are not a narrated creation episode or a specific believers' gathering.
+- **3:195 — non-event / general divine response and promise to categories of believers.** It includes emigration and struggle but does not narrate one specific migration or battle.
+- **3:196–198 — non-event / general worldly-life warning and Paradise description.**
+- **3:199 — non-event / general description of some People of the Book who believe.**
+- **3:200 — non-event / general closing exhortation to patience and steadfastness.**
+
+**Surah 3 coverage status:** The entire 200-verse text has now received a first-pass semantic disposition, and the existing event headings containing Surah 3 references have been reviewed. This does not yet certify the event list: next work is to apply the verified removals/reassignments, reconcile the exact main and parenthetical references for every retained event, and mechanically verify that the final event/non-event lists form a complete, non-overlapping partition.
