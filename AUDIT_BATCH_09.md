@@ -40,3 +40,24 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Destinations/judgment:** 82:13–19 is future reward, punishment, and judgment.
 
 **Surah 82 status:** all 19 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 83–90 are reviewed.
+
+
+## Surah 83 — complete verse-by-verse disposition (36/36 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 83:1–3 | Non-event / general commercial ethics | Condemns those who demand full measure but give less; no named merchant or transaction. |
+| 83:4–6 | Eschatological scene — people stand before the Lord on the Great Day | Future resurrection and universal accountability. |
+| 83:7–17 | Eschatological scene — the wicked record is in Sijjin and its holders are screened from their Lord and enter Hell | Future record/punishment scene. 83:13–14 describe the deniers' recurring response and hardened hearts, not a named individual encounter. |
+| 83:18–28 | Eschatological scene — the righteous record is in Illiyyin and the righteous enjoy sealed drink and Tasnim | Future Paradise reward, record, and honour. |
+| 83:29–33 | Non-event / general description of mockery | Wrongdoers mock believers, wink at them, and ridicule them on returning to their families; this describes recurring behaviour, not one named incident. |
+| 83:34–36 | Eschatological scene — believers observe the disbelievers' recompense | Future reversal of status and reward/punishment; keep in the future register. |
+
+### Surah 83 main/supporting verse decisions
+
+1. **Sijjin/Hell:** 83:7–17 is a future record and punishment scene.
+2. **Illiyyin/Paradise:** 83:18–28 is a future record and reward scene.
+3. **Mockery:** 83:29–33 is a general behavioural description, not one historical incident.
+4. **Future reversal:** 83:34–36 is a future scene of believers observing the deniers' outcome.
+
+**Surah 83 status:** all 36 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 84–90 are reviewed.
