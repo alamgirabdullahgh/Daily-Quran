@@ -660,3 +660,65 @@ The current Surah 4 event-index references were compared with the Bengali verse 
 
 ### Surah 4 first-pass coverage note
 The existing event references in Surah 4 contain a mixture of true narrative passages, legal rulings, broad retrospective summaries, and thematic descriptions. Strongest event-bearing clusters identified in this pass include the anonymous dispute and judgment in 4:60–65 (if retained under an anonymous title), the death/angel scene in 4:97–99, the treachery/judgment episode in 4:105–113, and the Jesus crucifixion/raising passage in 4:157–158. The rest of the listed references above require removal, thematic reclassification, or a sourced contextual note. This is not yet a final certification of all 176 verses.
+
+
+## Surah 4 — complete verse-by-verse disposition (176/176 checked)
+
+This section completes the first semantic sweep of every verse in Surah 4. “Event” below means a bounded narrated scene or a clearly identifiable historical/eschatological occurrence; a legal rule, hypothetical example, recurring social pattern, or general warning is not converted into an event merely because it uses past/present-tense language. Main verses and supporting/context verses remain distinct.
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 4:1 | Non-event | General creation reminder; not a narrated Adam-creation scene. |
+| 4:2–6 | Non-event | Orphan-property instructions and guardianship rules. |
+| 4:7–14 | Non-event | Inheritance legislation and general reward/threat. |
+| 4:15–16 | Non-event | Legal sanctions; no particular case narrated. |
+| 4:17–18 | Non-event | General repentance rules; 4:18 is not an angelic soul-taking scene. |
+| 4:19–21 | Non-event | Marriage/divorce conduct and rhetorical reminder of the firm marital covenant; no named case. |
+| 4:22–25 | Non-event | Marriage prohibitions and legal permissions. |
+| 4:26–28 | Non-event | General explanation of divine guidance and human weakness. |
+| 4:29–31 | Non-event | Property, life, and major-sin rules; not a specific murder. |
+| 4:32–40 | Non-event | Ethical, household, charity, and social instructions. |
+| 4:41–42 | Eschatological scene candidate | 4:41 depicts a witness summoned from each community and the Prophet as witness; 4:42 gives the disbelievers' response. Keep in a future-judgment register, not past history. |
+| 4:43 | Non-event | Prayer/purification rule. |
+| 4:44–55 | Non-event / thematic | Recurrent People-of-the-Book conduct and polemic; not one bounded episode. |
+| 4:56–57 | Non-event | General punishment and reward descriptions, not a staged scene. |
+| 4:58–59 | Non-event | General trust/judgment and obedience rules. |
+| 4:60–65 | Event candidate — anonymous dispute | 4:60–63 describe disputants who claim belief but seek judgment from taghut and the response to their conduct; 4:65 is the decisive acceptance-of-judgment statement. Retain only under a neutral “dispute over judgment” heading; participants are unnamed. 4:64 is a conditional/general statement and should not be promoted to a principal verse. |
+| 4:66–70 | Non-event | Hypothetical obedience examples and general promise; not an actual mass departure/death episode. |
+| 4:71–76 | Non-event / legal-context | General military readiness and exhortation, including oppressed people’s prayer; no named battle. |
+| 4:77–80 | Non-event / historical-context only | Retrospective mention of a group fearing combat after fighting was prescribed, but no identifiable battle or bounded action sequence. Do not title as a specific battle. |
+| 4:81–83 | Non-event / thematic | Recurring hypocrisy, secret consultation, and rumor-handling. The text does not identify one single night meeting or named incident. |
+| 4:84–96 | Non-event / legal-context | Fighting instruction, inter-community rules, and homicide law; no named battle or specific killing. |
+| 4:97–99 | Event — angel interrogation at death | 4:97 is the principal dialogue scene; 4:98–99 qualify the helpless. The people and exact migration setting are unnamed. Do not conflate with the Prophet’s Hijrah. |
+| 4:100 | Non-event / general promise | General promise to emigrants; not the Prophet’s departure scene. |
+| 4:101–104 | Non-event / situational legal instruction | Travel prayer, fear prayer, and pursuit instructions; these prescribe conduct and do not narrate a named expedition. |
+| 4:105–113 | Event — dispute over theft and attempted defence | A bounded legal-dispute episode. 4:105–107 are the principal judgment/accusation verses; 4:108–113 are supporting continuation concerning concealment, advocacy, and divine correction. The name “Tu'ma” is an external sabab identification, not Qur'anic wording; retain only with a sourced attribution note. |
+| 4:114–116 | Non-event | General counsel about private consultation, obedience, and shirk. |
+| 4:117–120 | Non-event / thematic warning | Satan’s curse, intention, and promises are theological warning/discourse, not a bounded new chronological episode. |
+| 4:121–126 | Non-event | General Hell/Paradise promises and Abrahamic-faith commendation. |
+| 4:127–130 | Non-event / legal response | Women/orphans and marital reconciliation/separation rulings; no narrated named case. |
+| 4:131–152 | Non-event / thematic | General divine sovereignty, justice, faith, hypocrite and People-of-the-Book descriptions; no single bounded episode. In particular 4:141 is a recurring hypocrite posture, not a specific battle. |
+| 4:153 | Event-linked retrospective account | Contains the demand to see God and the thunderbolt, and separately recalls calf-worship. Keep the demand/thunderbolt clause with the Sinai episode; do not use the whole verse to assert that seventy leaders were revived. |
+| 4:154 | Event — mountain raised / covenant | Direct reference to the Mount being raised over them. Keep as principal or direct supporting verse for the mountain-raised covenant episode. Do not assume it is necessarily the identical occasion as every other raised-mountain passage. |
+| 4:155–156 | Non-event / retrospective summary | Covenant-breaking, rejection, and accusation summaries; not direct action verses for the mountain raising or a separate massacre. |
+| 4:157–158 | Event — Jesus not killed/crucified and raised | 4:157–158 are the direct core; retain together as principal verses for the Qur'anic account of the denial of killing/crucifixion and divine raising. |
+| 4:159–162 | Non-event / theological and retrospective summary | Broad statements about People of the Book, prohibited things, usury, and believers; not part of the raising action itself. |
+| 4:163 | Non-event / prophetic-revelation summary | Lists prophets who received revelation; not one event. |
+| 4:164 | Event-linked retrospective statement, not a full scene | The clause that Allah spoke directly to Moses explicitly refers to an occurrence, but the verse is a summary of revelation to messengers. If the project indexes this, make it a narrowly titled “Allah spoke to Moses” entry and do not group the entire prophet list under it. |
+| 4:165–170 | Non-event | General purpose of messengers, testimony, rejection, and exhortation. |
+| 4:171–173 | Non-event | Theological correction about Jesus and general recompense; no Allah–Jesus dialogue scene. |
+| 4:174–175 | Non-event | General guidance and promise. |
+| 4:176 | Non-event | Kalalah inheritance ruling. |
+
+### Surah 4 main/supporting verse decisions
+
+1. **Anonymous judgment dispute:** retain 4:60–63 and 4:65 as the scene-bearing cluster; 4:64 is a general/conditional statement and should not be treated as a principal event verse. If the source index cannot preserve this distinction, use 4:60–65 only with a note that the passage mixes narrative description and general admonition.
+2. **Angel interrogation:** 4:97 is the principal verse; 4:98–99 are qualifying/supporting verses, not a separate event.
+3. **Theft/dispute case:** 4:105–107 principal; 4:108–113 supporting continuation. “Tu'ma” must be labelled as traditional external identification and cited to an actual source before final publication.
+4. **Sinai retrospective material:** 4:153 contains the demand/thunderbolt and calf reference; 4:154 directly states the Mount was raised; 4:155–156 are retrospective explanation, not main action verses. The text does not establish “seventy leaders revived” here.
+5. **Jesus:** 4:157–158 are the main verses for the denial of killing/crucifixion and divine raising; 4:159 is not a main verse for the raising.
+6. **Moses and direct speech:** 4:164 contains a direct statement that Allah spoke to Moses, but it is embedded in a broad messenger summary. If kept as an event, use only for that narrow proposition and mark it as a retrospective reference.
+
+**Surah 4 completion status:** all 176 verses have now been read and assigned a provisional semantic disposition. This completes the verse sweep, not the final source-list correction or final partition certification. The next step is to continue the same full-text method for Surah 5, then finish all ten surahs before producing the final two partition files.
