@@ -85,3 +85,16 @@ Scope: Surahs 101–110. Bounded narrated episodes are events; general doctrine,
 1. **Quraysh journeys:** 106:1–4 describes a recurring trade pattern and divine favour, not one specific expedition.
 
 **Surah 106 status:** all 4 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 107–110 are reviewed.
+
+
+## Surah 107 — complete verse-by-verse disposition (7/7 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 107:1–7 | Non-event / general moral profile | Describes the denier of judgment through neglect of orphans/poor, heedless showy prayer, and withholding small necessities; no named person or specific act is narrated. |
+
+### Surah 107 main/supporting verse decisions
+
+1. **Orphan/poor and prayer:** 107:1–7 is a general ethical profile, not a named orphan incident or prayer gathering.
+
+**Surah 107 status:** all 7 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 108–110 are reviewed.
