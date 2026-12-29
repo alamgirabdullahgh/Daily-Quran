@@ -1220,3 +1220,97 @@ Created three standalone files on the independent-review branch:
 - Coverage equation: 407 + 1,066 = 1,473.
 
 **Batch 01 status: COMPLETE for the independent ChatGPT batch classification.** This is a batch-specific output and does not claim that the original repository-wide 231-heading index has been globally rewritten or that Surahs 11–114 have been audited. The exact source-index correction ledger above remains the guide for a later global integration pass; all later batches must use the same rules and keep their own validated partition.
+
+
+## Surah 4 — complete verse-by-verse semantic disposition (second sweep)
+
+This pass covers every verse 4:1–176 against the repository's Bengali text. It is a text-level classification, not a claim that every possible asbab al-nuzul report has been independently authenticated. “Non-event” below means not a bounded narrated episode in the Qur'anic wording; it does not mean historically unimportant.
+
+| Verse(s) | Disposition | Reason / boundary |
+|---|---|---|
+| 4:1 | Non-event | Universal creation/kinship reminder; no bounded scene. |
+| 4:2–6 | Non-event | Orphan-property rules and guardianship procedure, expressed as instructions. |
+| 4:7–14 | Non-event | Inheritance allocations and general reward/warning, not a narrated estate case. |
+| 4:15–16 | Non-event (legal rule) | Legal response to sexual misconduct; no identified case narrated. |
+| 4:17–18 | Non-event | General repentance conditions; 4:18 is not an angelic soul-taking scene. |
+| 4:19–25 | Non-event | Marriage, divorce-related conduct and prohibited relationships; normative law. |
+| 4:26–28 | Non-event | General explanation of divine guidance/ease and human weakness. |
+| 4:29–31 | Non-event | General property, homicide and major-sin rules; 4:29 does not identify an actual murder. |
+| 4:32–40 | Non-event | Ethical instructions and general divine judgment/reward. |
+| 4:41–42 | Eschatological scene | Future testimony and the wish of deniers; retain only in a separately marked future-scene register, not past history. |
+| 4:43 | Non-event | Prayer/purity and tayammum rule. |
+| 4:44–55 | Non-event / thematic | General polemic about some People of the Book; no single bounded incident. |
+| 4:56–57 | Non-event | General future punishment/reward description, not a staged dialogue or individually narrated scene. |
+| 4:58–59 | Non-event | Trust, justice and obedience principles. |
+| 4:60–63 | Event-linked dialogue, anonymous | A specific group claims belief but seeks judgment from false authority; 4:60 introduces the dispute, 4:61–62 describe their reaction, and 4:63 gives the response. Keep the episode anonymous unless a sourced external identification is added. |
+| 4:64–65 | Non-event / general principle | Messenger obedience and acceptance of judgment; 4:64's hypothetical/conditional wording does not independently establish a named historical visit. |
+| 4:66–70 | Non-event | Counterfactual obedience, reward and general promise; not an actual mass departure or martyrdom event. |
+| 4:71–76 | Non-event | General military readiness and fighting exhortation; no named battle or specific action sequence. |
+| 4:77–80 | Non-event / contextual discourse | Recollection of an earlier restraint and later reluctance to fight, but the passage is a general exhortation and contains no named campaign. Do not attach to a battle without independent context evidence. |
+| 4:81–86 | Non-event | Hypocrisy, rumor verification, fighting instruction, intercession and greeting etiquette; no bounded episode. |
+| 4:87 | Eschatological declaration | General promise of resurrection/gathering, not a narrated gathering scene. |
+| 4:88–91 | Non-event | General categories and rules for dealing with hypocrites/hostile groups; no single named campaign. |
+| 4:92–93 | Non-event (legal warning) | Accidental and intentional homicide rulings; no particular victim or case identified. |
+| 4:94 | Event-linked instruction, not a securely identified incident | A concrete field instruction to verify before acting is given, but the verse itself does not name the person or expedition. If an asbab report is used, retain the report as contextual identification, not Qur'anic wording. |
+| 4:95–96 | Non-event | General comparison of those who strive and those who remain behind. |
+| 4:97–99 | Event scene | 4:97 contains direct angelic questioning of people at death in the migration context; 4:98–99 qualify the helpless. Keep 4:97 as the core scene and the exceptions as contextual/supporting, not a generic “taking of all souls” event. |
+| 4:100 | Non-event | General promise to those who migrate; it does not narrate the Prophet's Hijrah. |
+| 4:101 | Non-event | Travel-prayer concession. |
+| 4:102 | Event-linked ritual instruction | A specific battle-prayer arrangement is described in conditional/instructional form. It establishes the practice, not a uniquely named battle; avoid assigning a campaign without external evidence. |
+| 4:103 | Non-event | General prayer timing/remembrance instruction. |
+| 4:104 | Non-event | General pursuit exhortation after fighting; not sufficient to identify Hamra al-Asad. |
+| 4:105–107 | Event scene, core | A concrete dispute involving a wrongdoer and a request that the Prophet judge between people; 4:105–107 are the principal judicial-response verses. |
+| 4:108–109 | Supporting context | Secret consultation and the question of defending the accused; supporting the same dispute, not a separate event. |
+| 4:110–112 | General rule plus case consequence | 4:110–111 general repentance/responsibility principles; 4:112 specifically describes a person committing an error/sin then accusing an innocent person. Keep 4:112 linked as a direct case consequence only if the heading clearly reflects false accusation; do not automatically label every verse 4:110–112 as one action. |
+| 4:113 | Supporting/contextual | Divine protection and instruction to the Prophet in the same dispute context; supporting, not the primary wrongful act. |
+| 4:114–116 | Non-event | General counsel, obedience and shirk principles. |
+| 4:117–120 | Non-event / thematic Satan discourse | General description of idolatry and Satan's ongoing promise/temptation; not a single historical pledge scene. If indexed thematically, 4:118 is the central quotation and 4:119–120 its elaboration, not a new episode. |
+| 4:121–124 | Non-event | General afterlife outcomes and reward. |
+| 4:125–126 | Non-event | Abraham is cited as an exemplar; this is not the episode of his test/covenant. |
+| 4:127 | Non-event | Legal question and answer about women/orphans; occasion reports must be separately sourced. |
+| 4:128–130 | Non-event | General marital reconciliation/separation rulings; no named couple or case. |
+| 4:131–152 | Non-event / thematic | General covenant, justice, faith, hypocrisy and People-of-the-Book discourse. No bounded event in these verses. |
+| 4:153 | Retrospective event references | Recalls the demand to see Allah, the thunderbolt, and the calf episode. These are backward references, not a new episode. Split the clauses by event if indexed. |
+| 4:154 | Event-linked, core mountain reference | Explicitly states the mountain was raised over them when taking the covenant. Keep as a principal cross-reference for the raised-mountain episode; do not infer that the verse narrates the resurrection of seventy leaders. |
+| 4:155–156 | Retrospective summary / non-event | Summarizes covenant-breaking, killing prophets, disbelief and slander against Maryam. These are not one new continuous scene; attach only the relevant clause to a specifically matching episode, otherwise classify as retrospective/thematic. |
+| 4:157–158 | Event-linked, core Jesus reference | Direct denial of the claim that Jesus was killed/crucified and statement that Allah raised him. Keep these as the principal Qur'anic reference for the raising of Jesus; do not import later narrative details as explicit wording. |
+| 4:159 | General eschatological statement | Broad statement about People of the Book and Jesus before his death; not a bounded scene. |
+| 4:160–162 | Non-event | Retrospective explanation of prohibitions and a general description of learned believers. |
+| 4:163 | Non-event / prophetic list | Names recipients of revelation; not one revelation event. |
+| 4:164 | Mixed reference | General mention of unnamed messengers plus the explicit statement that Allah spoke directly to Moses. Only the Moses-speaking clause may be linked as a supporting reference to that event; the whole verse is not one episode. |
+| 4:165–170 | Non-event | General purpose of messengers, testimony, disbelief and universal address. |
+| 4:171 | Non-event | Doctrinal correction about Jesus; no narrated conversation or action. |
+| 4:172–173 | Eschatological declaration, not dialogue scene | General statement about Jesus, angels and final gathering/reward; do not label as an earthly Allah–Jesus dialogue. |
+| 4:174–175 | Non-event | General proof, guidance and promise. |
+| 4:176 | Non-event | Kalalah inheritance ruling; no particular inheritance case is narrated. |
+
+### Surah 4 — main verse vs “সমপর্যায়ের আয়াত” rule
+
+The source index explicitly separates **মূল আয়াত** and **সমপর্যায়ের আয়াত**. Preserve that exact distinction in any eventual corrected list:
+- **মূল আয়াত**: the verse that directly states the defining action/dialogue of the event.
+- **সমপর্যায়ের আয়াত**: only a genuinely parallel account or closely related supporting detail of that same event. Do not use this section as a dumping ground for general doctrine, legal rulings, broad historical summaries, or verses that merely share a theme.
+- For 4:105–113, 4:105–107 are the core judicial-dispute passage; 4:108–109 and 4:113 are contextual/supporting. 4:110–112 must be split according to their actual wording, not automatically treated as equivalent main verses.
+- For the raised-mountain episode, 4:154 is a direct supporting reference; 4:153 contains separate retrospective clauses (thunderbolt/calf) and must not be bundled wholesale.
+- For Jesus being raised, 4:157–158 are the direct core; 4:159 is a broad statement and should not be promoted to an equivalent verse without a defined reason.
+- For the angels' questioning of those who wronged themselves, 4:97 is the core scene; 4:98–99 are the helpless-person exception and contextual qualification.
+
+### Surah 4 — correction ledger to carry into final source-list editing
+
+1. Move 4:1 from Adam's creation event to non-event.
+2. Remove 4:18 from the soul-taking event.
+3. Keep 4:41 only in the separately marked eschatological register, not past-history chronology.
+4. Treat 4:60–63 as an anonymous dispute scene only if the event index includes unnamed Qur'anic scenes; do not assign a named historical identity without a source.
+5. Do not convert 4:66 into an actual mass self-killing or migration event; it is counterfactual.
+6. Do not treat 4:71–76 or 4:84 as evidence for a named battle.
+7. Do not use 4:100 to prove the Prophet's Hijrah, or 4:104 to prove Hamra al-Asad.
+8. Keep 4:97 distinct from generic death/angel doctrine; 4:98–99 are qualifications.
+9. Keep 4:102 as a prescribed battle-prayer arrangement, not a named battle unless external evidence is cited.
+10. For the Tu'ma-related judicial dispute tradition, use 4:105–107 as the core; 4:108–109 and 4:113 are contextual; annotate “Tu'ma” as an external traditional identification, not a name in the verse.
+11. Do not classify 4:117–120 as a single original Satan-pledge event.
+12. Keep 4:127 and 4:176 in legal-question/ruling categories unless an independently sourced occasion is explicitly indexed as context.
+13. Split 4:153 into its distinct retrospective references; 4:154 is the direct raised-mountain reference; 4:155–156 are summary statements.
+14. Keep 4:157–158 as the direct Jesus-raising reference; 4:159 is not the same scene.
+15. Split 4:163–164; only the Moses-speaking clause in 4:164 can support a Moses dialogue entry.
+16. Keep 4:172–173 as doctrinal/future-outcome statements, not an earthly Allah–Jesus dialogue.
+
+**Status after this sweep:** all 176 verses of Surah 4 have an explicit provisional semantic disposition above. This completes the Surah 4 text sweep, but it does not yet complete exact edits to the generated event/non-event files or the full Batch 01 certification.
