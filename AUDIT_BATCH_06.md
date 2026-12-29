@@ -133,3 +133,30 @@ Scope: Surahs 51–60. Bounded narrated episodes are events; general doctrine, l
 3. **Natural signs:** 55:14–25 are recurring creation/sea signs, not one specific human/jinn creation or sea-journey event.
 
 **Surah 55 status:** all 78 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 56–60 are reviewed.
+
+
+## Surah 56 — complete verse-by-verse disposition (96/96 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 56:1–10 | Eschatological scene — the Hour occurs, earth/mountains convulse, and people are divided into three groups | Future cosmic upheaval and division of humanity. |
+| 56:11–26 | Eschatological scene — the foremost are brought near and enjoy the Gardens | Future Paradise scene with couches, attendants, drink, fruit, companions, and greeting of peace. |
+| 56:27–40 | Eschatological scene — the people of the right receive Gardens and reward | Future Paradise scene with shade, fruit, raised couches, and companions. |
+| 56:41–56 | Eschatological scene — the people of the left are in scorching wind, boiling water, and Zaqqum | Future Hell scene, including their denial of resurrection and punishment. |
+| 56:57–62 | Non-event | General creation/resurrection argument and divine power. |
+| 56:63–67 | Non-event | Seed/crop growth as a general sign; no particular harvest event. |
+| 56:68–70 | Non-event | Drinking water and rain as recurring signs, not a specific rainfall. |
+| 56:71–73 | Non-event | Fire and its source as a general sign. |
+| 56:74–82 | Non-event | Oath by stars, Qur'an's status, and warning against denial; no bounded episode. |
+| 56:83–87 | Eschatological/after-death scene — soul reaches the throat and onlookers cannot return it | A general deathbed scene and challenge about the inability to restore the soul; keep in the death/afterlife register. |
+| 56:88–94 | Eschatological scene — the dying person is identified with the foremost, people of the right, or deniers | Future/after-death outcomes: comfort and Gardens, greeting of peace, or boiling water and Fire. |
+| 56:95–96 | Non-event | Closing declaration of certainty and glorification. |
+
+### Surah 56 main/supporting verse decisions
+
+1. **Three groups:** 56:1–56 is a connected future judgment and reward/punishment sequence; keep the foremost, right-hand, and left-hand groups distinguishable.
+2. **Deathbed:** 56:83–87 is a death/afterlife scene, not a historical individual's death.
+3. **Final destinies:** 56:88–94 describes three possible outcomes; keep distinct from the general descriptions in 56:11–56.
+4. **Natural signs:** 56:63–73 are recurring agriculture/water/fire signs, not particular events.
+
+**Surah 56 status:** all 96 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 57–60 are reviewed.
