@@ -105,3 +105,22 @@ Scope: Surahs 81–90. Bounded narrated episodes are events; general doctrine, l
 3. **Future reward/punishment:** 85:10–11 are general promises, not developed scenes.
 
 **Surah 85 status:** all 22 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 86–90 are reviewed.
+
+
+## Surah 86 — complete verse-by-verse disposition (17/17 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 86:1–4 | Non-event | Oath by the night visitor/star and general statement that every soul has a guardian. |
+| 86:5–8 | Non-event | Human creation and Allah's power to recreate as general doctrine. |
+| 86:9–10 | Eschatological scene — hidden matters are examined and no one can help the person | Future disclosure and helplessness on the Day of Judgment. |
+| 86:11–14 | Non-event | Oaths by the returning sky and splitting earth and affirmation that the Qur'an is decisive truth. |
+| 86:15–17 | Non-event | General statement that deniers plot and Allah counters their plots, followed by instruction to grant respite; no named plot is narrated. |
+
+### Surah 86 main/supporting verse decisions
+
+1. **Future disclosure:** 86:9–10 is the only bounded future judgment scene.
+2. **Creation:** 86:5–8 is a general argument, not an individual creation event.
+3. **Plotting:** 86:15–17 is general divine warning, not a named assassination or conspiracy.
+
+**Surah 86 status:** all 17 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 87–90 are reviewed.
