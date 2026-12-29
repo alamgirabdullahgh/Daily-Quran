@@ -52,3 +52,19 @@ Scope: Surahs 91–100. Bounded narrated episodes are events; general doctrine, 
 3. **Consolation:** 93:1–5 is reassurance and promise, not a separate historical event.
 
 **Surah 93 status:** all 11 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 94–100 are reviewed.
+
+
+## Surah 94 — complete verse-by-verse disposition (8/8 checked)
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 94:1–4 | Event-linked biographical reference — Allah expands the Prophet's chest, removes his burden, and raises his mention | Direct retrospective reference to divine favour in the Prophet's mission; not a detailed dated episode. |
+| 94:5–6 | Non-event / general promise | General principle that ease accompanies hardship. |
+| 94:7–8 | Non-event / worship instruction | Instruction to continue striving and turn toward the Lord when free. |
+
+### Surah 94 main/supporting verse decisions
+
+1. **Prophetic favour:** 94:1–4 is a concise biographical/missional summary, not a separate named historical event.
+2. **Ease with hardship:** 94:5–6 is a general promise, not a narrated hardship episode.
+
+**Surah 94 status:** all 8 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 95–100 are reviewed.
