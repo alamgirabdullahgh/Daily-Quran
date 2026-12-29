@@ -120,3 +120,38 @@ Scope: Surahs 11–20. Classification standard remains strict: an event is a bou
 4. **Hypothetical miracles:** 13:31 must not be indexed as a miracle that actually occurred.
 
 **Surah 13 status:** all 43 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 14–20 are reviewed.
+
+
+## Surah 14 — complete verse-by-verse disposition (52/52 checked)
+
+### Verse-range disposition
+
+| Verses | Disposition | Reason / treatment |
+|---|---|---|
+| 14:1–4 | Non-event | Revelation, monotheism, and general prophetic mission. |
+| 14:5–8 | Event-linked retrospective account — Moses reminds the Israelites of deliverance from Pharaoh | 14:5 frames Moses' mission to remind his people of Allah's days; 14:6 recalls Pharaoh's oppression and Allah's rescue; 14:7–8 are the gratitude lesson and general principle. Keep 14:6 as the direct historical reference, with 14:5 and 14:7 as context; 14:8 is general doctrine. |
+| 14:9–14 | Non-event / retrospective summary | Earlier peoples and messengers are described collectively, with general disputes and threats; no single named episode. |
+| 14:15–17 | Eschatological punishment description, not a bounded scene | General description of the fate of stubborn deniers; no distinct action/dialogue sequence. |
+| 14:18–20 | Non-event | Parable of deeds as ashes and general creation/sovereignty statements. |
+| 14:21–22 | Eschatological scene — followers and leaders dispute, Satan disavows them | Future gathering, dialogue between the weak and arrogant, and Satan's final address. Keep in the future-judgment register, not historical chronology. |
+| 14:23 | Eschatological scene — believers enter Paradise and are greeted | Future entry into Paradise and greeting of peace. Keep as a future scene; it is a general promised event, not a past historical episode. |
+| 14:24–26 | Parable — good and bad word compared to trees | Explicit tree analogy; keep in a separate parable register, not historical-event totals. |
+| 14:27 | Non-event | General promise of steadfastness in worldly life and the Hereafter. |
+| 14:28–30 | Non-event / historical-context candidate | Refers to people who exchanged Allah's favour for disbelief and led their people to destruction, but does not name the group or narrate a bounded action sequence. Do not assign a specific Meccan leader/group without external evidence. |
+| 14:31–34 | Non-event | General prayer, charity, creation signs, and human ingratitude. |
+| 14:35–41 | Event — Abraham's supplication for Mecca and his descendants | A connected prayer scene: Abraham asks for security and protection from idolatry (14:35–36), recalls settling a descendant in the barren valley near the Sacred House (14:37), and continues with supplications for prayer, provision, and forgiveness (14:38–41). 14:37 is the principal settlement reference; the identity “Hajar and Ismail” is contextual/traditional and should be labelled as such. |
+| 14:42–43 | Eschatological scene — wrongdoers rush forward on the Day of Judgment | Future scene of the wrongdoers' terror and hurried movement. Keep in the future register. |
+| 14:44–45 | Eschatological scene — wrongdoers ask for a delay and are reminded of earlier towns | Future dialogue and warning; 14:45 is the reminder/context, not a separate past event. |
+| 14:46–47 | Non-event / warning | General account of plots and Allah's promise to messengers; no named plot. |
+| 14:48 | Eschatological scene — earth and heavens are changed | Direct future transformation scene; keep separate from the preceding dialogue if the index distinguishes scenes. |
+| 14:49–51 | Eschatological scene — criminals chained and recompensed | Future judgment and punishment scene; 14:49–50 describe the criminals' condition, 14:51 the recompense. |
+| 14:52 | Non-event | General concluding proclamation and exhortation. |
+
+### Surah 14 main/supporting verse decisions
+
+1. **Moses and Pharaoh's oppression:** 14:6 is the direct historical reminder of oppression and rescue; 14:5 frames the reminder and 14:7 is the gratitude response. Do not count 14:8 as another event verse.
+2. **Abraham's Mecca prayer:** 14:35–41 is one connected supplication. 14:37 is the principal settlement reference; the names Hajar/Ismail are external identification, not stated in this passage.
+3. **Future judgment:** 14:21–23, 14:42–45, 14:48, and 14:49–51 are distinct future scenes. Keep separate from historical events.
+4. **Parables:** 14:24–26 and the ashes comparison in 14:18 should be registered as illustrative material, not historical events.
+
+**Surah 14 status:** all 52 verses have received a provisional semantic disposition. Source-index reconciliation and exact partition remain pending until Surahs 15–20 are reviewed.
